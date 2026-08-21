@@ -1,0 +1,194 @@
+[
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"WHAT IS THIS?",
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"This database contains comprehensive tax sale information for all 3,143 U.S. counties."
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"Use this to research tax lien and tax deed investment opportunities."
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"COLUMN SECTIONS:",
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"BASIC INFO (Blue)",
+    "Unnamed: 1":"County identification and regime type (Lien\/Deed\/Hybrid)"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"CONTACT INFO (Green)",
+    "Unnamed: 1":"County contact details, websites, and verification status"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"STATE TAX RULES (Orange)",
+    "Unnamed: 1":"State-level tax sale rules and procedures"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"COUNTY-SPECIFIC (Brown)",
+    "Unnamed: 1":"County-specific data (if available from county websites)"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"KEY TERMS:",
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Regime",
+    "Unnamed: 1":"Tax Lien = Investor buys lien\/certificate | Tax Deed = Investor buys property"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Redemption Period",
+    "Unnamed: 1":"Time property owner has to pay back taxes and reclaim property"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Interest Rate",
+    "Unnamed: 1":"Annual interest rate earned on tax lien certificates"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Auction Type",
+    "Unnamed: 1":"Tax Lien Certificate, Tax Deed Sale, or Hybrid"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"REGIME TYPES EXPLAINED:",
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Tax Lien States",
+    "Unnamed: 1":"You buy a certificate\/lien on the property (not the property itself)"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"- Property owner has redemption period to pay you back with interest"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"- If they don't redeem, you can foreclose and get the property"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"- Lower risk, earn interest while waiting"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Tax Deed States",
+    "Unnamed: 1":"You buy the actual property at auction"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"- Property owner may have redemption period (varies by state)"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"- You own the property outright after redemption expires"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":"- Higher risk, higher potential reward"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Hybrid States",
+    "Unnamed: 1":"Combination - starts as lien, converts to deed if not redeemed"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"RECOMMENDED WORKFLOW:",
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"1.",
+    "Unnamed: 1":"Filter by state\/regime to find markets that match your strategy"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"2.",
+    "Unnamed: 1":"Review STATE TAX RULES to understand state-level procedures"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"3.",
+    "Unnamed: 1":"Check CONTACT INFO to reach out to county treasurer offices"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"4.",
+    "Unnamed: 1":"Research high-scoring counties with property data available"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"5.",
+    "Unnamed: 1":"Visit county websites for upcoming auction dates and details"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"COLOR CODING:",
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Blue",
+    "Unnamed: 1":"Basic county information"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Green",
+    "Unnamed: 1":"Contact details"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Orange",
+    "Unnamed: 1":"State tax sale rules (COMPLETE FOR ALL COUNTIES)"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"Brown",
+    "Unnamed: 1":"County-specific details (limited data - most counties lack websites)"
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":null,
+    "Unnamed: 1":null
+  },
+  {
+    "TAX LIEN\/DEED INVESTMENT DATABASE - USER GUIDE":"LAST UPDATED:",
+    "Unnamed: 1":"August 05, 2026"
+  }
+]

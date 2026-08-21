@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-08-18T17:28:17.344Z",
+  "totalProcessed": 10,
+  "successful": 0,
+  "failed": 10,
+  "highConfidence": 0,
+  "mediumConfidence": 0,
+  "lowConfidence": 0,
+  "counties": [
+    {
+      "county": "Adams",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND adamsassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Alamosa",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND alamosaassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Arapahoe",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND arapahoeassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Archuleta",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND archuletaassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Baca",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bacaassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Bent",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bentassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Boulder",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND boulderassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Broomfield",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND broomfieldassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Chaffee",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chaffeeassessor.co.gov",
+      "confidence": "NONE"
+    },
+    {
+      "county": "Cheyenne",
+      "state": "CO",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cheyenneassessor.co.gov",
+      "confidence": "NONE"
+    }
+  ]
+}

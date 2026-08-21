@@ -1,0 +1,19 @@
+{
+  "name": "tax-lien-data-collector",
+  "version": "1.0.0",
+  "description": "Verified tax lien and tax deed data collection system for all US counties",
+  "main": "tax-lien-verified-data-collector.js",
+  "scripts": {
+    "create-excel": "node tax-lien-verified-data-collector.js",
+    "scrape": "node county-auction-scraper.js",
+    "verify": "node data-verification-tool.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "puppeteer": "^22.0.0"
+  },
+  "author": "Tiger McBride",
+  "license": "MIT"
+}

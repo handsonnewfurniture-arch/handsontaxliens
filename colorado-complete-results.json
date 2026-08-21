@@ -1,0 +1,1079 @@
+{
+  "scrapedAt": "2026-08-19T13:13:19.093Z",
+  "state": "Colorado",
+  "totalCounties": 64,
+  "successful": 27,
+  "failed": 37,
+  "highConfidence": 2,
+  "mediumConfidence": 3,
+  "lowConfidence": 22,
+  "totalTimeMinutes": 3.7,
+  "counties": [
+    {
+      "county": "Adams",
+      "state": "CO",
+      "population": 519572,
+      "url": "https://www.adcogov.org/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "5439521025",
+          "5439521025"
+        ],
+        "emails": [
+          "example@emailaddress.com"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Online Tax Lien Sale",
+            "href": "https://adams.coloradotaxsale.com/index.cfm?folder=register#mainLayer=&_regForm=s1"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:09:40.084Z"
+    },
+    {
+      "county": "Alamosa",
+      "state": "CO",
+      "url": "https://www.alamosacounty.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Arapahoe",
+      "state": "CO",
+      "url": "https://www.arapahoegov.com/158/Treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Archuleta",
+      "state": "CO",
+      "url": "https://www.archuletacounty.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Baca",
+      "state": "CO",
+      "population": 3506,
+      "url": "https://www.bacacountyco.gov/treasurer",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [
+          {
+            "raw": "August 26, 2026",
+            "parsed": "2026-08-26",
+            "date": "2026-08-26T06:00:00.000Z"
+          },
+          {
+            "raw": "September 16, 2026",
+            "parsed": "2026-09-16",
+            "date": "2026-09-16T06:00:00.000Z"
+          },
+          {
+            "raw": "2026-12-25",
+            "parsed": "2026-12-25",
+            "date": "2026-12-25T00:00:00.000Z"
+          }
+        ],
+        "interestRates": [],
+        "phones": [
+          "105.7820674",
+          "105.7820674"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:09:51.674Z"
+    },
+    {
+      "county": "Bent",
+      "state": "CO",
+      "population": 5650,
+      "url": "https://www.bentcounty.org/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2864416735",
+          "110-2025112"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:09:54.217Z"
+    },
+    {
+      "county": "Boulder",
+      "state": "CO",
+      "url": "https://www.bouldercounty.gov/government/departments/treasurer/",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Broomfield",
+      "state": "CO",
+      "population": 74112,
+      "url": "https://www.broomfield.org/188/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:09:59.814Z"
+    },
+    {
+      "county": "Chaffee",
+      "state": "CO",
+      "population": 20003,
+      "url": "https://www.chaffeecounty.org/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2025022812",
+          "2025022812"
+        ],
+        "emails": [
+          "noreply@revize.com",
+          "webpageupdate_subscribers@revize.com"
+        ],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:10:02.411Z"
+    },
+    {
+      "county": "Cheyenne",
+      "state": "CO",
+      "population": 1748,
+      "url": "https://www.cheyennecounty.org/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "785-332-8880",
+          "(785)332-8800"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:10:05.364Z"
+    },
+    {
+      "county": "Clear Creek",
+      "state": "CO",
+      "population": 9397,
+      "url": "https://www.clearcreekcounty.us/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2140275272",
+          "000000-0000"
+        ],
+        "emails": [
+          "treasurer@clearcreekcounty.us",
+          "clee@clearcreekcounty.us"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "2026 Tax Lien Sale",
+            "href": "/548/2026-Tax-Lien-Sale"
+          },
+          {
+            "text": "TAX SALE LIST",
+            "href": "/DocumentCenter/View/7927/Clear-Creek-Tax-Lien-Sale-2023---PUBLISHED"
+          },
+          {
+            "text": "County held Tax Lien Certificates",
+            "href": "/329/County-held-Tax-Lien-Certificates"
+          },
+          {
+            "text": "TAX SALE WARNING",
+            "href": "/925/TAX-SALE-WARNING"
+          },
+          {
+            "text": "BIDDING POLICY FOR TREASURER'S DEED PUBLIC AUCTION",
+            "href": "/1542/BIDDING-POLICY-FOR-TREASURERS-DEED-PUBLI"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:10:08.228Z"
+    },
+    {
+      "county": "Conejos",
+      "state": "CO",
+      "url": "https://www.conejos.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Costilla",
+      "state": "CO",
+      "url": "https://www.costillacounty.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Crowley",
+      "state": "CO",
+      "url": "https://www.crowleycounty.org/treasurer",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND www.crowleycounty.org"
+    },
+    {
+      "county": "Custer",
+      "state": "CO",
+      "url": "https://www.custercountygov.com/treasurer",
+      "success": false,
+      "error": "write EPROTO 809D58F201000000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:916:SSL alert number 40\n"
+    },
+    {
+      "county": "Delta",
+      "state": "CO",
+      "url": "https://www.deltacounty.com/196/Treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Denver",
+      "state": "CO",
+      "population": 715522,
+      "url": "https://www.denvergov.org/treasury",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "6373809104",
+          "6373809104"
+        ],
+        "emails": [
+          "AccountPayable.Help@denvergov.org",
+          "AccountPayable.Help@denvergov.org"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Real Estate Delinquent Taxes & Tax Lien Sale",
+            "href": "https://www.denvergov.org/My-Property/Property-Tax/Real-Estate-Delinquent-Taxes-and-Tax-Lien-Sale"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:10:24.302Z"
+    },
+    {
+      "county": "Dolores",
+      "state": "CO",
+      "url": "https://www.dolorescounty.org/treasurer",
+      "success": false,
+      "error": "timeout of 15000ms exceeded"
+    },
+    {
+      "county": "Douglas",
+      "state": "CO",
+      "population": 357978,
+      "url": "https://www.douglas.co.us/treasurer/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "1784804367",
+          "720-709-1618"
+        ],
+        "emails": [],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale Information",
+            "href": "https://www.douglasco.gov/treasurer/tax-lien-sale-information/"
+          },
+          {
+            "text": "Tax Lien Sale Information",
+            "href": "https://www.douglasco.gov/treasurer/tax-lien-sale-information/"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:10:43.633Z"
+    },
+    {
+      "county": "Eagle",
+      "state": "CO",
+      "population": 55731,
+      "url": "https://www.eaglecounty.us/treasurer/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "1787145046",
+          "5443982732"
+        ],
+        "emails": [
+          "noreply@revize.com",
+          "webpageupdate_subscribers@revize.com"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale",
+            "href": "departments___services/office_of_the_treasurer/tax_lien_sale.php"
+          },
+          {
+            "text": "Tax Lien Sale\n                    \n                        \n                            Program details, schedule, training, delinquent tax lists",
+            "href": "departments___services/office_of_the_treasurer/tax_lien_sale.php"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:10:46.124Z"
+    },
+    {
+      "county": "El Paso",
+      "state": "CO",
+      "population": 730395,
+      "url": "https://treasurer.elpasoco.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "1783375642",
+          "1768507302"
+        ],
+        "emails": [
+          "trsweb@elpasoco.com",
+          "trsweb@elpasoco.com"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale",
+            "href": "https://treasurer.elpasoco.com/tax-lien-sale/"
+          },
+          {
+            "text": "Tax Lien Sale",
+            "href": "https://treasurer.elpasoco.com/tax-lien-sale/"
+          },
+          {
+            "text": "Tax Certificates",
+            "href": "https://treasurer.elpasoco.com/treasurer-elpasoco-com/tax-certificates/"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:10:48.456Z"
+    },
+    {
+      "county": "Elbert",
+      "state": "CO",
+      "url": "https://www.elbertcounty-co.gov/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Fremont",
+      "state": "CO",
+      "url": "https://www.fremontco.com/treasurer",
+      "success": false,
+      "error": "Request failed with status code 403"
+    },
+    {
+      "county": "Garfield",
+      "state": "CO",
+      "population": 60940,
+      "url": "https://www.garfield-county.com/treasurer/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "107.2111628",
+          "8741099734"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:10:57.380Z"
+    },
+    {
+      "county": "Gilpin",
+      "state": "CO",
+      "url": "https://www.gilpincounty.org/treasurer",
+      "success": false,
+      "error": "timeout of 15000ms exceeded"
+    },
+    {
+      "county": "Grand",
+      "state": "CO",
+      "url": "https://www.co.grand.co.us/249/Treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Gunnison",
+      "state": "CO",
+      "population": 17168,
+      "url": "https://www.gunnisoncounty.org/186/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2140275272",
+          "000000-0000"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:11:19.854Z"
+    },
+    {
+      "county": "Hinsdale",
+      "state": "CO",
+      "url": "https://www.hinsdalecountycolorado.us/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Huerfano",
+      "state": "CO",
+      "population": 6820,
+      "url": "https://www.huerfano.us/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "1786550223",
+          "1786550958"
+        ],
+        "emails": [],
+        "taxSaleLinks": [
+          {
+            "text": "Delinquent Tax Lien Notice 2024",
+            "href": "https://drive.google.com/file/d/1mtg3TSubbeNp1sTe6kmVIjB5aMa7ZBbA/view?usp=sharing"
+          },
+          {
+            "text": "Delinquent Taxes 2024 - Real Property",
+            "href": "https://drive.google.com/file/d/12NxGBrKXBqzqoVGBByZ_iaqyhTJklK7W/view?usp=sharing"
+          },
+          {
+            "text": "Assignment of Tax Lien Certificate Form",
+            "href": "https://huerfano.us/wp-content/uploads/taxlien_cert_assign.pdf"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:11:25.442Z"
+    },
+    {
+      "county": "Jackson",
+      "state": "CO",
+      "url": "https://www.colorado.gov/jackson/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Jefferson",
+      "state": "CO",
+      "population": 582910,
+      "url": "https://www.jeffco.us/1087/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "189772-0276",
+          "000000-0000"
+        ],
+        "emails": [
+          "PlanningandZoning1@jeffcogov.onmicrosoft.com"
+        ],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:11:31.488Z"
+    },
+    {
+      "county": "Kiowa",
+      "state": "CO",
+      "population": 1446,
+      "url": "https://www.kiowacountycolo.com/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "9195929391",
+          "9195929391"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:11:34.586Z"
+    },
+    {
+      "county": "Kit Carson",
+      "state": "CO",
+      "url": "https://www.kitcarsoncounty.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "La Plata",
+      "state": "CO",
+      "population": 55638,
+      "url": "https://www.co.laplata.co.us/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2024071218",
+          "2025082918"
+        ],
+        "emails": [
+          "noreply@revize.com",
+          "webpageupdate_subscribers@revize.com"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale",
+            "href": "https://www.lpcgov.org/departments/treasurer___public_trustee_s_office/tax_lien_sale.php"
+          },
+          {
+            "text": "Tax Lien Sale",
+            "href": "departments/treasurer___public_trustee_s_office/tax_lien_sale.php"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:11:39.953Z"
+    },
+    {
+      "county": "Lake",
+      "state": "CO",
+      "population": 7436,
+      "url": "https://www.lakecountyco.com/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2140275272",
+          "000000-0000"
+        ],
+        "emails": [
+          "psmith@lakecountyco.gov",
+          "dromero@lakecountyco.gov"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Delinquent Tax Lien Sale",
+            "href": "/362/Delinquent-Tax-Lien-Sale"
+          },
+          {
+            "text": "Registration for the Tax Lien Sale",
+            "href": "/367/Registration-for-the-Tax-Lien-Sale"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:11:42.747Z"
+    },
+    {
+      "county": "Larimer",
+      "state": "CO",
+      "url": "https://www.larimer.gov/treasurer",
+      "success": false,
+      "error": "Request failed with status code 403"
+    },
+    {
+      "county": "Las Animas",
+      "state": "CO",
+      "url": "https://www.lasanimascounty.org/treasurer",
+      "success": false,
+      "error": "Hostname/IP does not match certificate's altnames: Host: www.lasanimascounty.org. is not in the cert's altnames: DNS:server1.computerkernel.com"
+    },
+    {
+      "county": "Lincoln",
+      "state": "CO",
+      "url": "https://www.lincolncountyco.us/treasurer",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND www.lincolncountyco.us"
+    },
+    {
+      "county": "Logan",
+      "state": "CO",
+      "url": "https://www.logancountyco.gov/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Mesa",
+      "state": "CO",
+      "url": "https://www.mesacounty.us/treasurer/",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Mineral",
+      "state": "CO",
+      "population": 865,
+      "url": "https://www.mineralcounty.org/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:11:55.818Z"
+    },
+    {
+      "county": "Moffat",
+      "state": "CO",
+      "url": "https://www.co.moffat.co.us/treasurer",
+      "success": false,
+      "error": "timeout of 15000ms exceeded"
+    },
+    {
+      "county": "Montezuma",
+      "state": "CO",
+      "url": "https://www.montezumacounty.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 403"
+    },
+    {
+      "county": "Montrose",
+      "state": "CO",
+      "url": "https://www.montrosecounty.net/234/Treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Morgan",
+      "state": "CO",
+      "url": "https://www.morgan-county.com/treasurer",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND www.morgan-county.com"
+    },
+    {
+      "county": "Otero",
+      "state": "CO",
+      "url": "https://www.oterogov.org/treasurer",
+      "success": false,
+      "error": "write EPROTO 809D58F201000000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:916:SSL alert number 40\n"
+    },
+    {
+      "county": "Ouray",
+      "state": "CO",
+      "url": "https://www.ouraycountyco.gov/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Park",
+      "state": "CO",
+      "population": 17978,
+      "url": "https://www.parkco.us/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2140275272",
+          "2110008275"
+        ],
+        "emails": [],
+        "taxSaleLinks": [
+          {
+            "text": "Delinquent Taxes",
+            "href": "/446/Delinquent-Taxes"
+          },
+          {
+            "text": "Park County-Held Tax Lien Certificates",
+            "href": "/457/Park-County-Held-Tax-Lien-Certificates"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:12:27.072Z"
+    },
+    {
+      "county": "Phillips",
+      "state": "CO",
+      "url": "https://www.phillipscounty.org/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Pitkin",
+      "state": "CO",
+      "url": "https://www.aspenpitkin.com/271/Treasurer",
+      "success": false,
+      "error": "write EPROTO 809D58F201000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:916:SSL alert number 80\n"
+    },
+    {
+      "county": "Prowers",
+      "state": "CO",
+      "url": "https://www.prowerscounty.net/treasurer",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND www.prowerscounty.net"
+    },
+    {
+      "county": "Pueblo",
+      "state": "CO",
+      "population": 168162,
+      "url": "https://www.pueblo.us/155/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2545352419",
+          "2545352419"
+        ],
+        "emails": [
+          "howardca@pueblocounty.us",
+          "howardca@pueblocounty.us"
+        ],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:12:38.066Z"
+    },
+    {
+      "county": "Rio Blanco",
+      "state": "CO",
+      "url": "https://www.co.rio-blanco.co.us/treasurer",
+      "success": false,
+      "error": "read ECONNRESET"
+    },
+    {
+      "county": "Rio Grande",
+      "state": "CO",
+      "population": 11264,
+      "url": "https://www.riograndecounty.org/treasurer",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 100,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [
+          {
+            "raw": "SEPTEMBER 06, 2026",
+            "parsed": "2026-09-06",
+            "date": "2026-09-06T06:00:00.000Z"
+          },
+          {
+            "raw": "SEPTEMBER 11, 2026",
+            "parsed": "2026-09-11",
+            "date": "2026-09-11T06:00:00.000Z"
+          },
+          {
+            "raw": "SEPTEMBER 30, 2026",
+            "parsed": "2026-09-30",
+            "date": "2026-09-30T06:00:00.000Z"
+          }
+        ],
+        "interestRates": [
+          {
+            "rate": 1,
+            "formatted": "1%",
+            "context": "rate of 1%"
+          }
+        ],
+        "phones": [
+          "4999429091",
+          "1271357084"
+        ],
+        "emails": [
+          "RGTREAS@RIOGRANDECOUNTY.ORG",
+          "rgtreas@riograndecounty.org"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "2024 Delinquent Taxes",
+            "href": "https://riograndecounty.colorado.gov/sites/riograndecounty/files/documents/RG%20Delinquent%20Tax%2024.pdf"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:12:43.076Z"
+    },
+    {
+      "county": "Routt",
+      "state": "CO",
+      "population": 25269,
+      "url": "https://www.co.routt.co.us/216/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2140275272",
+          "1698216985"
+        ],
+        "emails": [
+          "weeds@co.routt.co.us",
+          "jcarey@steamboatsprings.net"
+        ],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:12:46.270Z"
+    },
+    {
+      "county": "Saguache",
+      "state": "CO",
+      "url": "https://www.saguachecounty.net/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "San Juan",
+      "state": "CO",
+      "url": "https://www.sanjuancountycolorado.us/treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "San Miguel",
+      "state": "CO",
+      "url": "https://www.sanmiguelcounty.org/treasurer",
+      "success": false,
+      "error": "certificate has expired"
+    },
+    {
+      "county": "Sedgwick",
+      "state": "CO",
+      "population": 2404,
+      "url": "https://www.sedgwickcounty.org/treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 30,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "3065834753",
+          "3510512544"
+        ],
+        "emails": [
+          "webmaster@sedgwick.gov"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Delinquent Tax Search",
+            "href": "https://ssc.sedgwickcounty.org/propertytax/delinquencies.aspx"
+          },
+          {
+            "text": "Delinquent Tax Lists",
+            "href": "/treasurer/delinquent-tax-lists/"
+          },
+          {
+            "text": "Delinquent Tax Search",
+            "href": "https://ssc.sedgwickcounty.org/propertytax/delinquenciesintro.aspx"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:13:01.735Z"
+    },
+    {
+      "county": "Summit",
+      "state": "CO",
+      "url": "https://www.summitcountyco.gov/250/Treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Teller",
+      "state": "CO",
+      "population": 25051,
+      "url": "https://www.co.teller.co.us/246/Treasurer",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 40,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [
+          {
+            "raw": "2026-08-20",
+            "parsed": "2026-08-20",
+            "date": "2026-08-20T00:00:00.000Z"
+          },
+          {
+            "raw": "2026-08-21",
+            "parsed": "2026-08-21",
+            "date": "2026-08-21T00:00:00.000Z"
+          },
+          {
+            "raw": "2026-08-22",
+            "parsed": "2026-08-22",
+            "date": "2026-08-22T00:00:00.000Z"
+          }
+        ],
+        "interestRates": [],
+        "phones": [
+          "2140275272",
+          "000000-0000"
+        ],
+        "emails": [],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-19T13:13:07.321Z"
+    },
+    {
+      "county": "Washington",
+      "state": "CO",
+      "url": "https://www.washcountyco.org/treasurer",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND www.washcountyco.org"
+    },
+    {
+      "county": "Weld",
+      "state": "CO",
+      "population": 328981,
+      "url": "https://www.weldgov.com/Government/Departments/Treasurer",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 70,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [
+          {
+            "raw": "November 5, 2026",
+            "parsed": "2026-11-05",
+            "date": "2026-11-05T07:00:00.000Z"
+          }
+        ],
+        "interestRates": [],
+        "phones": [
+          "6375279513",
+          "6375279513"
+        ],
+        "emails": [
+          "treasurer@weldgov.com",
+          "TR-CashMgr@weld.gov"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale Information\n\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\tInformation about the annual tax lien sale which is held on-line to collect unpaid property taxes. Next sale date is November 5, 2026.",
+            "href": "https://www.weld.gov/Government/Departments/Treasurer-Public-Trustee/Treasurer/Tax-Lien-Sale-Information"
+          },
+          {
+            "text": "Deed Auction Information\n\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\tInformation on Treasurer's Deed Auctions which are held at the request of a Lawful Tax Lien Certificate of Purchase holder, once their certificate has reached its third year since purchase.",
+            "href": "https://www.weld.gov/Government/Departments/Treasurer-Public-Trustee/Treasurer/Deed-Auction-Information"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:13:13.081Z"
+    },
+    {
+      "county": "Yuma",
+      "state": "CO",
+      "population": 10043,
+      "url": "https://www.yumacounty.net/treasurer",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [
+          {
+            "rate": 12,
+            "formatted": "12%",
+            "context": "12% per annum"
+          }
+        ],
+        "phones": [
+          "1787071748",
+          "970-332-4965"
+        ],
+        "emails": [
+          "treasurer@yumacountyco.gov",
+          "treasurer@yumacountyco.gov"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "2024 Real Estate Tax Lien Sale Information",
+            "href": "/wp-content/uploads/2025/10/2025-REAL-ESTATE-TAX-LIEN-SALE-INFORMATON-FOR-THE-2024-DELINQUENT-TAXES.pdf"
+          },
+          {
+            "text": "2024 Delinquent Taxes Listed for Sale in 2024",
+            "href": "/wp-content/uploads/2025/10/2024-Delinquent-Taxes-Listed-for-Sale-in-2025.pdf"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-19T13:13:17.091Z"
+    }
+  ]
+}

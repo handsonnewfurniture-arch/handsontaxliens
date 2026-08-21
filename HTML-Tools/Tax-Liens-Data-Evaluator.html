@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tax Liens - Data Evaluator</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f3f2f2;
+      color: #201e1d;
+    }
+
+    .header {
+      background: #fff;
+      border-bottom: 2px solid #ec3013;
+      padding: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .header h1 {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 14px;
+      color: #7d7979;
+    }
+
+    .tabs {
+      background: #fff;
+      border-bottom: 1px solid #eae7e7;
+      padding: 0 20px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .tab {
+      padding: 16px 20px;
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      font-size: 14px;
+      font-weight: 500;
+      color: #7d7979;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab:hover {
+      color: #201e1d;
+    }
+
+    .tab.active {
+      color: #ec3013;
+      border-bottom-color: #ec3013;
+    }
+
+    .content {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #eae7e7;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: #7d7979;
+      margin-bottom: 8px;
+    }
+
+    .stat-value {
+      font-size: 28px;
+      font-weight: 600;
+      color: #201e1d;
+    }
+
+    .stat-meta {
+      font-size: 12px;
+      color: #7d7979;
+      margin-top: 4px;
+    }
+
+    /* Filters */
+    .filters {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #eae7e7;
+      margin-bottom: 24px;
+    }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .filter-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: #605d5d;
+    }
+
+    .filter-group select,
+    .filter-group input {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid #d7d3d3;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .filter-actions {
+      margin-top: 16px;
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: #ec3013;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #dd2b0f;
+    }
+
+    .btn-secondary {
+      background: #f8f4f4;
+      color: #201e1d;
+      border: 1px solid #d7d3d3;
+    }
+
+    .btn-secondary:hover {
+      background: #eae7e7;
+    }
+
+    /* Data Table */
+    .table-container {
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #eae7e7;
+      overflow: hidden;
+    }
+
+    .table-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid #eae7e7;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .table-header h3 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .table-header .count {
+      font-size: 14px;
+      color: #7d7979;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead {
+      background: #f8f4f4;
+    }
+
+    th {
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 600;
+      color: #605d5d;
+      border-bottom: 1px solid #eae7e7;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    th:hover {
+      background: #eae7e7;
+    }
+
+    th.sortable::after {
+      content: ' ⇅';
+      color: #bab6b6;
+    }
+
+    th.sorted-asc::after {
+      content: ' ↑';
+      color: #ec3013;
+    }
+
+    th.sorted-desc::after {
+      content: ' ↓';
+      color: #ec3013;
+    }
+
+    td {
+      padding: 12px 16px;
+      font-size: 14px;
+      border-bottom: 1px solid #f8f4f4;
+    }
+
+    tr:hover {
+      background: #f8f4f4;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .badge-lien { background: #dbeafe; color: #1e40af; }
+    .badge-deed { background: #fee2e2; color: #991b1b; }
+    .badge-hybrid { background: #fef3c7; color: #92400e; }
+    .badge-verified { background: #d1fae5; color: #065f46; }
+    .badge-scraped { background: #fef3c7; color: #92400e; }
+    .badge-unverified { background: #f3f4f6; color: #4b5563; }
+
+    .action-btn {
+      padding: 6px 12px;
+      background: #ec3013;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .action-btn:hover {
+      background: #dd2b0f;
+    }
+
+    /* Data Quality View */
+    .quality-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .quality-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #eae7e7;
+    }
+
+    .quality-card h4 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: #eae7e7;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: #ec3013;
+      transition: width 0.3s;
+    }
+
+    .progress-fill.high { background: #10b981; }
+    .progress-fill.medium { background: #f59e0b; }
+    .progress-fill.low { background: #ef4444; }
+
+    /* Loading */
+    .loading {
+      padding: 60px;
+      text-align: center;
+      color: #7d7979;
+    }
+
+    .spinner {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      border: 3px solid #eae7e7;
+      border-top-color: #ec3013;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin-bottom: 16px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Empty state */
+    .empty-state {
+      padding: 60px;
+      text-align: center;
+      color: #7d7979;
+    }
+
+    .empty-state h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #201e1d;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Tax Liens Data Evaluator</h1>
+    <p>Analyze and filter 3,143 U.S. counties</p>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="browser">County Browser</button>
+    <button class="tab" data-tab="quality">Data Quality</button>
+    <button class="tab" data-tab="rankings">Rankings</button>
+  </div>
+
+  <div class="content">
+    <!-- Overview Tab -->
+    <div class="tab-panel active" id="overview">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Total Counties</div>
+          <div class="stat-value" id="totalCounties">0</div>
+          <div class="stat-meta">Across 50 states</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Tax Lien States</div>
+          <div class="stat-value" id="lienCount">0</div>
+          <div class="stat-meta" id="lienPercent">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Tax Deed States</div>
+          <div class="stat-value" id="deedCount">0</div>
+          <div class="stat-meta" id="deedPercent">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Hybrid States</div>
+          <div class="stat-value" id="hybridCount">0</div>
+          <div class="stat-meta" id="hybridPercent">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Verified Data</div>
+          <div class="stat-value" id="verifiedCount">0</div>
+          <div class="stat-meta" id="verifiedPercent">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">With Phone Numbers</div>
+          <div class="stat-value" id="phoneCount">0</div>
+          <div class="stat-meta" id="phonePercent">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">With Websites</div>
+          <div class="stat-value" id="websiteCount">0</div>
+          <div class="stat-meta" id="websitePercent">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Avg Interest Rate</div>
+          <div class="stat-value" id="avgInterest">0%</div>
+          <div class="stat-meta">Tax lien states</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- County Browser Tab -->
+    <div class="tab-panel" id="browser">
+      <div class="filters">
+        <div class="filters-grid">
+          <div class="filter-group">
+            <label>Regime</label>
+            <select id="filterRegime">
+              <option value="all">All Regimes</option>
+              <option value="lien">Tax Lien</option>
+              <option value="deed">Tax Deed</option>
+              <option value="hybrid">Hybrid</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>State</label>
+            <select id="filterState">
+              <option value="all">All States</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Data Quality</label>
+            <select id="filterQuality">
+              <option value="all">All Quality Levels</option>
+              <option value="verified">Verified Only</option>
+              <option value="scraped">Scraped Only</option>
+              <option value="unverified">Unverified Only</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Search County</label>
+            <input type="text" id="searchCounty" placeholder="Search by name...">
+          </div>
+        </div>
+        <div class="filter-actions">
+          <button class="btn btn-primary" onclick="applyFilters()">Apply Filters</button>
+          <button class="btn btn-secondary" onclick="resetFilters()">Reset</button>
+          <button class="btn btn-secondary" onclick="exportToCSV()">Export to CSV</button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <div class="table-header">
+          <h3>Counties</h3>
+          <span class="count" id="browserCount">0 counties</span>
+        </div>
+        <div style="overflow-x: auto;">
+          <table id="countyTable">
+            <thead>
+              <tr>
+                <th class="sortable" data-field="r">Rank</th>
+                <th class="sortable" data-field="c">County</th>
+                <th class="sortable" data-field="s">State</th>
+                <th class="sortable" data-field="rg">Regime</th>
+                <th class="sortable" data-field="pop">Population</th>
+                <th class="sortable" data-field="ir">Interest Rate</th>
+                <th>Phone</th>
+                <th>Website</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="countyTableBody">
+              <tr><td colspan="9" class="loading"><div class="spinner"></div><div>Loading counties...</div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Data Quality Tab -->
+    <div class="tab-panel" id="quality">
+      <h3 style="margin-bottom: 20px; font-size: 18px;">Field Coverage Analysis</h3>
+      <div class="quality-grid" id="qualityGrid">
+        <div class="loading"><div class="spinner"></div><div>Loading quality metrics...</div></div>
+      </div>
+    </div>
+
+    <!-- Rankings Tab -->
+    <div class="tab-panel" id="rankings">
+      <h3 style="margin-bottom: 20px; font-size: 18px;">Top Counties by Population</h3>
+      <div class="table-container" style="margin-bottom: 24px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>County</th>
+              <th>State</th>
+              <th>Population</th>
+              <th>Regime</th>
+              <th>Interest Rate</th>
+            </tr>
+          </thead>
+          <tbody id="topCountiesBody"></tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-bottom: 20px; font-size: 18px;">Highest Interest Rates (Tax Lien States)</h3>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>County</th>
+              <th>State</th>
+              <th>Interest Rate</th>
+              <th>Population</th>
+              <th>Phone</th>
+            </tr>
+          </thead>
+          <tbody id="topRatesBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // This will be replaced with actual data from the COMPRESSED file
+    let countyData = [];
+    let filteredData = [];
+    let currentSort = { field: 'r', direction: 'asc' };
+
+    // Field name mappings (for display)
+    const FIELD_NAMES = {
+      r: 'Rank', c: 'County', s: 'State', g: 'GEOID', rg: 'Regime',
+      pop: 'Population', v: 'Verified', dq: 'Data Quality', p: 'Phone',
+      e: 'Emails', w: 'Websites', prc: 'Public Records Contact',
+      rd: 'Redemption Period', ir: 'Interest Rate', af: 'Auction Frequency',
+      at: 'Auction Type', mb: 'Minimum Bid', rr: 'Registration Required',
+      pm: 'Payment Methods', sr: 'Special Rules', ad: 'Auction Date',
+      cr: 'County Rate', crg: 'County Registration', cd: 'County Deposit',
+      al: 'Auction Location', cc: 'County Contact', cw: 'County Website',
+      ru: 'Rules URL', ls: 'Last Scraped', lu: 'Last Updated'
+    };
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', async () => {
+      await loadData();
+      setupTabs();
+      setupTableSort();
+      populateStateFilter();
+      updateOverview();
+      updateDataQuality();
+      updateRankings();
+      renderTable();
+    });
+
+    async function loadData() {
+      // In production, this loads from the embedded resource
+      // For now, using placeholder data
+      const response = await fetch('/tmp/county-data-sample.json');
+      countyData = await response.json();
+      filteredData = [...countyData];
+
+      console.log(`Loaded ${countyData.length} counties`);
+    }
+
+    function setupTabs() {
+      document.querySelectorAll('.tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+          document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+          tab.classList.add('active');
+          document.getElementById(tab.dataset.tab).classList.add('active');
+        });
+      });
+    }
+
+    function setupTableSort() {
+      document.querySelectorAll('th.sortable').forEach(th => {
+        th.addEventListener('click', () => {
+          const field = th.dataset.field;
+          if (currentSort.field === field) {
+            currentSort.direction = currentSort.direction === 'asc' ? 'desc' : 'asc';
+          } else {
+            currentSort.field = field;
+            currentSort.direction = 'asc';
+          }
+          sortTable();
+        });
+      });
+    }
+
+    function sortTable() {
+      const field = currentSort.field;
+      const dir = currentSort.direction === 'asc' ? 1 : -1;
+
+      filteredData.sort((a, b) => {
+        let aVal = a[field];
+        let bVal = b[field];
+
+        // Handle nulls
+        if (aVal === null || aVal === undefined) return 1;
+        if (bVal === null || bVal === undefined) return -1;
+
+        // Numeric comparison
+        if (typeof aVal === 'number' && typeof bVal === 'number') {
+          return (aVal - bVal) * dir;
+        }
+
+        // String comparison
+        return String(aVal).localeCompare(String(bVal)) * dir;
+      });
+
+      // Update UI
+      document.querySelectorAll('th.sortable').forEach(th => {
+        th.classList.remove('sorted-asc', 'sorted-desc');
+        if (th.dataset.field === field) {
+          th.classList.add(currentSort.direction === 'asc' ? 'sorted-asc' : 'sorted-desc');
+        }
+      });
+
+      renderTable();
+    }
+
+    function populateStateFilter() {
+      const states = [...new Set(countyData.map(c => c.s))].sort();
+      const select = document.getElementById('filterState');
+      states.forEach(state => {
+        const option = document.createElement('option');
+        option.value = state;
+        option.textContent = state;
+        select.appendChild(option);
+      });
+    }
+
+    function applyFilters() {
+      const regime = document.getElementById('filterRegime').value;
+      const state = document.getElementById('filterState').value;
+      const quality = document.getElementById('filterQuality').value;
+      const search = document.getElementById('searchCounty').value.toLowerCase();
+
+      filteredData = countyData.filter(county => {
+        const matchesRegime = regime === 'all' || county.rg === regime;
+        const matchesState = state === 'all' || county.s === state;
+        const matchesQuality = quality === 'all' || county.dq === quality;
+        const matchesSearch = search === '' || county.c.toLowerCase().includes(search);
+
+        return matchesRegime && matchesState && matchesQuality && matchesSearch;
+      });
+
+      renderTable();
+    }
+
+    function resetFilters() {
+      document.getElementById('filterRegime').value = 'all';
+      document.getElementById('filterState').value = 'all';
+      document.getElementById('filterQuality').value = 'all';
+      document.getElementById('searchCounty').value = '';
+      filteredData = [...countyData];
+      renderTable();
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById('countyTableBody');
+      tbody.innerHTML = '';
+
+      if (filteredData.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="9" class="empty-state"><h3>No counties found</h3><p>Try adjusting your filters</p></td></tr>';
+        return;
+      }
+
+      document.getElementById('browserCount').textContent = `${filteredData.length} counties`;
+
+      filteredData.forEach(county => {
+        const row = tbody.insertRow();
+        row.innerHTML = `
+          <td>${county.r || '-'}</td>
+          <td><strong>${county.c}</strong></td>
+          <td>${county.s}</td>
+          <td><span class="badge badge-${county.rg}">${county.rg || 'unknown'}</span></td>
+          <td>${county.pop ? county.pop.toLocaleString() : '-'}</td>
+          <td>${county.ir || '-'}</td>
+          <td>${county.p || '-'}</td>
+          <td>${county.cw ? `<a href="${county.cw}" target="_blank">Visit</a>` : '-'}</td>
+          <td><button class="action-btn" onclick="viewCounty('${county.s}', '${county.c}')">View</button></td>
+        `;
+      });
+    }
+
+    function updateOverview() {
+      const total = countyData.length;
+      document.getElementById('totalCounties').textContent = total.toLocaleString();
+
+      const lienCount = countyData.filter(c => c.rg === 'lien').length;
+      const deedCount = countyData.filter(c => c.rg === 'deed').length;
+      const hybridCount = countyData.filter(c => c.rg === 'hybrid').length;
+
+      document.getElementById('lienCount').textContent = lienCount.toLocaleString();
+      document.getElementById('lienPercent').textContent = `${((lienCount / total) * 100).toFixed(1)}%`;
+
+      document.getElementById('deedCount').textContent = deedCount.toLocaleString();
+      document.getElementById('deedPercent').textContent = `${((deedCount / total) * 100).toFixed(1)}%`;
+
+      document.getElementById('hybridCount').textContent = hybridCount.toLocaleString();
+      document.getElementById('hybridPercent').textContent = `${((hybridCount / total) * 100).toFixed(1)}%`;
+
+      const verifiedCount = countyData.filter(c => c.v === true).length;
+      document.getElementById('verifiedCount').textContent = verifiedCount.toLocaleString();
+      document.getElementById('verifiedPercent').textContent = `${((verifiedCount / total) * 100).toFixed(1)}%`;
+
+      const phoneCount = countyData.filter(c => c.p).length;
+      document.getElementById('phoneCount').textContent = phoneCount.toLocaleString();
+      document.getElementById('phonePercent').textContent = `${((phoneCount / total) * 100).toFixed(1)}%`;
+
+      const websiteCount = countyData.filter(c => c.cw).length;
+      document.getElementById('websiteCount').textContent = websiteCount.toLocaleString();
+      document.getElementById('websitePercent').textContent = `${((websiteCount / total) * 100).toFixed(1)}%`;
+
+      // Calculate average interest rate
+      const withRates = countyData.filter(c => c.ir && c.ir !== '-');
+      if (withRates.length > 0) {
+        const avgRate = withRates.reduce((sum, c) => {
+          const rate = parseFloat(c.ir.replace('%', ''));
+          return sum + (isNaN(rate) ? 0 : rate);
+        }, 0) / withRates.length;
+        document.getElementById('avgInterest').textContent = avgRate.toFixed(1) + '%';
+      }
+    }
+
+    function updateDataQuality() {
+      const grid = document.getElementById('qualityGrid');
+      grid.innerHTML = '';
+
+      // Calculate field coverage
+      const fields = ['p', 'cw', 'ir', 'ad', 'rd', 'at', 'crg', 'cc', 'af', 'ru', 'al', 'cd', 'prc'];
+
+      fields.forEach(field => {
+        const populated = countyData.filter(c => c[field]).length;
+        const percentage = (populated / countyData.length) * 100;
+        const level = percentage >= 80 ? 'high' : percentage >= 50 ? 'medium' : 'low';
+
+        const card = document.createElement('div');
+        card.className = 'quality-card';
+        card.innerHTML = `
+          <h4>
+            <span>${FIELD_NAMES[field]}</span>
+            <span>${percentage.toFixed(1)}%</span>
+          </h4>
+          <div class="progress-bar">
+            <div class="progress-fill ${level}" style="width: ${percentage}%"></div>
+          </div>
+          <div class="stat-meta">${populated.toLocaleString()} of ${countyData.length.toLocaleString()} counties</div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function updateRankings() {
+      // Top counties by population
+      const topByPop = [...countyData]
+        .filter(c => c.pop > 0)
+        .sort((a, b) => b.pop - a.pop)
+        .slice(0, 10);
+
+      const topBody = document.getElementById('topCountiesBody');
+      topBody.innerHTML = '';
+      topByPop.forEach((county, index) => {
+        const row = topBody.insertRow();
+        row.innerHTML = `
+          <td>${index + 1}</td>
+          <td><strong>${county.c}</strong></td>
+          <td>${county.s}</td>
+          <td>${county.pop.toLocaleString()}</td>
+          <td><span class="badge badge-${county.rg}">${county.rg}</span></td>
+          <td>${county.ir || '-'}</td>
+        `;
+      });
+
+      // Top interest rates
+      const topByRate = [...countyData]
+        .filter(c => c.rg === 'lien' && c.ir)
+        .sort((a, b) => {
+          const aRate = parseFloat(a.ir.replace('%', ''));
+          const bRate = parseFloat(b.ir.replace('%', ''));
+          return bRate - aRate;
+        })
+        .slice(0, 10);
+
+      const ratesBody = document.getElementById('topRatesBody');
+      ratesBody.innerHTML = '';
+      topByRate.forEach(county => {
+        const row = ratesBody.insertRow();
+        row.innerHTML = `
+          <td><strong>${county.c}</strong></td>
+          <td>${county.s}</td>
+          <td>${county.ir}</td>
+          <td>${county.pop ? county.pop.toLocaleString() : '-'}</td>
+          <td>${county.p || '-'}</td>
+        `;
+      });
+    }
+
+    function viewCounty(state, county) {
+      alert(`County detail view for ${county}, ${state} - Coming soon!`);
+    }
+
+    function exportToCSV() {
+      const headers = ['Rank', 'County', 'State', 'Regime', 'Population', 'Interest Rate', 'Phone', 'Website'];
+      const rows = filteredData.map(c => [
+        c.r, c.c, c.s, c.rg, c.pop, c.ir || '', c.p || '', c.cw || ''
+      ]);
+
+      const csv = [headers, ...rows].map(row => row.join(',')).join('\n');
+      const blob = new Blob([csv], { type: 'text/csv' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'tax-liens-counties.csv';
+      a.click();
+    }
+  </script>
+</body>
+</html>

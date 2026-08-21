@@ -1,0 +1,409 @@
+# Seller Scoring Weights (Total: 100 points)
+
+seller:
+  # Ownership/Equity Category (25 points total)
+  ownership_equity:
+    weight: 25
+    factors:
+      hold_period:
+        weight: 10
+        thresholds:
+          excellent: 10  # 10+ years
+          good: 7        # 7-10 years
+          average: 5     # 5-7 years
+          low: 3         # 3-5 years
+          minimal: 0     # <3 years
+
+      appreciation:
+        weight: 10
+        thresholds:
+          excellent: 10  # 2x+ purchase price
+          good: 7        # 1.5-2x purchase price
+          average: 5     # 1.25-1.5x purchase price
+          low: 3         # 1.1-1.25x purchase price
+          minimal: 0     # <1.1x purchase price
+
+      equity_position:
+        weight: 5
+        thresholds:
+          excellent: 5   # 70%+ equity
+          good: 4        # 60-70% equity
+          average: 3     # 50-60% equity
+          low: 2         # 40-50% equity
+          minimal: 0     # <40% equity
+
+  # Investor Characteristics (20 points total)
+  investor_characteristics:
+    weight: 20
+    factors:
+      absentee_ownership:
+        weight: 5
+        points:
+          different_state: 5
+          different_county: 3
+          same_county: 0
+
+      entity_ownership:
+        weight: 5
+        points:
+          llc_corp: 5
+          trust: 4
+          partnership: 3
+          individual: 0
+
+      portfolio_size:
+        weight: 5
+        thresholds:
+          excellent: 5   # 5+ properties
+          good: 4        # 3-4 properties
+          average: 3     # 2 properties
+          low: 0         # 1 property
+
+      repeat_investor:
+        weight: 5
+        points:
+          multiple_acquisitions: 5
+          single_acquisition: 2
+          no_pattern: 0
+
+  # Disposition Signals (25 points total)
+  disposition_signals:
+    weight: 25
+    factors:
+      listing_history:
+        weight: 10
+        points:
+          recent_listing: 10       # Listed within 90 days
+          expired_listing: 8       # Expired within 180 days
+          withdrawn_listing: 6     # Withdrawn within 180 days
+          price_reduction: 7       # Recent price reduction
+          no_listing: 0
+
+      portfolio_activity:
+        weight: 5
+        points:
+          recent_sale: 5           # Sold another property within 180 days
+          multiple_sales: 4        # Multiple sales in past year
+          no_activity: 0
+
+      market_exit_signals:
+        weight: 5
+        points:
+          selling_multiple: 5      # Multiple properties listed
+          consolidating: 4         # Pattern of consolidation
+          no_signals: 0
+
+      ownership_changes:
+        weight: 5
+        points:
+          entity_restructure: 5    # Recent LLC/corp changes
+          title_transfer: 3        # Recent title activity
+          no_changes: 0
+
+  # 1031 Suitability (20 points total)
+  suitability_1031:
+    weight: 20
+    factors:
+      property_classification:
+        weight: 10
+        points:
+          investment_rental: 10    # Clear rental/investment use
+          business_property: 9     # Business/commercial use
+          mixed_use: 6             # Some personal use possible
+          primary_residence: 0     # Primary residence (not eligible)
+
+      tax_motivation:
+        weight: 5
+        points:
+          high_gain: 5             # Large unrealized gain
+          moderate_gain: 3         # Moderate gain
+          low_gain: 1              # Minimal gain
+
+      portfolio_patterns:
+        weight: 5
+        points:
+          consolidation: 5         # Selling small, buying large
+          upgrade: 4               # Trading up pattern
+          diversification: 3       # Geographic diversification
+          no_pattern: 0
+
+  # Data Confidence (10 points total)
+  data_confidence:
+    weight: 10
+    factors:
+      source_reliability:
+        weight: 5
+        points:
+          county_records: 5        # Official county records
+          public_records: 4        # Public records
+          estimated: 2             # Estimated/inferred
+          unknown: 0
+
+      data_completeness:
+        weight: 5
+        thresholds:
+          excellent: 5             # 90%+ fields populated
+          good: 4                  # 75-90% fields populated
+          average: 3               # 60-75% fields populated
+          low: 2                   # 40-60% fields populated
+          minimal: 0               # <40% fields populated
+
+# Buyer Scoring Weights (Total: 100 points)
+
+buyer:
+  # Recent Activity (30 points total)
+  recent_activity:
+    weight: 30
+    factors:
+      recent_disposition:
+        weight: 15
+        thresholds:
+          critical: 15             # Within 30 days (1031 urgent!)
+          urgent: 12               # 30-90 days
+          active: 8                # 90-180 days
+          moderate: 4              # 180-365 days
+          low: 0                   # >365 days
+
+      recent_acquisition:
+        weight: 10
+        thresholds:
+          very_active: 10          # Acquired within 90 days
+          active: 7                # Acquired within 180 days
+          moderate: 4              # Acquired within 365 days
+          low: 0                   # No recent acquisitions
+
+      transaction_frequency:
+        weight: 5
+        thresholds:
+          very_high: 5             # 6+ transactions/year
+          high: 4                  # 3-5 transactions/year
+          moderate: 3              # 2 transactions/year
+          low: 1                   # 1 transaction/year
+          minimal: 0               # <1 transaction/year
+
+  # Portfolio Characteristics (25 points total)
+  portfolio_characteristics:
+    weight: 25
+    factors:
+      portfolio_size:
+        weight: 10
+        thresholds:
+          institutional: 10        # 10+ properties
+          large: 8                 # 5-9 properties
+          medium: 5                # 3-4 properties
+          small: 3                 # 2 properties
+          individual: 0            # 1 property
+
+      expansion_pattern:
+        weight: 10
+        points:
+          rapid_growth: 10         # 3+ acquisitions in past year
+          steady_growth: 7         # 2 acquisitions in past year
+          slow_growth: 4           # 1 acquisition in past year
+          stable: 0                # No growth
+
+      geographic_focus:
+        weight: 5
+        points:
+          concentrated: 5          # All properties in 1-2 markets
+          regional: 3              # Properties in 3-5 markets
+          diversified: 1           # Properties in 6+ markets
+
+  # 1031 Urgency (25 points total)
+  urgency_1031:
+    weight: 25
+    factors:
+      confirmed_disposition:
+        weight: 15
+        points:
+          confirmed_sale: 15       # Confirmed sale/disposition
+          likely_sale: 10          # Strong indicators
+          possible_sale: 5         # Weak indicators
+          no_evidence: 0
+
+      deadline_proximity:
+        weight: 10
+        thresholds:
+          critical: 10             # <45 days until deadline
+          urgent: 8                # 45-90 days until deadline
+          moderate: 5              # 90-135 days until deadline
+          low: 2                   # 135-180 days until deadline
+          no_deadline: 0           # No known deadline
+
+  # Acquisition Criteria (15 points total)
+  acquisition_criteria:
+    weight: 15
+    factors:
+      clear_preferences:
+        weight: 10
+        points:
+          well_defined: 10         # Clear property type, geography, price range
+          partially_defined: 6     # Some preferences known
+          unclear: 2               # Limited information
+          unknown: 0               # No information
+
+      deal_size_known:
+        weight: 5
+        points:
+          precise: 5               # Precise typical deal size known
+          range_known: 3           # Range known
+          estimated: 1             # Estimated from history
+          unknown: 0               # No information
+
+  # Data Confidence (5 points total)
+  data_confidence:
+    weight: 5
+    factors:
+      source_reliability:
+        weight: 5
+        points:
+          verified: 5              # Verified from multiple sources
+          public_records: 4        # Public records
+          estimated: 2             # Estimated/inferred
+          unknown: 0
+
+# Area Opportunity Scoring (Total: 100 points)
+
+area:
+  # Seller Concentration (30 points total)
+  seller_concentration:
+    weight: 30
+    factors:
+      high_equity_density:
+        weight: 15
+        thresholds:
+          excellent: 15            # 50+ high-equity owners per 1,000 residents
+          good: 12                 # 30-50 per 1,000
+          average: 8               # 15-30 per 1,000
+          low: 4                   # 5-15 per 1,000
+          minimal: 0               # <5 per 1,000
+
+      absentee_rate:
+        weight: 10
+        thresholds:
+          excellent: 10            # 40%+ absentee rate
+          good: 8                  # 30-40% absentee rate
+          average: 5               # 20-30% absentee rate
+          low: 3                   # 10-20% absentee rate
+          minimal: 0               # <10% absentee rate
+
+      average_hold_period:
+        weight: 5
+        thresholds:
+          excellent: 5             # 10+ years average
+          good: 4                  # 7-10 years average
+          average: 3               # 5-7 years average
+          low: 1                   # 3-5 years average
+          minimal: 0               # <3 years average
+
+  # Buyer Activity (25 points total)
+  buyer_activity:
+    weight: 25
+    factors:
+      transaction_volume:
+        weight: 15
+        thresholds:
+          very_high: 15            # 100+ sales/month
+          high: 12                 # 50-100 sales/month
+          moderate: 8              # 25-50 sales/month
+          low: 4                   # 10-25 sales/month
+          minimal: 0               # <10 sales/month
+
+      active_buyer_count:
+        weight: 10
+        thresholds:
+          excellent: 10            # 50+ active buyers identified
+          good: 8                  # 25-50 active buyers
+          average: 5               # 10-25 active buyers
+          low: 3                   # 5-10 active buyers
+          minimal: 0               # <5 active buyers
+
+  # Market Fundamentals (25 points total)
+  market_fundamentals:
+    weight: 25
+    factors:
+      population_growth:
+        weight: 10
+        thresholds:
+          excellent: 10            # 3%+ annual growth
+          good: 8                  # 2-3% annual growth
+          average: 5               # 1-2% annual growth
+          low: 3                   # 0-1% annual growth
+          declining: 0             # Negative growth
+
+      employment_growth:
+        weight: 10
+        thresholds:
+          excellent: 10            # 3%+ annual growth
+          good: 8                  # 2-3% annual growth
+          average: 5               # 1-2% annual growth
+          low: 3                   # 0-1% annual growth
+          declining: 0             # Negative growth
+
+      cap_rate_trends:
+        weight: 5
+        points:
+          compressing: 5           # Cap rates declining (prices up)
+          stable: 3                # Stable cap rates
+          expanding: 0             # Cap rates rising (prices down)
+
+  # Investment Attractiveness (15 points total)
+  investment_attractiveness:
+    weight: 15
+    factors:
+      regulatory_environment:
+        weight: 5
+        points:
+          landlord_friendly: 5     # Pro-landlord regulations
+          neutral: 3               # Neutral regulations
+          tenant_friendly: 1       # Tenant-friendly regulations
+
+      property_tax_environment:
+        weight: 5
+        points:
+          low_taxes: 5             # <1% effective rate
+          moderate_taxes: 3        # 1-2% effective rate
+          high_taxes: 1            # >2% effective rate
+
+      insurance_market:
+        weight: 5
+        points:
+          stable: 5                # Stable insurance market
+          moderate: 3              # Some challenges
+          difficult: 1             # Insurance crisis/high costs
+
+  # Data Quality (5 points total)
+  data_quality:
+    weight: 5
+    factors:
+      completeness:
+        weight: 5
+        thresholds:
+          excellent: 5             # 90%+ data fields populated
+          good: 4                  # 75-90% populated
+          average: 3               # 60-75% populated
+          low: 2                   # 40-60% populated
+          minimal: 0               # <40% populated
+
+# Classification Thresholds
+
+classification:
+  seller:
+    probability_1031:
+      high: 70      # Score 70+ = High probability
+      medium: 40    # Score 40-69 = Medium probability
+      low: 0        # Score <40 = Low probability
+
+  buyer:
+    urgency:
+      critical: 80  # Score 80+ = Critical urgency
+      high: 60      # Score 60-79 = High urgency
+      moderate: 40  # Score 40-59 = Moderate urgency
+      low: 0        # Score <40 = Low urgency
+
+  area:
+    priority:
+      a_tier: 75    # Score 75+ = A-tier (highest priority)
+      b_tier: 60    # Score 60-74 = B-tier (strong secondary)
+      c_tier: 40    # Score 40-59 = C-tier (monitor)
+      d_tier: 0     # Score <40 = D-tier (low priority)

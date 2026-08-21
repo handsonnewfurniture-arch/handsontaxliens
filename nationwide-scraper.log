@@ -1,0 +1,1123 @@
+📊 Loaded 3143 US counties
+
+🇺🇸 ═══════════════════════════════════════════════════════════
+   NATIONWIDE TAX LIEN/DEED DATA COLLECTION
+   Scraping ALL 3,143 US Counties
+═══════════════════════════════════════════════════════════
+
+[1/3143] Aleutians East, AK
+   ❌ getaddrinfo ENOTFOUND aleutianseastassessor.ak.gov
+[2/3143] Aleutians West, AK
+   ❌ getaddrinfo ENOTFOUND aleutianswestassessor.ak.gov
+[3/3143] Anchorage, AK
+   ❌ getaddrinfo ENOTFOUND anchorageassessor.ak.gov
+[4/3143] Bethel, AK
+   ❌ getaddrinfo ENOTFOUND bethelassessor.ak.gov
+[5/3143] Bristol Bay, AK
+   ❌ getaddrinfo ENOTFOUND bristolbayassessor.ak.gov
+[6/3143] Chugach, AK
+   ❌ getaddrinfo ENOTFOUND chugachassessor.ak.gov
+[7/3143] Copper River, AK
+   ❌ getaddrinfo ENOTFOUND copperriverassessor.ak.gov
+[8/3143] Denali, AK
+   ❌ getaddrinfo ENOTFOUND denaliassessor.ak.gov
+[9/3143] Dillingham, AK
+   ❌ getaddrinfo ENOTFOUND dillinghamassessor.ak.gov
+[10/3143] Fairbanks North Star, AK
+   ❌ getaddrinfo ENOTFOUND fairbanksnorthstarassessor.ak.gov
+[11/3143] Haines, AK
+   ❌ getaddrinfo ENOTFOUND hainesassessor.ak.gov
+[12/3143] Hoonah-Angoon, AK
+   ❌ getaddrinfo ENOTFOUND hoonahangoonassessor.ak.gov
+[13/3143] Juneau City and, AK
+   ❌ getaddrinfo ENOTFOUND juneaucityandassessor.ak.gov
+[14/3143] Kenai Peninsula, AK
+   ❌ getaddrinfo ENOTFOUND kenaipeninsulaassessor.ak.gov
+[15/3143] Ketchikan Gateway, AK
+   ❌ getaddrinfo ENOTFOUND ketchikangatewayassessor.ak.gov
+[16/3143] Kodiak Island, AK
+   ❌ getaddrinfo ENOTFOUND kodiakislandassessor.ak.gov
+[17/3143] Kusilvak, AK
+   ❌ getaddrinfo ENOTFOUND kusilvakassessor.ak.gov
+[18/3143] Lake and Peninsula, AK
+   ❌ getaddrinfo ENOTFOUND lakeandpeninsulaassessor.ak.gov
+[19/3143] Matanuska-Susitna, AK
+   ❌ getaddrinfo ENOTFOUND matanuskasusitnaassessor.ak.gov
+[20/3143] Nome, AK
+   ❌ getaddrinfo ENOTFOUND nomeassessor.ak.gov
+[21/3143] North Slope, AK
+   ❌ getaddrinfo ENOTFOUND northslopeassessor.ak.gov
+[22/3143] Northwest Arctic, AK
+   ❌ getaddrinfo ENOTFOUND northwestarcticassessor.ak.gov
+[23/3143] Petersburg, AK
+   ❌ getaddrinfo ENOTFOUND petersburgassessor.ak.gov
+[24/3143] Prince of Wales-Hyder, AK
+   ❌ getaddrinfo ENOTFOUND princeofwaleshyderassessor.ak.gov
+[25/3143] Sitka City and, AK
+   ❌ getaddrinfo ENOTFOUND sitkacityandassessor.ak.gov
+[26/3143] Skagway, AK
+   ❌ getaddrinfo ENOTFOUND skagwayassessor.ak.gov
+[27/3143] Southeast Fairbanks, AK
+   ❌ getaddrinfo ENOTFOUND southeastfairbanksassessor.ak.gov
+[28/3143] Wrangell City and, AK
+   ❌ getaddrinfo ENOTFOUND wrangellcityandassessor.ak.gov
+[29/3143] Yakutat City and, AK
+   ❌ getaddrinfo ENOTFOUND yakutatcityandassessor.ak.gov
+[30/3143] Yukon-Koyukuk, AK
+   ❌ getaddrinfo ENOTFOUND yukonkoyukukassessor.ak.gov
+[31/3143] Autauga, AL
+   ❌ getaddrinfo ENOTFOUND autaugaassessor.al.gov
+[32/3143] Baldwin, AL
+   ❌ getaddrinfo ENOTFOUND baldwinassessor.al.gov
+[33/3143] Barbour, AL
+   ❌ getaddrinfo ENOTFOUND barbourassessor.al.gov
+[34/3143] Bibb, AL
+   ❌ getaddrinfo ENOTFOUND bibbassessor.al.gov
+[35/3143] Blount, AL
+   ❌ getaddrinfo ENOTFOUND blountassessor.al.gov
+[36/3143] Bullock, AL
+   ❌ getaddrinfo ENOTFOUND bullockassessor.al.gov
+[37/3143] Butler, AL
+   ❌ getaddrinfo ENOTFOUND butlerassessor.al.gov
+[38/3143] Calhoun, AL
+   ❌ getaddrinfo ENOTFOUND calhounassessor.al.gov
+[39/3143] Chambers, AL
+   ❌ getaddrinfo ENOTFOUND chambersassessor.al.gov
+[40/3143] Cherokee, AL
+   ❌ getaddrinfo ENOTFOUND cherokeeassessor.al.gov
+[41/3143] Chilton, AL
+   ❌ getaddrinfo ENOTFOUND chiltonassessor.al.gov
+[42/3143] Choctaw, AL
+   ❌ getaddrinfo ENOTFOUND choctawassessor.al.gov
+[43/3143] Clarke, AL
+   ❌ getaddrinfo ENOTFOUND clarkeassessor.al.gov
+[44/3143] Clay, AL
+   ❌ getaddrinfo ENOTFOUND clayassessor.al.gov
+[45/3143] Cleburne, AL
+   ❌ getaddrinfo ENOTFOUND cleburneassessor.al.gov
+[46/3143] Coffee, AL
+   ❌ getaddrinfo ENOTFOUND coffeeassessor.al.gov
+[47/3143] Colbert, AL
+   ❌ getaddrinfo ENOTFOUND colbertassessor.al.gov
+[48/3143] Conecuh, AL
+   ❌ getaddrinfo ENOTFOUND conecuhassessor.al.gov
+[49/3143] Coosa, AL
+   ❌ getaddrinfo ENOTFOUND coosaassessor.al.gov
+[50/3143] Covington, AL
+   ❌ getaddrinfo ENOTFOUND covingtonassessor.al.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 50/3143 (1.6%)
+⏱️  Elapsed: 1.2 min | Rate: 41.7 counties/min
+⏳ Est. Remaining: 74 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[51/3143] Crenshaw, AL
+   ❌ getaddrinfo ENOTFOUND crenshawassessor.al.gov
+[52/3143] Cullman, AL
+   ❌ getaddrinfo ENOTFOUND cullmanassessor.al.gov
+[53/3143] Dale, AL
+   ❌ getaddrinfo ENOTFOUND daleassessor.al.gov
+[54/3143] Dallas, AL
+   ❌ getaddrinfo ENOTFOUND dallasassessor.al.gov
+[55/3143] DeKalb, AL
+   ❌ getaddrinfo ENOTFOUND dekalbassessor.al.gov
+[56/3143] Elmore, AL
+   ❌ getaddrinfo ENOTFOUND elmoreassessor.al.gov
+[57/3143] Escambia, AL
+   ❌ getaddrinfo ENOTFOUND escambiaassessor.al.gov
+[58/3143] Etowah, AL
+   ❌ getaddrinfo ENOTFOUND etowahassessor.al.gov
+[59/3143] Fayette, AL
+   ❌ getaddrinfo ENOTFOUND fayetteassessor.al.gov
+[60/3143] Franklin, AL
+   ❌ getaddrinfo ENOTFOUND franklinassessor.al.gov
+[61/3143] Geneva, AL
+   ❌ getaddrinfo ENOTFOUND genevaassessor.al.gov
+[62/3143] Greene, AL
+   ❌ getaddrinfo ENOTFOUND greeneassessor.al.gov
+[63/3143] Hale, AL
+   ❌ getaddrinfo ENOTFOUND haleassessor.al.gov
+[64/3143] Henry, AL
+   ❌ getaddrinfo ENOTFOUND henryassessor.al.gov
+[65/3143] Houston, AL
+   ❌ getaddrinfo ENOTFOUND houstonassessor.al.gov
+[66/3143] Jackson, AL
+   ❌ getaddrinfo ENOTFOUND jacksonassessor.al.gov
+[67/3143] Jefferson, AL
+   ❌ getaddrinfo ENOTFOUND jeffersonassessor.al.gov
+[68/3143] Lamar, AL
+   ❌ getaddrinfo ENOTFOUND lamarassessor.al.gov
+[69/3143] Lauderdale, AL
+   ❌ getaddrinfo ENOTFOUND lauderdaleassessor.al.gov
+[70/3143] Lawrence, AL
+   ❌ getaddrinfo ENOTFOUND lawrenceassessor.al.gov
+[71/3143] Lee, AL
+   ❌ getaddrinfo ENOTFOUND leeassessor.al.gov
+[72/3143] Limestone, AL
+   ❌ getaddrinfo ENOTFOUND limestoneassessor.al.gov
+[73/3143] Lowndes, AL
+   ❌ getaddrinfo ENOTFOUND lowndesassessor.al.gov
+[74/3143] Macon, AL
+   ❌ getaddrinfo ENOTFOUND maconassessor.al.gov
+[75/3143] Madison, AL
+   ❌ getaddrinfo ENOTFOUND madisonassessor.al.gov
+[76/3143] Marengo, AL
+   ❌ getaddrinfo ENOTFOUND marengoassessor.al.gov
+[77/3143] Marion, AL
+   ❌ getaddrinfo ENOTFOUND marionassessor.al.gov
+[78/3143] Marshall, AL
+   ❌ getaddrinfo ENOTFOUND marshallassessor.al.gov
+[79/3143] Mobile, AL
+   ❌ getaddrinfo ENOTFOUND mobileassessor.al.gov
+[80/3143] Monroe, AL
+   ❌ getaddrinfo ENOTFOUND monroeassessor.al.gov
+[81/3143] Montgomery, AL
+   ❌ getaddrinfo ENOTFOUND montgomeryassessor.al.gov
+[82/3143] Morgan, AL
+   ❌ getaddrinfo ENOTFOUND morganassessor.al.gov
+[83/3143] Perry, AL
+   ❌ getaddrinfo ENOTFOUND perryassessor.al.gov
+[84/3143] Pickens, AL
+   ❌ getaddrinfo ENOTFOUND pickensassessor.al.gov
+[85/3143] Pike, AL
+   ❌ getaddrinfo ENOTFOUND pikeassessor.al.gov
+[86/3143] Randolph, AL
+   ❌ getaddrinfo ENOTFOUND randolphassessor.al.gov
+[87/3143] Russell, AL
+   ❌ getaddrinfo ENOTFOUND russellassessor.al.gov
+[88/3143] Shelby, AL
+   ❌ getaddrinfo ENOTFOUND shelbyassessor.al.gov
+[89/3143] St. Clair, AL
+   ❌ getaddrinfo ENOTFOUND stclairassessor.al.gov
+[90/3143] Sumter, AL
+   ❌ getaddrinfo ENOTFOUND sumterassessor.al.gov
+[91/3143] Talladega, AL
+   ❌ getaddrinfo ENOTFOUND talladegaassessor.al.gov
+[92/3143] Tallapoosa, AL
+   ❌ getaddrinfo ENOTFOUND tallapoosaassessor.al.gov
+[93/3143] Tuscaloosa, AL
+   ❌ getaddrinfo ENOTFOUND tuscaloosaassessor.al.gov
+[94/3143] Walker, AL
+   ❌ getaddrinfo ENOTFOUND walkerassessor.al.gov
+[95/3143] Washington, AL
+   ❌ getaddrinfo ENOTFOUND washingtonassessor.al.gov
+[96/3143] Wilcox, AL
+   ❌ getaddrinfo ENOTFOUND wilcoxassessor.al.gov
+[97/3143] Winston, AL
+   ❌ getaddrinfo ENOTFOUND winstonassessor.al.gov
+[98/3143] Arkansas, AR
+   ❌ getaddrinfo ENOTFOUND arkansasassessor.ar.gov
+[99/3143] Ashley, AR
+   ❌ getaddrinfo ENOTFOUND ashleyassessor.ar.gov
+[100/3143] Baxter, AR
+   ❌ getaddrinfo ENOTFOUND baxterassessor.ar.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 100/3143 (3.2%)
+⏱️  Elapsed: 2.6 min | Rate: 38.5 counties/min
+⏳ Est. Remaining: 79 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[101/3143] Benton, AR
+   ❌ getaddrinfo ENOTFOUND bentonassessor.ar.gov
+[102/3143] Boone, AR
+   ❌ getaddrinfo ENOTFOUND booneassessor.ar.gov
+[103/3143] Bradley, AR
+   ❌ getaddrinfo ENOTFOUND bradleyassessor.ar.gov
+[104/3143] Calhoun, AR
+   ❌ getaddrinfo ENOTFOUND calhounassessor.ar.gov
+[105/3143] Carroll, AR
+   ❌ getaddrinfo ENOTFOUND carrollassessor.ar.gov
+[106/3143] Chicot, AR
+   ❌ getaddrinfo ENOTFOUND chicotassessor.ar.gov
+[107/3143] Clark, AR
+   ❌ getaddrinfo ENOTFOUND clarkassessor.ar.gov
+[108/3143] Clay, AR
+   ❌ getaddrinfo ENOTFOUND clayassessor.ar.gov
+[109/3143] Cleburne, AR
+   ❌ getaddrinfo ENOTFOUND cleburneassessor.ar.gov
+[110/3143] Cleveland, AR
+   ❌ getaddrinfo ENOTFOUND clevelandassessor.ar.gov
+[111/3143] Columbia, AR
+   ❌ getaddrinfo ENOTFOUND columbiaassessor.ar.gov
+[112/3143] Conway, AR
+   ❌ getaddrinfo ENOTFOUND conwayassessor.ar.gov
+[113/3143] Craighead, AR
+   ❌ getaddrinfo ENOTFOUND craigheadassessor.ar.gov
+[114/3143] Crawford, AR
+   ❌ getaddrinfo ENOTFOUND crawfordassessor.ar.gov
+[115/3143] Crittenden, AR
+   ❌ getaddrinfo ENOTFOUND crittendenassessor.ar.gov
+[116/3143] Cross, AR
+   ❌ getaddrinfo ENOTFOUND crossassessor.ar.gov
+[117/3143] Dallas, AR
+   ❌ getaddrinfo ENOTFOUND dallasassessor.ar.gov
+[118/3143] Desha, AR
+   ❌ getaddrinfo ENOTFOUND deshaassessor.ar.gov
+[119/3143] Drew, AR
+   ❌ getaddrinfo ENOTFOUND drewassessor.ar.gov
+[120/3143] Faulkner, AR
+   ❌ getaddrinfo ENOTFOUND faulknerassessor.ar.gov
+[121/3143] Franklin, AR
+   ❌ getaddrinfo ENOTFOUND franklinassessor.ar.gov
+[122/3143] Fulton, AR
+   ❌ getaddrinfo ENOTFOUND fultonassessor.ar.gov
+[123/3143] Garland, AR
+   ❌ getaddrinfo ENOTFOUND garlandassessor.ar.gov
+[124/3143] Grant, AR
+   ❌ getaddrinfo ENOTFOUND grantassessor.ar.gov
+[125/3143] Greene, AR
+   ❌ getaddrinfo ENOTFOUND greeneassessor.ar.gov
+[126/3143] Hempstead, AR
+   ❌ getaddrinfo ENOTFOUND hempsteadassessor.ar.gov
+[127/3143] Hot Spring, AR
+   ❌ getaddrinfo ENOTFOUND hotspringassessor.ar.gov
+[128/3143] Howard, AR
+   ❌ getaddrinfo ENOTFOUND howardassessor.ar.gov
+[129/3143] Independence, AR
+   ❌ getaddrinfo ENOTFOUND independenceassessor.ar.gov
+[130/3143] Izard, AR
+   ❌ getaddrinfo ENOTFOUND izardassessor.ar.gov
+[131/3143] Jackson, AR
+   ❌ getaddrinfo ENOTFOUND jacksonassessor.ar.gov
+[132/3143] Jefferson, AR
+   ❌ getaddrinfo ENOTFOUND jeffersonassessor.ar.gov
+[133/3143] Johnson, AR
+   ❌ getaddrinfo ENOTFOUND johnsonassessor.ar.gov
+[134/3143] Lafayette, AR
+   ❌ getaddrinfo ENOTFOUND lafayetteassessor.ar.gov
+[135/3143] Lawrence, AR
+   ❌ getaddrinfo ENOTFOUND lawrenceassessor.ar.gov
+[136/3143] Lee, AR
+   ❌ getaddrinfo ENOTFOUND leeassessor.ar.gov
+[137/3143] Lincoln, AR
+   ❌ getaddrinfo ENOTFOUND lincolnassessor.ar.gov
+[138/3143] Little River, AR
+   ❌ getaddrinfo ENOTFOUND littleriverassessor.ar.gov
+[139/3143] Logan, AR
+   ❌ getaddrinfo ENOTFOUND loganassessor.ar.gov
+[140/3143] Lonoke, AR
+   ❌ getaddrinfo ENOTFOUND lonokeassessor.ar.gov
+[141/3143] Madison, AR
+   ❌ getaddrinfo ENOTFOUND madisonassessor.ar.gov
+[142/3143] Marion, AR
+   ❌ getaddrinfo ENOTFOUND marionassessor.ar.gov
+[143/3143] Miller, AR
+   ❌ getaddrinfo ENOTFOUND millerassessor.ar.gov
+[144/3143] Mississippi, AR
+   ❌ getaddrinfo ENOTFOUND mississippiassessor.ar.gov
+[145/3143] Monroe, AR
+   ❌ getaddrinfo ENOTFOUND monroeassessor.ar.gov
+[146/3143] Montgomery, AR
+   ❌ getaddrinfo ENOTFOUND montgomeryassessor.ar.gov
+[147/3143] Nevada, AR
+   ❌ getaddrinfo ENOTFOUND nevadaassessor.ar.gov
+[148/3143] Newton, AR
+   ❌ getaddrinfo ENOTFOUND newtonassessor.ar.gov
+[149/3143] Ouachita, AR
+   ❌ getaddrinfo ENOTFOUND ouachitaassessor.ar.gov
+[150/3143] Perry, AR
+   ❌ getaddrinfo ENOTFOUND perryassessor.ar.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 150/3143 (4.8%)
+⏱️  Elapsed: 3.9 min | Rate: 38.5 counties/min
+⏳ Est. Remaining: 78 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[151/3143] Phillips, AR
+   ❌ getaddrinfo ENOTFOUND phillipsassessor.ar.gov
+[152/3143] Pike, AR
+   ❌ getaddrinfo ENOTFOUND pikeassessor.ar.gov
+[153/3143] Poinsett, AR
+   ❌ getaddrinfo ENOTFOUND poinsettassessor.ar.gov
+[154/3143] Polk, AR
+   ❌ getaddrinfo ENOTFOUND polkassessor.ar.gov
+[155/3143] Pope, AR
+   ❌ getaddrinfo ENOTFOUND popeassessor.ar.gov
+[156/3143] Prairie, AR
+   ❌ getaddrinfo ENOTFOUND prairieassessor.ar.gov
+[157/3143] Pulaski, AR
+   ❌ getaddrinfo ENOTFOUND pulaskiassessor.ar.gov
+[158/3143] Randolph, AR
+   ❌ getaddrinfo ENOTFOUND randolphassessor.ar.gov
+[159/3143] Saline, AR
+   ❌ getaddrinfo ENOTFOUND salineassessor.ar.gov
+[160/3143] Scott, AR
+   ❌ getaddrinfo ENOTFOUND scottassessor.ar.gov
+[161/3143] Searcy, AR
+   ❌ getaddrinfo ENOTFOUND searcyassessor.ar.gov
+[162/3143] Sebastian, AR
+   ❌ getaddrinfo ENOTFOUND sebastianassessor.ar.gov
+[163/3143] Sevier, AR
+   ❌ getaddrinfo ENOTFOUND sevierassessor.ar.gov
+[164/3143] Sharp, AR
+   ❌ getaddrinfo ENOTFOUND sharpassessor.ar.gov
+[165/3143] St. Francis, AR
+   ❌ getaddrinfo ENOTFOUND stfrancisassessor.ar.gov
+[166/3143] Stone, AR
+   ❌ getaddrinfo ENOTFOUND stoneassessor.ar.gov
+[167/3143] Union, AR
+   ❌ getaddrinfo ENOTFOUND unionassessor.ar.gov
+[168/3143] Van Buren, AR
+   ❌ getaddrinfo ENOTFOUND vanburenassessor.ar.gov
+[169/3143] Washington, AR
+   ❌ getaddrinfo ENOTFOUND washingtonassessor.ar.gov
+[170/3143] White, AR
+   ❌ getaddrinfo ENOTFOUND whiteassessor.ar.gov
+[171/3143] Woodruff, AR
+   ❌ getaddrinfo ENOTFOUND woodruffassessor.ar.gov
+[172/3143] Yell, AR
+   ❌ getaddrinfo ENOTFOUND yellassessor.ar.gov
+[173/3143] Apache, AZ
+   ❌ getaddrinfo ENOTFOUND apacheassessor.az.gov
+[174/3143] Cochise, AZ
+   ❌ getaddrinfo ENOTFOUND cochiseassessor.az.gov
+[175/3143] Coconino, AZ
+   ❌ getaddrinfo ENOTFOUND coconinoassessor.az.gov
+[176/3143] Gila, AZ
+   ❌ getaddrinfo ENOTFOUND gilaassessor.az.gov
+[177/3143] Graham, AZ
+   ❌ getaddrinfo ENOTFOUND grahamassessor.az.gov
+[178/3143] Greenlee, AZ
+   ❌ getaddrinfo ENOTFOUND greenleeassessor.az.gov
+[179/3143] La Paz, AZ
+   ❌ getaddrinfo ENOTFOUND lapazassessor.az.gov
+[180/3143] Maricopa, AZ
+   ❌ getaddrinfo ENOTFOUND maricopaassessor.az.gov
+[181/3143] Mohave, AZ
+   ❌ getaddrinfo ENOTFOUND mohaveassessor.az.gov
+[182/3143] Navajo, AZ
+   ❌ getaddrinfo ENOTFOUND navajoassessor.az.gov
+[183/3143] Pima, AZ
+   ❌ getaddrinfo ENOTFOUND pimaassessor.az.gov
+[184/3143] Pinal, AZ
+   ❌ getaddrinfo ENOTFOUND pinalassessor.az.gov
+[185/3143] Santa Cruz, AZ
+   ❌ getaddrinfo ENOTFOUND santacruzassessor.az.gov
+[186/3143] Yavapai, AZ
+   ❌ getaddrinfo ENOTFOUND yavapaiassessor.az.gov
+[187/3143] Yuma, AZ
+   ❌ getaddrinfo ENOTFOUND yumaassessor.az.gov
+[188/3143] Alameda, CA
+   ❌ getaddrinfo ENOTFOUND alamedaassessor.ca.gov
+[189/3143] Alpine, CA
+   ❌ getaddrinfo ENOTFOUND alpineassessor.ca.gov
+[190/3143] Amador, CA
+   ❌ getaddrinfo ENOTFOUND amadorassessor.ca.gov
+[191/3143] Butte, CA
+   ❌ getaddrinfo ENOTFOUND butteassessor.ca.gov
+[192/3143] Calaveras, CA
+   ❌ getaddrinfo ENOTFOUND calaverasassessor.ca.gov
+[193/3143] Colusa, CA
+   ❌ getaddrinfo ENOTFOUND colusaassessor.ca.gov
+[194/3143] Contra Costa, CA
+   ❌ getaddrinfo ENOTFOUND contracostaassessor.ca.gov
+[195/3143] Del Norte, CA
+   ❌ getaddrinfo ENOTFOUND delnorteassessor.ca.gov
+[196/3143] El Dorado, CA
+   ❌ getaddrinfo ENOTFOUND eldoradoassessor.ca.gov
+[197/3143] Fresno, CA
+   ❌ getaddrinfo ENOTFOUND fresnoassessor.ca.gov
+[198/3143] Glenn, CA
+   ❌ getaddrinfo ENOTFOUND glennassessor.ca.gov
+[199/3143] Humboldt, CA
+   ❌ getaddrinfo ENOTFOUND humboldtassessor.ca.gov
+[200/3143] Imperial, CA
+   ❌ getaddrinfo ENOTFOUND imperialassessor.ca.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 200/3143 (6.4%)
+⏱️  Elapsed: 5.4 min | Rate: 37.0 counties/min
+⏳ Est. Remaining: 79 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[201/3143] Inyo, CA
+   ❌ getaddrinfo ENOTFOUND inyoassessor.ca.gov
+[202/3143] Kern, CA
+   ❌ getaddrinfo ENOTFOUND kernassessor.ca.gov
+[203/3143] Kings, CA
+   ❌ getaddrinfo ENOTFOUND kingsassessor.ca.gov
+[204/3143] Lake, CA
+   ❌ getaddrinfo ENOTFOUND lakeassessor.ca.gov
+[205/3143] Lassen, CA
+   ❌ getaddrinfo ENOTFOUND lassenassessor.ca.gov
+[206/3143] Los Angeles, CA
+   ❌ getaddrinfo ENOTFOUND losangelesassessor.ca.gov
+[207/3143] Madera, CA
+   ❌ getaddrinfo ENOTFOUND maderaassessor.ca.gov
+[208/3143] Marin, CA
+   ❌ getaddrinfo ENOTFOUND marinassessor.ca.gov
+[209/3143] Mariposa, CA
+   ❌ getaddrinfo ENOTFOUND mariposaassessor.ca.gov
+[210/3143] Mendocino, CA
+   ❌ getaddrinfo ENOTFOUND mendocinoassessor.ca.gov
+[211/3143] Merced, CA
+   ❌ getaddrinfo ENOTFOUND mercedassessor.ca.gov
+[212/3143] Modoc, CA
+   ❌ getaddrinfo ENOTFOUND modocassessor.ca.gov
+[213/3143] Mono, CA
+   ❌ getaddrinfo ENOTFOUND monoassessor.ca.gov
+[214/3143] Monterey, CA
+   ❌ getaddrinfo ENOTFOUND montereyassessor.ca.gov
+[215/3143] Napa, CA
+   ❌ getaddrinfo ENOTFOUND napaassessor.ca.gov
+[216/3143] Nevada, CA
+   ❌ getaddrinfo ENOTFOUND nevadaassessor.ca.gov
+[217/3143] Orange, CA
+   ❌ getaddrinfo ENOTFOUND orangeassessor.ca.gov
+[218/3143] Placer, CA
+   ❌ getaddrinfo ENOTFOUND placerassessor.ca.gov
+[219/3143] Plumas, CA
+   ❌ getaddrinfo ENOTFOUND plumasassessor.ca.gov
+[220/3143] Riverside, CA
+   ❌ getaddrinfo ENOTFOUND riversideassessor.ca.gov
+[221/3143] Sacramento, CA
+   ❌ getaddrinfo ENOTFOUND sacramentoassessor.ca.gov
+[222/3143] San Benito, CA
+   ❌ getaddrinfo ENOTFOUND sanbenitoassessor.ca.gov
+[223/3143] San Bernardino, CA
+   ❌ getaddrinfo ENOTFOUND sanbernardinoassessor.ca.gov
+[224/3143] San Diego, CA
+   ❌ getaddrinfo ENOTFOUND sandiegoassessor.ca.gov
+[225/3143] San Francisco, CA
+   ❌ getaddrinfo ENOTFOUND sanfranciscoassessor.ca.gov
+[226/3143] San Joaquin, CA
+   ❌ getaddrinfo ENOTFOUND sanjoaquinassessor.ca.gov
+[227/3143] San Luis Obispo, CA
+   ❌ getaddrinfo ENOTFOUND sanluisobispoassessor.ca.gov
+[228/3143] San Mateo, CA
+   ❌ getaddrinfo ENOTFOUND sanmateoassessor.ca.gov
+[229/3143] Santa Barbara, CA
+   ❌ getaddrinfo ENOTFOUND santabarbaraassessor.ca.gov
+[230/3143] Santa Clara, CA
+   ❌ getaddrinfo ENOTFOUND santaclaraassessor.ca.gov
+[231/3143] Santa Cruz, CA
+   ❌ getaddrinfo ENOTFOUND santacruzassessor.ca.gov
+[232/3143] Shasta, CA
+   ❌ getaddrinfo ENOTFOUND shastaassessor.ca.gov
+[233/3143] Sierra, CA
+   ❌ getaddrinfo ENOTFOUND sierraassessor.ca.gov
+[234/3143] Siskiyou, CA
+   ❌ getaddrinfo ENOTFOUND siskiyouassessor.ca.gov
+[235/3143] Solano, CA
+   ❌ getaddrinfo ENOTFOUND solanoassessor.ca.gov
+[236/3143] Sonoma, CA
+   ❌ getaddrinfo ENOTFOUND sonomaassessor.ca.gov
+[237/3143] Stanislaus, CA
+   ❌ getaddrinfo ENOTFOUND stanislausassessor.ca.gov
+[238/3143] Sutter, CA
+   ❌ getaddrinfo ENOTFOUND sutterassessor.ca.gov
+[239/3143] Tehama, CA
+   ❌ getaddrinfo ENOTFOUND tehamaassessor.ca.gov
+[240/3143] Trinity, CA
+   ❌ getaddrinfo ENOTFOUND trinityassessor.ca.gov
+[241/3143] Tulare, CA
+   ❌ getaddrinfo ENOTFOUND tulareassessor.ca.gov
+[242/3143] Tuolumne, CA
+   ❌ getaddrinfo ENOTFOUND tuolumneassessor.ca.gov
+[243/3143] Ventura, CA
+   ❌ getaddrinfo ENOTFOUND venturaassessor.ca.gov
+[244/3143] Yolo, CA
+   ❌ getaddrinfo ENOTFOUND yoloassessor.ca.gov
+[245/3143] Yuba, CA
+   ❌ getaddrinfo ENOTFOUND yubaassessor.ca.gov
+[246/3143] Adams, CO
+   ❌ getaddrinfo ENOTFOUND adamsassessor.co.gov
+[247/3143] Alamosa, CO
+   ❌ getaddrinfo ENOTFOUND alamosaassessor.co.gov
+[248/3143] Arapahoe, CO
+   ❌ getaddrinfo ENOTFOUND arapahoeassessor.co.gov
+[249/3143] Archuleta, CO
+   ❌ getaddrinfo ENOTFOUND archuletaassessor.co.gov
+[250/3143] Baca, CO
+   ❌ getaddrinfo ENOTFOUND bacaassessor.co.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 250/3143 (8.0%)
+⏱️  Elapsed: 6.8 min | Rate: 36.8 counties/min
+⏳ Est. Remaining: 79 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[251/3143] Bent, CO
+   ❌ getaddrinfo ENOTFOUND bentassessor.co.gov
+[252/3143] Boulder, CO
+   ❌ getaddrinfo ENOTFOUND boulderassessor.co.gov
+[253/3143] Broomfield, CO
+   ❌ getaddrinfo ENOTFOUND broomfieldassessor.co.gov
+[254/3143] Chaffee, CO
+   ❌ getaddrinfo ENOTFOUND chaffeeassessor.co.gov
+[255/3143] Cheyenne, CO
+   ❌ getaddrinfo ENOTFOUND cheyenneassessor.co.gov
+[256/3143] Clear Creek, CO
+   ❌ getaddrinfo ENOTFOUND clearcreekassessor.co.gov
+[257/3143] Conejos, CO
+   ❌ getaddrinfo ENOTFOUND conejosassessor.co.gov
+[258/3143] Costilla, CO
+   ❌ getaddrinfo ENOTFOUND costillaassessor.co.gov
+[259/3143] Crowley, CO
+   ❌ getaddrinfo ENOTFOUND crowleyassessor.co.gov
+[260/3143] Custer, CO
+   ❌ getaddrinfo ENOTFOUND custerassessor.co.gov
+[261/3143] Delta, CO
+   ❌ getaddrinfo ENOTFOUND deltaassessor.co.gov
+[262/3143] Denver, CO
+   ❌ getaddrinfo ENOTFOUND denverassessor.co.gov
+[263/3143] Dolores, CO
+   ❌ getaddrinfo ENOTFOUND doloresassessor.co.gov
+[264/3143] Douglas, CO
+   ❌ getaddrinfo ENOTFOUND douglasassessor.co.gov
+[265/3143] Eagle, CO
+   ❌ getaddrinfo ENOTFOUND eagleassessor.co.gov
+[266/3143] El Paso, CO
+   ❌ getaddrinfo ENOTFOUND elpasoassessor.co.gov
+[267/3143] Elbert, CO
+   ❌ getaddrinfo ENOTFOUND elbertassessor.co.gov
+[268/3143] Fremont, CO
+   ❌ getaddrinfo ENOTFOUND fremontassessor.co.gov
+[269/3143] Garfield, CO
+   ❌ getaddrinfo ENOTFOUND garfieldassessor.co.gov
+[270/3143] Gilpin, CO
+   ❌ getaddrinfo ENOTFOUND gilpinassessor.co.gov
+[271/3143] Grand, CO
+   ❌ getaddrinfo ENOTFOUND grandassessor.co.gov
+[272/3143] Gunnison, CO
+   ❌ getaddrinfo ENOTFOUND gunnisonassessor.co.gov
+[273/3143] Hinsdale, CO
+   ❌ getaddrinfo ENOTFOUND hinsdaleassessor.co.gov
+[274/3143] Huerfano, CO
+   ❌ getaddrinfo ENOTFOUND huerfanoassessor.co.gov
+[275/3143] Jackson, CO
+   ❌ getaddrinfo ENOTFOUND jacksonassessor.co.gov
+[276/3143] Jefferson, CO
+   ❌ getaddrinfo ENOTFOUND jeffersonassessor.co.gov
+[277/3143] Kiowa, CO
+   ❌ getaddrinfo ENOTFOUND kiowaassessor.co.gov
+[278/3143] Kit Carson, CO
+   ❌ getaddrinfo ENOTFOUND kitcarsonassessor.co.gov
+[279/3143] La Plata, CO
+   ❌ getaddrinfo ENOTFOUND laplataassessor.co.gov
+[280/3143] Lake, CO
+   ❌ getaddrinfo ENOTFOUND lakeassessor.co.gov
+[281/3143] Larimer, CO
+   ❌ getaddrinfo ENOTFOUND larimerassessor.co.gov
+[282/3143] Las Animas, CO
+   ❌ getaddrinfo ENOTFOUND lasanimasassessor.co.gov
+[283/3143] Lincoln, CO
+   ❌ getaddrinfo ENOTFOUND lincolnassessor.co.gov
+[284/3143] Logan, CO
+   ❌ getaddrinfo ENOTFOUND loganassessor.co.gov
+[285/3143] Mesa, CO
+   ❌ getaddrinfo ENOTFOUND mesaassessor.co.gov
+[286/3143] Mineral, CO
+   ❌ getaddrinfo ENOTFOUND mineralassessor.co.gov
+[287/3143] Moffat, CO
+   ❌ getaddrinfo ENOTFOUND moffatassessor.co.gov
+[288/3143] Montezuma, CO
+   ❌ getaddrinfo ENOTFOUND montezumaassessor.co.gov
+[289/3143] Montrose, CO
+   ❌ getaddrinfo ENOTFOUND montroseassessor.co.gov
+[290/3143] Morgan, CO
+   ❌ getaddrinfo ENOTFOUND morganassessor.co.gov
+[291/3143] Otero, CO
+   ❌ getaddrinfo ENOTFOUND oteroassessor.co.gov
+[292/3143] Ouray, CO
+   ❌ getaddrinfo ENOTFOUND ourayassessor.co.gov
+[293/3143] Park, CO
+   ❌ getaddrinfo ENOTFOUND parkassessor.co.gov
+[294/3143] Phillips, CO
+   ❌ getaddrinfo ENOTFOUND phillipsassessor.co.gov
+[295/3143] Pitkin, CO
+   ❌ getaddrinfo ENOTFOUND pitkinassessor.co.gov
+[296/3143] Prowers, CO
+   ❌ getaddrinfo ENOTFOUND prowersassessor.co.gov
+[297/3143] Pueblo, CO
+   ❌ getaddrinfo ENOTFOUND puebloassessor.co.gov
+[298/3143] Rio Blanco, CO
+   ❌ getaddrinfo ENOTFOUND rioblancoassessor.co.gov
+[299/3143] Rio Grande, CO
+   ❌ getaddrinfo ENOTFOUND riograndeassessor.co.gov
+[300/3143] Routt, CO
+   ❌ getaddrinfo ENOTFOUND routtassessor.co.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 300/3143 (9.5%)
+⏱️  Elapsed: 8.1 min | Rate: 37.0 counties/min
+⏳ Est. Remaining: 77 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[301/3143] Saguache, CO
+   ❌ getaddrinfo ENOTFOUND saguacheassessor.co.gov
+[302/3143] San Juan, CO
+   ❌ getaddrinfo ENOTFOUND sanjuanassessor.co.gov
+[303/3143] San Miguel, CO
+   ❌ getaddrinfo ENOTFOUND sanmiguelassessor.co.gov
+[304/3143] Sedgwick, CO
+   ❌ getaddrinfo ENOTFOUND sedgwickassessor.co.gov
+[305/3143] Summit, CO
+   ❌ getaddrinfo ENOTFOUND summitassessor.co.gov
+[306/3143] Teller, CO
+   ❌ getaddrinfo ENOTFOUND tellerassessor.co.gov
+[307/3143] Washington, CO
+   ❌ getaddrinfo ENOTFOUND washingtonassessor.co.gov
+[308/3143] Weld, CO
+   ❌ getaddrinfo ENOTFOUND weldassessor.co.gov
+[309/3143] Yuma, CO
+   ❌ getaddrinfo ENOTFOUND yumaassessor.co.gov
+[310/3143] Fairfield, CT
+   ❌ getaddrinfo ENOTFOUND fairfieldassessor.ct.gov
+[311/3143] Hartford, CT
+   ❌ getaddrinfo ENOTFOUND hartfordassessor.ct.gov
+[312/3143] Litchfield, CT
+   ❌ getaddrinfo ENOTFOUND litchfieldassessor.ct.gov
+[313/3143] Middlesex, CT
+   ❌ getaddrinfo ENOTFOUND middlesexassessor.ct.gov
+[314/3143] New Haven, CT
+   ❌ getaddrinfo ENOTFOUND newhavenassessor.ct.gov
+[315/3143] New London, CT
+   ❌ getaddrinfo ENOTFOUND newlondonassessor.ct.gov
+[316/3143] Tolland, CT
+   ❌ getaddrinfo ENOTFOUND tollandassessor.ct.gov
+[317/3143] Windham, CT
+   ❌ getaddrinfo ENOTFOUND windhamassessor.ct.gov
+[318/3143] District of Columbia, DC
+   ❌ getaddrinfo ENOTFOUND districtofcolumbiaassessor.dc.gov
+[319/3143] Kent, DE
+   ❌ getaddrinfo ENOTFOUND kentassessor.de.gov
+[320/3143] New Castle, DE
+   ❌ getaddrinfo ENOTFOUND newcastleassessor.de.gov
+[321/3143] Sussex, DE
+   ❌ getaddrinfo ENOTFOUND sussexassessor.de.gov
+[322/3143] Alachua, FL
+   ❌ getaddrinfo ENOTFOUND alachuaassessor.fl.gov
+[323/3143] Baker, FL
+   ❌ getaddrinfo ENOTFOUND bakerassessor.fl.gov
+[324/3143] Bay, FL
+   ❌ getaddrinfo ENOTFOUND bayassessor.fl.gov
+[325/3143] Bradford, FL
+   ❌ getaddrinfo ENOTFOUND bradfordassessor.fl.gov
+[326/3143] Brevard, FL
+   ❌ getaddrinfo ENOTFOUND brevardassessor.fl.gov
+[327/3143] Broward, FL
+   ❌ getaddrinfo ENOTFOUND browardassessor.fl.gov
+[328/3143] Calhoun, FL
+   ❌ getaddrinfo ENOTFOUND calhounassessor.fl.gov
+[329/3143] Charlotte, FL
+   ❌ getaddrinfo ENOTFOUND charlotteassessor.fl.gov
+[330/3143] Citrus, FL
+   ❌ getaddrinfo ENOTFOUND citrusassessor.fl.gov
+[331/3143] Clay, FL
+   ❌ getaddrinfo ENOTFOUND clayassessor.fl.gov
+[332/3143] Collier, FL
+   ❌ getaddrinfo ENOTFOUND collierassessor.fl.gov
+[333/3143] Columbia, FL
+   ❌ getaddrinfo ENOTFOUND columbiaassessor.fl.gov
+[334/3143] DeSoto, FL
+   ❌ getaddrinfo ENOTFOUND desotoassessor.fl.gov
+[335/3143] Dixie, FL
+   ❌ getaddrinfo ENOTFOUND dixieassessor.fl.gov
+[336/3143] Duval, FL
+   ❌ getaddrinfo ENOTFOUND duvalassessor.fl.gov
+[337/3143] Escambia, FL
+   ❌ getaddrinfo ENOTFOUND escambiaassessor.fl.gov
+[338/3143] Flagler, FL
+   ❌ getaddrinfo ENOTFOUND flaglerassessor.fl.gov
+[339/3143] Franklin, FL
+   ❌ getaddrinfo ENOTFOUND franklinassessor.fl.gov
+[340/3143] Gadsden, FL
+   ❌ getaddrinfo ENOTFOUND gadsdenassessor.fl.gov
+[341/3143] Gilchrist, FL
+   ❌ getaddrinfo ENOTFOUND gilchristassessor.fl.gov
+[342/3143] Glades, FL
+   ❌ getaddrinfo ENOTFOUND gladesassessor.fl.gov
+[343/3143] Gulf, FL
+   ❌ getaddrinfo ENOTFOUND gulfassessor.fl.gov
+[344/3143] Hamilton, FL
+   ❌ getaddrinfo ENOTFOUND hamiltonassessor.fl.gov
+[345/3143] Hardee, FL
+   ❌ getaddrinfo ENOTFOUND hardeeassessor.fl.gov
+[346/3143] Hendry, FL
+   ❌ getaddrinfo ENOTFOUND hendryassessor.fl.gov
+[347/3143] Hernando, FL
+   ❌ getaddrinfo ENOTFOUND hernandoassessor.fl.gov
+[348/3143] Highlands, FL
+   ❌ getaddrinfo ENOTFOUND highlandsassessor.fl.gov
+[349/3143] Hillsborough, FL
+   ❌ getaddrinfo ENOTFOUND hillsassessor.fl.gov
+[350/3143] Holmes, FL
+   ❌ getaddrinfo ENOTFOUND holmesassessor.fl.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 350/3143 (11.1%)
+⏱️  Elapsed: 9.5 min | Rate: 36.8 counties/min
+⏳ Est. Remaining: 76 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[351/3143] Indian River, FL
+   ❌ getaddrinfo ENOTFOUND indianriverassessor.fl.gov
+[352/3143] Jackson, FL
+   ❌ getaddrinfo ENOTFOUND jacksonassessor.fl.gov
+[353/3143] Jefferson, FL
+   ❌ getaddrinfo ENOTFOUND jeffersonassessor.fl.gov
+[354/3143] Lafayette, FL
+   ❌ getaddrinfo ENOTFOUND lafayetteassessor.fl.gov
+[355/3143] Lake, FL
+   ❌ getaddrinfo ENOTFOUND lakeassessor.fl.gov
+[356/3143] Lee, FL
+   ❌ getaddrinfo ENOTFOUND leeassessor.fl.gov
+[357/3143] Leon, FL
+   ❌ getaddrinfo ENOTFOUND leonassessor.fl.gov
+[358/3143] Levy, FL
+   ❌ getaddrinfo ENOTFOUND levyassessor.fl.gov
+[359/3143] Liberty, FL
+   ❌ getaddrinfo ENOTFOUND libertyassessor.fl.gov
+[360/3143] Madison, FL
+   ❌ getaddrinfo ENOTFOUND madisonassessor.fl.gov
+[361/3143] Manatee, FL
+   ❌ getaddrinfo ENOTFOUND manateeassessor.fl.gov
+[362/3143] Marion, FL
+   ❌ getaddrinfo ENOTFOUND marionassessor.fl.gov
+[363/3143] Martin, FL
+   ❌ getaddrinfo ENOTFOUND martinassessor.fl.gov
+[364/3143] Miami-Dade, FL
+   ❌ getaddrinfo ENOTFOUND miamidadeassessor.fl.gov
+[365/3143] Monroe, FL
+   ❌ getaddrinfo ENOTFOUND monroeassessor.fl.gov
+[366/3143] Nassau, FL
+   ❌ getaddrinfo ENOTFOUND nassauassessor.fl.gov
+[367/3143] Okaloosa, FL
+   ❌ getaddrinfo ENOTFOUND okaloosaassessor.fl.gov
+[368/3143] Okeechobee, FL
+   ❌ getaddrinfo ENOTFOUND okeechobeeassessor.fl.gov
+[369/3143] Orange, FL
+   ❌ getaddrinfo ENOTFOUND orangeassessor.fl.gov
+[370/3143] Osceola, FL
+   ❌ getaddrinfo ENOTFOUND osceolaassessor.fl.gov
+[371/3143] Palm Beach, FL
+   ❌ getaddrinfo ENOTFOUND palmbeachassessor.fl.gov
+[372/3143] Pasco, FL
+   ❌ getaddrinfo ENOTFOUND pascoassessor.fl.gov
+[373/3143] Pinellas, FL
+   ❌ getaddrinfo ENOTFOUND pinellasassessor.fl.gov
+[374/3143] Polk, FL
+   ❌ getaddrinfo ENOTFOUND polkassessor.fl.gov
+[375/3143] Putnam, FL
+   ❌ getaddrinfo ENOTFOUND putnamassessor.fl.gov
+[376/3143] Santa Rosa, FL
+   ❌ getaddrinfo ENOTFOUND santarosaassessor.fl.gov
+[377/3143] Sarasota, FL
+   ❌ getaddrinfo ENOTFOUND sarasotaassessor.fl.gov
+[378/3143] Seminole, FL
+   ❌ getaddrinfo ENOTFOUND seminoleassessor.fl.gov
+[379/3143] St. Johns, FL
+   ❌ getaddrinfo ENOTFOUND stjohnsassessor.fl.gov
+[380/3143] St. Lucie, FL
+   ❌ getaddrinfo ENOTFOUND stlucieassessor.fl.gov
+[381/3143] Sumter, FL
+   ❌ getaddrinfo ENOTFOUND sumterassessor.fl.gov
+[382/3143] Suwannee, FL
+   ❌ getaddrinfo ENOTFOUND suwanneeassessor.fl.gov
+[383/3143] Taylor, FL
+   ❌ getaddrinfo ENOTFOUND taylorassessor.fl.gov
+[384/3143] Union, FL
+   ❌ getaddrinfo ENOTFOUND unionassessor.fl.gov
+[385/3143] Volusia, FL
+   ❌ getaddrinfo ENOTFOUND volusiaassessor.fl.gov
+[386/3143] Wakulla, FL
+   ❌ getaddrinfo ENOTFOUND wakullaassessor.fl.gov
+[387/3143] Walton, FL
+   ❌ getaddrinfo ENOTFOUND waltonassessor.fl.gov
+[388/3143] Washington, FL
+   ❌ getaddrinfo ENOTFOUND washingtonassessor.fl.gov
+[389/3143] Appling, GA
+   ❌ getaddrinfo ENOTFOUND applingassessor.ga.gov
+[390/3143] Atkinson, GA
+   ❌ getaddrinfo ENOTFOUND atkinsonassessor.ga.gov
+[391/3143] Bacon, GA
+   ❌ getaddrinfo ENOTFOUND baconassessor.ga.gov
+[392/3143] Baker, GA
+   ❌ getaddrinfo ENOTFOUND bakerassessor.ga.gov
+[393/3143] Baldwin, GA
+   ❌ getaddrinfo ENOTFOUND baldwinassessor.ga.gov
+[394/3143] Banks, GA
+   ❌ getaddrinfo ENOTFOUND banksassessor.ga.gov
+[395/3143] Barrow, GA
+   ❌ getaddrinfo ENOTFOUND barrowassessor.ga.gov
+[396/3143] Bartow, GA
+   ❌ getaddrinfo ENOTFOUND bartowassessor.ga.gov
+[397/3143] Ben Hill, GA
+   ❌ getaddrinfo ENOTFOUND benhillassessor.ga.gov
+[398/3143] Berrien, GA
+   ❌ getaddrinfo ENOTFOUND berrienassessor.ga.gov
+[399/3143] Bibb, GA
+   ❌ getaddrinfo ENOTFOUND bibbassessor.ga.gov
+[400/3143] Bleckley, GA
+   ❌ getaddrinfo ENOTFOUND bleckleyassessor.ga.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 400/3143 (12.7%)
+⏱️  Elapsed: 10.9 min | Rate: 36.7 counties/min
+⏳ Est. Remaining: 75 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[401/3143] Brantley, GA
+   ❌ getaddrinfo ENOTFOUND brantleyassessor.ga.gov
+[402/3143] Brooks, GA
+   ❌ getaddrinfo ENOTFOUND brooksassessor.ga.gov
+[403/3143] Bryan, GA
+   ❌ getaddrinfo ENOTFOUND bryanassessor.ga.gov
+[404/3143] Bulloch, GA
+   ❌ getaddrinfo ENOTFOUND bullochassessor.ga.gov
+[405/3143] Burke, GA
+   ❌ getaddrinfo ENOTFOUND burkeassessor.ga.gov
+[406/3143] Butts, GA
+   ❌ getaddrinfo ENOTFOUND buttsassessor.ga.gov
+[407/3143] Calhoun, GA
+   ❌ getaddrinfo ENOTFOUND calhounassessor.ga.gov
+[408/3143] Camden, GA
+   ❌ getaddrinfo ENOTFOUND camdenassessor.ga.gov
+[409/3143] Candler, GA
+   ❌ getaddrinfo ENOTFOUND candlerassessor.ga.gov
+[410/3143] Carroll, GA
+   ❌ getaddrinfo ENOTFOUND carrollassessor.ga.gov
+[411/3143] Catoosa, GA
+   ❌ getaddrinfo ENOTFOUND catoosaassessor.ga.gov
+[412/3143] Charlton, GA
+   ❌ getaddrinfo ENOTFOUND charltonassessor.ga.gov
+[413/3143] Chatham, GA
+   ❌ getaddrinfo ENOTFOUND chathamassessor.ga.gov
+[414/3143] Chattahoochee, GA
+   ❌ getaddrinfo ENOTFOUND chattahoocheeassessor.ga.gov
+[415/3143] Chattooga, GA
+   ❌ getaddrinfo ENOTFOUND chattoogaassessor.ga.gov
+[416/3143] Cherokee, GA
+   ❌ getaddrinfo ENOTFOUND cherokeeassessor.ga.gov
+[417/3143] Clarke, GA
+   ❌ getaddrinfo ENOTFOUND clarkeassessor.ga.gov
+[418/3143] Clay, GA
+   ❌ getaddrinfo ENOTFOUND clayassessor.ga.gov
+[419/3143] Clayton, GA
+   ❌ getaddrinfo ENOTFOUND claytonassessor.ga.gov
+[420/3143] Clinch, GA
+   ❌ getaddrinfo ENOTFOUND clinchassessor.ga.gov
+[421/3143] Cobb, GA
+   ❌ getaddrinfo ENOTFOUND cobbassessor.ga.gov
+[422/3143] Coffee, GA
+   ❌ getaddrinfo ENOTFOUND coffeeassessor.ga.gov
+[423/3143] Colquitt, GA
+   ❌ getaddrinfo ENOTFOUND colquittassessor.ga.gov
+[424/3143] Columbia, GA
+   ❌ getaddrinfo ENOTFOUND columbiaassessor.ga.gov
+[425/3143] Cook, GA
+   ❌ getaddrinfo ENOTFOUND cookassessor.ga.gov
+[426/3143] Coweta, GA
+   ❌ getaddrinfo ENOTFOUND cowetaassessor.ga.gov
+[427/3143] Crawford, GA
+   ❌ getaddrinfo ENOTFOUND crawfordassessor.ga.gov
+[428/3143] Crisp, GA
+   ❌ getaddrinfo ENOTFOUND crispassessor.ga.gov
+[429/3143] Dade, GA
+   ❌ getaddrinfo ENOTFOUND dadeassessor.ga.gov
+[430/3143] Dawson, GA
+   ❌ getaddrinfo ENOTFOUND dawsonassessor.ga.gov
+[431/3143] Decatur, GA
+   ❌ getaddrinfo ENOTFOUND decaturassessor.ga.gov
+[432/3143] DeKalb, GA
+   ❌ getaddrinfo ENOTFOUND dekalbassessor.ga.gov
+[433/3143] Dodge, GA
+   ❌ getaddrinfo ENOTFOUND dodgeassessor.ga.gov
+[434/3143] Dooly, GA
+   ❌ getaddrinfo ENOTFOUND doolyassessor.ga.gov
+[435/3143] Dougherty, GA
+   ❌ getaddrinfo ENOTFOUND doughertyassessor.ga.gov
+[436/3143] Douglas, GA
+   ❌ getaddrinfo ENOTFOUND douglasassessor.ga.gov
+[437/3143] Early, GA
+   ❌ getaddrinfo ENOTFOUND earlyassessor.ga.gov
+[438/3143] Echols, GA
+   ❌ getaddrinfo ENOTFOUND echolsassessor.ga.gov
+[439/3143] Effingham, GA
+   ❌ getaddrinfo ENOTFOUND effinghamassessor.ga.gov
+[440/3143] Elbert, GA
+   ❌ getaddrinfo ENOTFOUND elbertassessor.ga.gov
+[441/3143] Emanuel, GA
+   ❌ getaddrinfo ENOTFOUND emanuelassessor.ga.gov
+[442/3143] Evans, GA
+   ❌ getaddrinfo ENOTFOUND evansassessor.ga.gov
+[443/3143] Fannin, GA
+   ❌ getaddrinfo ENOTFOUND fanninassessor.ga.gov
+[444/3143] Fayette, GA
+   ❌ getaddrinfo ENOTFOUND fayetteassessor.ga.gov
+[445/3143] Floyd, GA
+   ❌ getaddrinfo ENOTFOUND floydassessor.ga.gov
+[446/3143] Forsyth, GA
+   ❌ getaddrinfo ENOTFOUND forsythassessor.ga.gov
+[447/3143] Franklin, GA
+   ❌ getaddrinfo ENOTFOUND franklinassessor.ga.gov
+[448/3143] Fulton, GA
+   ❌ getaddrinfo ENOTFOUND fultonassessor.ga.gov
+[449/3143] Gilmer, GA
+   ❌ getaddrinfo ENOTFOUND gilmerassessor.ga.gov
+[450/3143] Glascock, GA
+   ❌ getaddrinfo ENOTFOUND glascockassessor.ga.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 450/3143 (14.3%)
+⏱️  Elapsed: 12.3 min | Rate: 36.6 counties/min
+⏳ Est. Remaining: 74 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[451/3143] Glynn, GA
+   ❌ getaddrinfo ENOTFOUND glynnassessor.ga.gov
+[452/3143] Gordon, GA
+   ❌ getaddrinfo ENOTFOUND gordonassessor.ga.gov
+[453/3143] Grady, GA
+   ❌ getaddrinfo ENOTFOUND gradyassessor.ga.gov
+[454/3143] Greene, GA
+   ❌ getaddrinfo ENOTFOUND greeneassessor.ga.gov
+[455/3143] Gwinnett, GA
+   ❌ getaddrinfo ENOTFOUND gwinnettassessor.ga.gov
+[456/3143] Habersham, GA
+   ❌ getaddrinfo ENOTFOUND habershamassessor.ga.gov
+[457/3143] Hall, GA
+   ❌ getaddrinfo ENOTFOUND hallassessor.ga.gov
+[458/3143] Hancock, GA
+   ❌ getaddrinfo ENOTFOUND hancockassessor.ga.gov
+[459/3143] Haralson, GA
+   ❌ getaddrinfo ENOTFOUND haralsonassessor.ga.gov
+[460/3143] Harris, GA
+   ❌ getaddrinfo ENOTFOUND harrisassessor.ga.gov
+[461/3143] Hart, GA
+   ❌ getaddrinfo ENOTFOUND hartassessor.ga.gov
+[462/3143] Heard, GA
+   ❌ getaddrinfo ENOTFOUND heardassessor.ga.gov
+[463/3143] Henry, GA
+   ❌ getaddrinfo ENOTFOUND henryassessor.ga.gov
+[464/3143] Houston, GA
+   ❌ getaddrinfo ENOTFOUND houstonassessor.ga.gov
+[465/3143] Irwin, GA
+   ❌ getaddrinfo ENOTFOUND irwinassessor.ga.gov
+[466/3143] Jackson, GA
+   ❌ getaddrinfo ENOTFOUND jacksonassessor.ga.gov
+[467/3143] Jasper, GA
+   ❌ getaddrinfo ENOTFOUND jasperassessor.ga.gov
+[468/3143] Jeff Davis, GA
+   ❌ getaddrinfo ENOTFOUND jeffdavisassessor.ga.gov
+[469/3143] Jefferson, GA
+   ❌ getaddrinfo ENOTFOUND jeffersonassessor.ga.gov
+[470/3143] Jenkins, GA
+   ❌ getaddrinfo ENOTFOUND jenkinsassessor.ga.gov
+[471/3143] Johnson, GA
+   ❌ getaddrinfo ENOTFOUND johnsonassessor.ga.gov
+[472/3143] Jones, GA
+   ❌ getaddrinfo ENOTFOUND jonesassessor.ga.gov
+[473/3143] Lamar, GA
+   ❌ getaddrinfo ENOTFOUND lamarassessor.ga.gov
+[474/3143] Lanier, GA
+   ❌ getaddrinfo ENOTFOUND lanierassessor.ga.gov
+[475/3143] Laurens, GA
+   ❌ getaddrinfo ENOTFOUND laurensassessor.ga.gov
+[476/3143] Lee, GA
+   ❌ getaddrinfo ENOTFOUND leeassessor.ga.gov
+[477/3143] Liberty, GA
+   ❌ getaddrinfo ENOTFOUND libertyassessor.ga.gov
+[478/3143] Lincoln, GA
+   ❌ getaddrinfo ENOTFOUND lincolnassessor.ga.gov
+[479/3143] Long, GA
+   ❌ getaddrinfo ENOTFOUND longassessor.ga.gov
+[480/3143] Lowndes, GA
+   ❌ getaddrinfo ENOTFOUND lowndesassessor.ga.gov
+[481/3143] Lumpkin, GA
+   ❌ getaddrinfo ENOTFOUND lumpkinassessor.ga.gov
+[482/3143] Macon, GA
+   ❌ getaddrinfo ENOTFOUND maconassessor.ga.gov
+[483/3143] Madison, GA
+   ❌ getaddrinfo ENOTFOUND madisonassessor.ga.gov
+[484/3143] Marion, GA
+   ❌ getaddrinfo ENOTFOUND marionassessor.ga.gov
+[485/3143] McDuffie, GA
+   ❌ getaddrinfo ENOTFOUND mcduffieassessor.ga.gov
+[486/3143] McIntosh, GA
+   ❌ getaddrinfo ENOTFOUND mcintoshassessor.ga.gov
+[487/3143] Meriwether, GA
+   ❌ getaddrinfo ENOTFOUND meriwetherassessor.ga.gov
+[488/3143] Miller, GA
+   ❌ getaddrinfo ENOTFOUND millerassessor.ga.gov
+[489/3143] Mitchell, GA
+   ❌ getaddrinfo ENOTFOUND mitchellassessor.ga.gov
+[490/3143] Monroe, GA
+   ❌ getaddrinfo ENOTFOUND monroeassessor.ga.gov
+[491/3143] Montgomery, GA
+   ❌ getaddrinfo ENOTFOUND montgomeryassessor.ga.gov
+[492/3143] Morgan, GA
+   ❌ getaddrinfo ENOTFOUND morganassessor.ga.gov
+[493/3143] Murray, GA
+   ❌ getaddrinfo ENOTFOUND murrayassessor.ga.gov
+[494/3143] Muscogee, GA
+   ❌ getaddrinfo ENOTFOUND muscogeeassessor.ga.gov
+[495/3143] Newton, GA
+   ❌ getaddrinfo ENOTFOUND newtonassessor.ga.gov
+[496/3143] Oconee, GA
+   ❌ getaddrinfo ENOTFOUND oconeeassessor.ga.gov
+[497/3143] Oglethorpe, GA
+   ❌ getaddrinfo ENOTFOUND oglethorpeassessor.ga.gov
+[498/3143] Paulding, GA
+   ❌ getaddrinfo ENOTFOUND pauldingassessor.ga.gov
+[499/3143] Peach, GA
+   ❌ getaddrinfo ENOTFOUND peachassessor.ga.gov
+[500/3143] Pickens, GA
+   ❌ getaddrinfo ENOTFOUND pickensassessor.ga.gov
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 Progress: 500/3143 (15.9%)
+⏱️  Elapsed: 13.7 min | Rate: 36.5 counties/min
+⏳ Est. Remaining: 72 minutes
+✅ Success: 0 | 🟢 High: 0 | 🟡 Med: 0
+📅 Dates: 0 | 💰 Rates: 0
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[501/3143] Pierce, GA
+   ❌ getaddrinfo ENOTFOUND pierceassessor.ga.gov
+[502/3143] Pike, GA
+   ❌ getaddrinfo ENOTFOUND pikeassessor.ga.gov
+[503/3143] Polk, GA
+   ❌ getaddrinfo ENOTFOUND polkassessor.ga.gov
+[504/3143] Pulaski, GA
+   ❌ getaddrinfo ENOTFOUND pulaskiassessor.ga.gov
+[505/3143] Putnam, GA
+   ❌ getaddrinfo ENOTFOUND putnamassessor.ga.gov
+[506/3143] Quitman, GA
+   ❌ getaddrinfo ENOTFOUND quitmanassessor.ga.gov
+[507/3143] Rabun, GA
+   ❌ getaddrinfo ENOTFOUND rabunassessor.ga.gov
+[508/3143] Randolph, GA
+   ❌ getaddrinfo ENOTFOUND randolphassessor.ga.gov
+[509/3143] Richmond, GA
+   ❌ getaddrinfo ENOTFOUND richmondassessor.ga.gov
+[510/3143] Rockdale, GA
+   ❌ getaddrinfo ENOTFOUND rockdaleassessor.ga.gov
+[511/3143] Schley, GA
+   ❌ getaddrinfo ENOTFOUND schleyassessor.ga.gov
+[512/3143] Screven, GA
+   ❌ getaddrinfo ENOTFOUND screvenassessor.ga.gov
+[513/3143] Seminole, GA
+   ❌ getaddrinfo ENOTFOUND seminoleassessor.ga.gov

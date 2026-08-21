@@ -1,0 +1,3516 @@
+{
+  "startedAt": "2026-08-21T20:13:34.071Z",
+  "lastUpdated": "2026-08-21T20:27:13.101Z",
+  "totalCounties": 3143,
+  "processed": 500,
+  "successful": 0,
+  "failed": 500,
+  "highConfidence": 0,
+  "mediumConfidence": 0,
+  "lowConfidence": 0,
+  "auctionDatesFound": 0,
+  "interestRatesFound": 0,
+  "states": {},
+  "counties": [
+    {
+      "county": "Aleutians East",
+      "state": "AK",
+      "url": "https://aleutianseastassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND aleutianseastassessor.ak.gov"
+    },
+    {
+      "county": "Aleutians West",
+      "state": "AK",
+      "url": "https://aleutianswestassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND aleutianswestassessor.ak.gov"
+    },
+    {
+      "county": "Anchorage",
+      "state": "AK",
+      "url": "https://anchorageassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND anchorageassessor.ak.gov"
+    },
+    {
+      "county": "Bethel",
+      "state": "AK",
+      "url": "https://bethelassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bethelassessor.ak.gov"
+    },
+    {
+      "county": "Bristol Bay",
+      "state": "AK",
+      "url": "https://bristolbayassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bristolbayassessor.ak.gov"
+    },
+    {
+      "county": "Chugach",
+      "state": "AK",
+      "url": "https://chugachassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chugachassessor.ak.gov"
+    },
+    {
+      "county": "Copper River",
+      "state": "AK",
+      "url": "https://copperriverassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND copperriverassessor.ak.gov"
+    },
+    {
+      "county": "Denali",
+      "state": "AK",
+      "url": "https://denaliassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND denaliassessor.ak.gov"
+    },
+    {
+      "county": "Dillingham",
+      "state": "AK",
+      "url": "https://dillinghamassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dillinghamassessor.ak.gov"
+    },
+    {
+      "county": "Fairbanks North Star",
+      "state": "AK",
+      "url": "https://fairbanksnorthstarassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fairbanksnorthstarassessor.ak.gov"
+    },
+    {
+      "county": "Haines",
+      "state": "AK",
+      "url": "https://hainesassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hainesassessor.ak.gov"
+    },
+    {
+      "county": "Hoonah-Angoon",
+      "state": "AK",
+      "url": "https://hoonahangoonassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hoonahangoonassessor.ak.gov"
+    },
+    {
+      "county": "Juneau City and",
+      "state": "AK",
+      "url": "https://juneaucityandassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND juneaucityandassessor.ak.gov"
+    },
+    {
+      "county": "Kenai Peninsula",
+      "state": "AK",
+      "url": "https://kenaipeninsulaassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kenaipeninsulaassessor.ak.gov"
+    },
+    {
+      "county": "Ketchikan Gateway",
+      "state": "AK",
+      "url": "https://ketchikangatewayassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND ketchikangatewayassessor.ak.gov"
+    },
+    {
+      "county": "Kodiak Island",
+      "state": "AK",
+      "url": "https://kodiakislandassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kodiakislandassessor.ak.gov"
+    },
+    {
+      "county": "Kusilvak",
+      "state": "AK",
+      "url": "https://kusilvakassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kusilvakassessor.ak.gov"
+    },
+    {
+      "county": "Lake and Peninsula",
+      "state": "AK",
+      "url": "https://lakeandpeninsulaassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lakeandpeninsulaassessor.ak.gov"
+    },
+    {
+      "county": "Matanuska-Susitna",
+      "state": "AK",
+      "url": "https://matanuskasusitnaassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND matanuskasusitnaassessor.ak.gov"
+    },
+    {
+      "county": "Nome",
+      "state": "AK",
+      "url": "https://nomeassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND nomeassessor.ak.gov"
+    },
+    {
+      "county": "North Slope",
+      "state": "AK",
+      "url": "https://northslopeassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND northslopeassessor.ak.gov"
+    },
+    {
+      "county": "Northwest Arctic",
+      "state": "AK",
+      "url": "https://northwestarcticassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND northwestarcticassessor.ak.gov"
+    },
+    {
+      "county": "Petersburg",
+      "state": "AK",
+      "url": "https://petersburgassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND petersburgassessor.ak.gov"
+    },
+    {
+      "county": "Prince of Wales-Hyder",
+      "state": "AK",
+      "url": "https://princeofwaleshyderassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND princeofwaleshyderassessor.ak.gov"
+    },
+    {
+      "county": "Sitka City and",
+      "state": "AK",
+      "url": "https://sitkacityandassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sitkacityandassessor.ak.gov"
+    },
+    {
+      "county": "Skagway",
+      "state": "AK",
+      "url": "https://skagwayassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND skagwayassessor.ak.gov"
+    },
+    {
+      "county": "Southeast Fairbanks",
+      "state": "AK",
+      "url": "https://southeastfairbanksassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND southeastfairbanksassessor.ak.gov"
+    },
+    {
+      "county": "Wrangell City and",
+      "state": "AK",
+      "url": "https://wrangellcityandassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND wrangellcityandassessor.ak.gov"
+    },
+    {
+      "county": "Yakutat City and",
+      "state": "AK",
+      "url": "https://yakutatcityandassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yakutatcityandassessor.ak.gov"
+    },
+    {
+      "county": "Yukon-Koyukuk",
+      "state": "AK",
+      "url": "https://yukonkoyukukassessor.ak.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yukonkoyukukassessor.ak.gov"
+    },
+    {
+      "county": "Autauga",
+      "state": "AL",
+      "url": "https://autaugaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND autaugaassessor.al.gov"
+    },
+    {
+      "county": "Baldwin",
+      "state": "AL",
+      "url": "https://baldwinassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND baldwinassessor.al.gov"
+    },
+    {
+      "county": "Barbour",
+      "state": "AL",
+      "url": "https://barbourassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND barbourassessor.al.gov"
+    },
+    {
+      "county": "Bibb",
+      "state": "AL",
+      "url": "https://bibbassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bibbassessor.al.gov"
+    },
+    {
+      "county": "Blount",
+      "state": "AL",
+      "url": "https://blountassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND blountassessor.al.gov"
+    },
+    {
+      "county": "Bullock",
+      "state": "AL",
+      "url": "https://bullockassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bullockassessor.al.gov"
+    },
+    {
+      "county": "Butler",
+      "state": "AL",
+      "url": "https://butlerassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND butlerassessor.al.gov"
+    },
+    {
+      "county": "Calhoun",
+      "state": "AL",
+      "url": "https://calhounassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND calhounassessor.al.gov"
+    },
+    {
+      "county": "Chambers",
+      "state": "AL",
+      "url": "https://chambersassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chambersassessor.al.gov"
+    },
+    {
+      "county": "Cherokee",
+      "state": "AL",
+      "url": "https://cherokeeassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cherokeeassessor.al.gov"
+    },
+    {
+      "county": "Chilton",
+      "state": "AL",
+      "url": "https://chiltonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chiltonassessor.al.gov"
+    },
+    {
+      "county": "Choctaw",
+      "state": "AL",
+      "url": "https://choctawassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND choctawassessor.al.gov"
+    },
+    {
+      "county": "Clarke",
+      "state": "AL",
+      "url": "https://clarkeassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clarkeassessor.al.gov"
+    },
+    {
+      "county": "Clay",
+      "state": "AL",
+      "url": "https://clayassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clayassessor.al.gov"
+    },
+    {
+      "county": "Cleburne",
+      "state": "AL",
+      "url": "https://cleburneassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cleburneassessor.al.gov"
+    },
+    {
+      "county": "Coffee",
+      "state": "AL",
+      "url": "https://coffeeassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND coffeeassessor.al.gov"
+    },
+    {
+      "county": "Colbert",
+      "state": "AL",
+      "url": "https://colbertassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND colbertassessor.al.gov"
+    },
+    {
+      "county": "Conecuh",
+      "state": "AL",
+      "url": "https://conecuhassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND conecuhassessor.al.gov"
+    },
+    {
+      "county": "Coosa",
+      "state": "AL",
+      "url": "https://coosaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND coosaassessor.al.gov"
+    },
+    {
+      "county": "Covington",
+      "state": "AL",
+      "url": "https://covingtonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND covingtonassessor.al.gov"
+    },
+    {
+      "county": "Crenshaw",
+      "state": "AL",
+      "url": "https://crenshawassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crenshawassessor.al.gov"
+    },
+    {
+      "county": "Cullman",
+      "state": "AL",
+      "url": "https://cullmanassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cullmanassessor.al.gov"
+    },
+    {
+      "county": "Dale",
+      "state": "AL",
+      "url": "https://daleassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND daleassessor.al.gov"
+    },
+    {
+      "county": "Dallas",
+      "state": "AL",
+      "url": "https://dallasassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dallasassessor.al.gov"
+    },
+    {
+      "county": "DeKalb",
+      "state": "AL",
+      "url": "https://dekalbassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dekalbassessor.al.gov"
+    },
+    {
+      "county": "Elmore",
+      "state": "AL",
+      "url": "https://elmoreassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND elmoreassessor.al.gov"
+    },
+    {
+      "county": "Escambia",
+      "state": "AL",
+      "url": "https://escambiaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND escambiaassessor.al.gov"
+    },
+    {
+      "county": "Etowah",
+      "state": "AL",
+      "url": "https://etowahassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND etowahassessor.al.gov"
+    },
+    {
+      "county": "Fayette",
+      "state": "AL",
+      "url": "https://fayetteassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fayetteassessor.al.gov"
+    },
+    {
+      "county": "Franklin",
+      "state": "AL",
+      "url": "https://franklinassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND franklinassessor.al.gov"
+    },
+    {
+      "county": "Geneva",
+      "state": "AL",
+      "url": "https://genevaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND genevaassessor.al.gov"
+    },
+    {
+      "county": "Greene",
+      "state": "AL",
+      "url": "https://greeneassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND greeneassessor.al.gov"
+    },
+    {
+      "county": "Hale",
+      "state": "AL",
+      "url": "https://haleassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND haleassessor.al.gov"
+    },
+    {
+      "county": "Henry",
+      "state": "AL",
+      "url": "https://henryassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND henryassessor.al.gov"
+    },
+    {
+      "county": "Houston",
+      "state": "AL",
+      "url": "https://houstonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND houstonassessor.al.gov"
+    },
+    {
+      "county": "Jackson",
+      "state": "AL",
+      "url": "https://jacksonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jacksonassessor.al.gov"
+    },
+    {
+      "county": "Jefferson",
+      "state": "AL",
+      "url": "https://jeffersonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jeffersonassessor.al.gov"
+    },
+    {
+      "county": "Lamar",
+      "state": "AL",
+      "url": "https://lamarassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lamarassessor.al.gov"
+    },
+    {
+      "county": "Lauderdale",
+      "state": "AL",
+      "url": "https://lauderdaleassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lauderdaleassessor.al.gov"
+    },
+    {
+      "county": "Lawrence",
+      "state": "AL",
+      "url": "https://lawrenceassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lawrenceassessor.al.gov"
+    },
+    {
+      "county": "Lee",
+      "state": "AL",
+      "url": "https://leeassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND leeassessor.al.gov"
+    },
+    {
+      "county": "Limestone",
+      "state": "AL",
+      "url": "https://limestoneassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND limestoneassessor.al.gov"
+    },
+    {
+      "county": "Lowndes",
+      "state": "AL",
+      "url": "https://lowndesassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lowndesassessor.al.gov"
+    },
+    {
+      "county": "Macon",
+      "state": "AL",
+      "url": "https://maconassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND maconassessor.al.gov"
+    },
+    {
+      "county": "Madison",
+      "state": "AL",
+      "url": "https://madisonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND madisonassessor.al.gov"
+    },
+    {
+      "county": "Marengo",
+      "state": "AL",
+      "url": "https://marengoassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marengoassessor.al.gov"
+    },
+    {
+      "county": "Marion",
+      "state": "AL",
+      "url": "https://marionassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marionassessor.al.gov"
+    },
+    {
+      "county": "Marshall",
+      "state": "AL",
+      "url": "https://marshallassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marshallassessor.al.gov"
+    },
+    {
+      "county": "Mobile",
+      "state": "AL",
+      "url": "https://mobileassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mobileassessor.al.gov"
+    },
+    {
+      "county": "Monroe",
+      "state": "AL",
+      "url": "https://monroeassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND monroeassessor.al.gov"
+    },
+    {
+      "county": "Montgomery",
+      "state": "AL",
+      "url": "https://montgomeryassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND montgomeryassessor.al.gov"
+    },
+    {
+      "county": "Morgan",
+      "state": "AL",
+      "url": "https://morganassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND morganassessor.al.gov"
+    },
+    {
+      "county": "Perry",
+      "state": "AL",
+      "url": "https://perryassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND perryassessor.al.gov"
+    },
+    {
+      "county": "Pickens",
+      "state": "AL",
+      "url": "https://pickensassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pickensassessor.al.gov"
+    },
+    {
+      "county": "Pike",
+      "state": "AL",
+      "url": "https://pikeassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pikeassessor.al.gov"
+    },
+    {
+      "county": "Randolph",
+      "state": "AL",
+      "url": "https://randolphassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND randolphassessor.al.gov"
+    },
+    {
+      "county": "Russell",
+      "state": "AL",
+      "url": "https://russellassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND russellassessor.al.gov"
+    },
+    {
+      "county": "Shelby",
+      "state": "AL",
+      "url": "https://shelbyassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND shelbyassessor.al.gov"
+    },
+    {
+      "county": "St. Clair",
+      "state": "AL",
+      "url": "https://stclairassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND stclairassessor.al.gov"
+    },
+    {
+      "county": "Sumter",
+      "state": "AL",
+      "url": "https://sumterassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sumterassessor.al.gov"
+    },
+    {
+      "county": "Talladega",
+      "state": "AL",
+      "url": "https://talladegaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND talladegaassessor.al.gov"
+    },
+    {
+      "county": "Tallapoosa",
+      "state": "AL",
+      "url": "https://tallapoosaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tallapoosaassessor.al.gov"
+    },
+    {
+      "county": "Tuscaloosa",
+      "state": "AL",
+      "url": "https://tuscaloosaassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tuscaloosaassessor.al.gov"
+    },
+    {
+      "county": "Walker",
+      "state": "AL",
+      "url": "https://walkerassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND walkerassessor.al.gov"
+    },
+    {
+      "county": "Washington",
+      "state": "AL",
+      "url": "https://washingtonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND washingtonassessor.al.gov"
+    },
+    {
+      "county": "Wilcox",
+      "state": "AL",
+      "url": "https://wilcoxassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND wilcoxassessor.al.gov"
+    },
+    {
+      "county": "Winston",
+      "state": "AL",
+      "url": "https://winstonassessor.al.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND winstonassessor.al.gov"
+    },
+    {
+      "county": "Arkansas",
+      "state": "AR",
+      "url": "https://arkansasassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND arkansasassessor.ar.gov"
+    },
+    {
+      "county": "Ashley",
+      "state": "AR",
+      "url": "https://ashleyassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND ashleyassessor.ar.gov"
+    },
+    {
+      "county": "Baxter",
+      "state": "AR",
+      "url": "https://baxterassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND baxterassessor.ar.gov"
+    },
+    {
+      "county": "Benton",
+      "state": "AR",
+      "url": "https://bentonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bentonassessor.ar.gov"
+    },
+    {
+      "county": "Boone",
+      "state": "AR",
+      "url": "https://booneassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND booneassessor.ar.gov"
+    },
+    {
+      "county": "Bradley",
+      "state": "AR",
+      "url": "https://bradleyassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bradleyassessor.ar.gov"
+    },
+    {
+      "county": "Calhoun",
+      "state": "AR",
+      "url": "https://calhounassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND calhounassessor.ar.gov"
+    },
+    {
+      "county": "Carroll",
+      "state": "AR",
+      "url": "https://carrollassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND carrollassessor.ar.gov"
+    },
+    {
+      "county": "Chicot",
+      "state": "AR",
+      "url": "https://chicotassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chicotassessor.ar.gov"
+    },
+    {
+      "county": "Clark",
+      "state": "AR",
+      "url": "https://clarkassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clarkassessor.ar.gov"
+    },
+    {
+      "county": "Clay",
+      "state": "AR",
+      "url": "https://clayassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clayassessor.ar.gov"
+    },
+    {
+      "county": "Cleburne",
+      "state": "AR",
+      "url": "https://cleburneassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cleburneassessor.ar.gov"
+    },
+    {
+      "county": "Cleveland",
+      "state": "AR",
+      "url": "https://clevelandassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clevelandassessor.ar.gov"
+    },
+    {
+      "county": "Columbia",
+      "state": "AR",
+      "url": "https://columbiaassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND columbiaassessor.ar.gov"
+    },
+    {
+      "county": "Conway",
+      "state": "AR",
+      "url": "https://conwayassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND conwayassessor.ar.gov"
+    },
+    {
+      "county": "Craighead",
+      "state": "AR",
+      "url": "https://craigheadassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND craigheadassessor.ar.gov"
+    },
+    {
+      "county": "Crawford",
+      "state": "AR",
+      "url": "https://crawfordassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crawfordassessor.ar.gov"
+    },
+    {
+      "county": "Crittenden",
+      "state": "AR",
+      "url": "https://crittendenassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crittendenassessor.ar.gov"
+    },
+    {
+      "county": "Cross",
+      "state": "AR",
+      "url": "https://crossassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crossassessor.ar.gov"
+    },
+    {
+      "county": "Dallas",
+      "state": "AR",
+      "url": "https://dallasassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dallasassessor.ar.gov"
+    },
+    {
+      "county": "Desha",
+      "state": "AR",
+      "url": "https://deshaassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND deshaassessor.ar.gov"
+    },
+    {
+      "county": "Drew",
+      "state": "AR",
+      "url": "https://drewassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND drewassessor.ar.gov"
+    },
+    {
+      "county": "Faulkner",
+      "state": "AR",
+      "url": "https://faulknerassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND faulknerassessor.ar.gov"
+    },
+    {
+      "county": "Franklin",
+      "state": "AR",
+      "url": "https://franklinassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND franklinassessor.ar.gov"
+    },
+    {
+      "county": "Fulton",
+      "state": "AR",
+      "url": "https://fultonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fultonassessor.ar.gov"
+    },
+    {
+      "county": "Garland",
+      "state": "AR",
+      "url": "https://garlandassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND garlandassessor.ar.gov"
+    },
+    {
+      "county": "Grant",
+      "state": "AR",
+      "url": "https://grantassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND grantassessor.ar.gov"
+    },
+    {
+      "county": "Greene",
+      "state": "AR",
+      "url": "https://greeneassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND greeneassessor.ar.gov"
+    },
+    {
+      "county": "Hempstead",
+      "state": "AR",
+      "url": "https://hempsteadassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hempsteadassessor.ar.gov"
+    },
+    {
+      "county": "Hot Spring",
+      "state": "AR",
+      "url": "https://hotspringassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hotspringassessor.ar.gov"
+    },
+    {
+      "county": "Howard",
+      "state": "AR",
+      "url": "https://howardassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND howardassessor.ar.gov"
+    },
+    {
+      "county": "Independence",
+      "state": "AR",
+      "url": "https://independenceassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND independenceassessor.ar.gov"
+    },
+    {
+      "county": "Izard",
+      "state": "AR",
+      "url": "https://izardassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND izardassessor.ar.gov"
+    },
+    {
+      "county": "Jackson",
+      "state": "AR",
+      "url": "https://jacksonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jacksonassessor.ar.gov"
+    },
+    {
+      "county": "Jefferson",
+      "state": "AR",
+      "url": "https://jeffersonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jeffersonassessor.ar.gov"
+    },
+    {
+      "county": "Johnson",
+      "state": "AR",
+      "url": "https://johnsonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND johnsonassessor.ar.gov"
+    },
+    {
+      "county": "Lafayette",
+      "state": "AR",
+      "url": "https://lafayetteassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lafayetteassessor.ar.gov"
+    },
+    {
+      "county": "Lawrence",
+      "state": "AR",
+      "url": "https://lawrenceassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lawrenceassessor.ar.gov"
+    },
+    {
+      "county": "Lee",
+      "state": "AR",
+      "url": "https://leeassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND leeassessor.ar.gov"
+    },
+    {
+      "county": "Lincoln",
+      "state": "AR",
+      "url": "https://lincolnassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lincolnassessor.ar.gov"
+    },
+    {
+      "county": "Little River",
+      "state": "AR",
+      "url": "https://littleriverassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND littleriverassessor.ar.gov"
+    },
+    {
+      "county": "Logan",
+      "state": "AR",
+      "url": "https://loganassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND loganassessor.ar.gov"
+    },
+    {
+      "county": "Lonoke",
+      "state": "AR",
+      "url": "https://lonokeassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lonokeassessor.ar.gov"
+    },
+    {
+      "county": "Madison",
+      "state": "AR",
+      "url": "https://madisonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND madisonassessor.ar.gov"
+    },
+    {
+      "county": "Marion",
+      "state": "AR",
+      "url": "https://marionassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marionassessor.ar.gov"
+    },
+    {
+      "county": "Miller",
+      "state": "AR",
+      "url": "https://millerassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND millerassessor.ar.gov"
+    },
+    {
+      "county": "Mississippi",
+      "state": "AR",
+      "url": "https://mississippiassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mississippiassessor.ar.gov"
+    },
+    {
+      "county": "Monroe",
+      "state": "AR",
+      "url": "https://monroeassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND monroeassessor.ar.gov"
+    },
+    {
+      "county": "Montgomery",
+      "state": "AR",
+      "url": "https://montgomeryassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND montgomeryassessor.ar.gov"
+    },
+    {
+      "county": "Nevada",
+      "state": "AR",
+      "url": "https://nevadaassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND nevadaassessor.ar.gov"
+    },
+    {
+      "county": "Newton",
+      "state": "AR",
+      "url": "https://newtonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND newtonassessor.ar.gov"
+    },
+    {
+      "county": "Ouachita",
+      "state": "AR",
+      "url": "https://ouachitaassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND ouachitaassessor.ar.gov"
+    },
+    {
+      "county": "Perry",
+      "state": "AR",
+      "url": "https://perryassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND perryassessor.ar.gov"
+    },
+    {
+      "county": "Phillips",
+      "state": "AR",
+      "url": "https://phillipsassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND phillipsassessor.ar.gov"
+    },
+    {
+      "county": "Pike",
+      "state": "AR",
+      "url": "https://pikeassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pikeassessor.ar.gov"
+    },
+    {
+      "county": "Poinsett",
+      "state": "AR",
+      "url": "https://poinsettassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND poinsettassessor.ar.gov"
+    },
+    {
+      "county": "Polk",
+      "state": "AR",
+      "url": "https://polkassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND polkassessor.ar.gov"
+    },
+    {
+      "county": "Pope",
+      "state": "AR",
+      "url": "https://popeassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND popeassessor.ar.gov"
+    },
+    {
+      "county": "Prairie",
+      "state": "AR",
+      "url": "https://prairieassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND prairieassessor.ar.gov"
+    },
+    {
+      "county": "Pulaski",
+      "state": "AR",
+      "url": "https://pulaskiassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pulaskiassessor.ar.gov"
+    },
+    {
+      "county": "Randolph",
+      "state": "AR",
+      "url": "https://randolphassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND randolphassessor.ar.gov"
+    },
+    {
+      "county": "Saline",
+      "state": "AR",
+      "url": "https://salineassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND salineassessor.ar.gov"
+    },
+    {
+      "county": "Scott",
+      "state": "AR",
+      "url": "https://scottassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND scottassessor.ar.gov"
+    },
+    {
+      "county": "Searcy",
+      "state": "AR",
+      "url": "https://searcyassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND searcyassessor.ar.gov"
+    },
+    {
+      "county": "Sebastian",
+      "state": "AR",
+      "url": "https://sebastianassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sebastianassessor.ar.gov"
+    },
+    {
+      "county": "Sevier",
+      "state": "AR",
+      "url": "https://sevierassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sevierassessor.ar.gov"
+    },
+    {
+      "county": "Sharp",
+      "state": "AR",
+      "url": "https://sharpassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sharpassessor.ar.gov"
+    },
+    {
+      "county": "St. Francis",
+      "state": "AR",
+      "url": "https://stfrancisassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND stfrancisassessor.ar.gov"
+    },
+    {
+      "county": "Stone",
+      "state": "AR",
+      "url": "https://stoneassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND stoneassessor.ar.gov"
+    },
+    {
+      "county": "Union",
+      "state": "AR",
+      "url": "https://unionassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND unionassessor.ar.gov"
+    },
+    {
+      "county": "Van Buren",
+      "state": "AR",
+      "url": "https://vanburenassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND vanburenassessor.ar.gov"
+    },
+    {
+      "county": "Washington",
+      "state": "AR",
+      "url": "https://washingtonassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND washingtonassessor.ar.gov"
+    },
+    {
+      "county": "White",
+      "state": "AR",
+      "url": "https://whiteassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND whiteassessor.ar.gov"
+    },
+    {
+      "county": "Woodruff",
+      "state": "AR",
+      "url": "https://woodruffassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND woodruffassessor.ar.gov"
+    },
+    {
+      "county": "Yell",
+      "state": "AR",
+      "url": "https://yellassessor.ar.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yellassessor.ar.gov"
+    },
+    {
+      "county": "Apache",
+      "state": "AZ",
+      "url": "https://apacheassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND apacheassessor.az.gov"
+    },
+    {
+      "county": "Cochise",
+      "state": "AZ",
+      "url": "https://cochiseassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cochiseassessor.az.gov"
+    },
+    {
+      "county": "Coconino",
+      "state": "AZ",
+      "url": "https://coconinoassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND coconinoassessor.az.gov"
+    },
+    {
+      "county": "Gila",
+      "state": "AZ",
+      "url": "https://gilaassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gilaassessor.az.gov"
+    },
+    {
+      "county": "Graham",
+      "state": "AZ",
+      "url": "https://grahamassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND grahamassessor.az.gov"
+    },
+    {
+      "county": "Greenlee",
+      "state": "AZ",
+      "url": "https://greenleeassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND greenleeassessor.az.gov"
+    },
+    {
+      "county": "La Paz",
+      "state": "AZ",
+      "url": "https://lapazassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lapazassessor.az.gov"
+    },
+    {
+      "county": "Maricopa",
+      "state": "AZ",
+      "url": "https://maricopaassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND maricopaassessor.az.gov"
+    },
+    {
+      "county": "Mohave",
+      "state": "AZ",
+      "url": "https://mohaveassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mohaveassessor.az.gov"
+    },
+    {
+      "county": "Navajo",
+      "state": "AZ",
+      "url": "https://navajoassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND navajoassessor.az.gov"
+    },
+    {
+      "county": "Pima",
+      "state": "AZ",
+      "url": "https://pimaassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pimaassessor.az.gov"
+    },
+    {
+      "county": "Pinal",
+      "state": "AZ",
+      "url": "https://pinalassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pinalassessor.az.gov"
+    },
+    {
+      "county": "Santa Cruz",
+      "state": "AZ",
+      "url": "https://santacruzassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND santacruzassessor.az.gov"
+    },
+    {
+      "county": "Yavapai",
+      "state": "AZ",
+      "url": "https://yavapaiassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yavapaiassessor.az.gov"
+    },
+    {
+      "county": "Yuma",
+      "state": "AZ",
+      "url": "https://yumaassessor.az.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yumaassessor.az.gov"
+    },
+    {
+      "county": "Alameda",
+      "state": "CA",
+      "url": "https://alamedaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND alamedaassessor.ca.gov"
+    },
+    {
+      "county": "Alpine",
+      "state": "CA",
+      "url": "https://alpineassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND alpineassessor.ca.gov"
+    },
+    {
+      "county": "Amador",
+      "state": "CA",
+      "url": "https://amadorassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND amadorassessor.ca.gov"
+    },
+    {
+      "county": "Butte",
+      "state": "CA",
+      "url": "https://butteassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND butteassessor.ca.gov"
+    },
+    {
+      "county": "Calaveras",
+      "state": "CA",
+      "url": "https://calaverasassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND calaverasassessor.ca.gov"
+    },
+    {
+      "county": "Colusa",
+      "state": "CA",
+      "url": "https://colusaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND colusaassessor.ca.gov"
+    },
+    {
+      "county": "Contra Costa",
+      "state": "CA",
+      "url": "https://contracostaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND contracostaassessor.ca.gov"
+    },
+    {
+      "county": "Del Norte",
+      "state": "CA",
+      "url": "https://delnorteassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND delnorteassessor.ca.gov"
+    },
+    {
+      "county": "El Dorado",
+      "state": "CA",
+      "url": "https://eldoradoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND eldoradoassessor.ca.gov"
+    },
+    {
+      "county": "Fresno",
+      "state": "CA",
+      "url": "https://fresnoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fresnoassessor.ca.gov"
+    },
+    {
+      "county": "Glenn",
+      "state": "CA",
+      "url": "https://glennassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND glennassessor.ca.gov"
+    },
+    {
+      "county": "Humboldt",
+      "state": "CA",
+      "url": "https://humboldtassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND humboldtassessor.ca.gov"
+    },
+    {
+      "county": "Imperial",
+      "state": "CA",
+      "url": "https://imperialassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND imperialassessor.ca.gov"
+    },
+    {
+      "county": "Inyo",
+      "state": "CA",
+      "url": "https://inyoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND inyoassessor.ca.gov"
+    },
+    {
+      "county": "Kern",
+      "state": "CA",
+      "url": "https://kernassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kernassessor.ca.gov"
+    },
+    {
+      "county": "Kings",
+      "state": "CA",
+      "url": "https://kingsassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kingsassessor.ca.gov"
+    },
+    {
+      "county": "Lake",
+      "state": "CA",
+      "url": "https://lakeassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lakeassessor.ca.gov"
+    },
+    {
+      "county": "Lassen",
+      "state": "CA",
+      "url": "https://lassenassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lassenassessor.ca.gov"
+    },
+    {
+      "county": "Los Angeles",
+      "state": "CA",
+      "url": "https://losangelesassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND losangelesassessor.ca.gov"
+    },
+    {
+      "county": "Madera",
+      "state": "CA",
+      "url": "https://maderaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND maderaassessor.ca.gov"
+    },
+    {
+      "county": "Marin",
+      "state": "CA",
+      "url": "https://marinassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marinassessor.ca.gov"
+    },
+    {
+      "county": "Mariposa",
+      "state": "CA",
+      "url": "https://mariposaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mariposaassessor.ca.gov"
+    },
+    {
+      "county": "Mendocino",
+      "state": "CA",
+      "url": "https://mendocinoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mendocinoassessor.ca.gov"
+    },
+    {
+      "county": "Merced",
+      "state": "CA",
+      "url": "https://mercedassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mercedassessor.ca.gov"
+    },
+    {
+      "county": "Modoc",
+      "state": "CA",
+      "url": "https://modocassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND modocassessor.ca.gov"
+    },
+    {
+      "county": "Mono",
+      "state": "CA",
+      "url": "https://monoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND monoassessor.ca.gov"
+    },
+    {
+      "county": "Monterey",
+      "state": "CA",
+      "url": "https://montereyassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND montereyassessor.ca.gov"
+    },
+    {
+      "county": "Napa",
+      "state": "CA",
+      "url": "https://napaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND napaassessor.ca.gov"
+    },
+    {
+      "county": "Nevada",
+      "state": "CA",
+      "url": "https://nevadaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND nevadaassessor.ca.gov"
+    },
+    {
+      "county": "Orange",
+      "state": "CA",
+      "url": "https://orangeassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND orangeassessor.ca.gov"
+    },
+    {
+      "county": "Placer",
+      "state": "CA",
+      "url": "https://placerassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND placerassessor.ca.gov"
+    },
+    {
+      "county": "Plumas",
+      "state": "CA",
+      "url": "https://plumasassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND plumasassessor.ca.gov"
+    },
+    {
+      "county": "Riverside",
+      "state": "CA",
+      "url": "https://riversideassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND riversideassessor.ca.gov"
+    },
+    {
+      "county": "Sacramento",
+      "state": "CA",
+      "url": "https://sacramentoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sacramentoassessor.ca.gov"
+    },
+    {
+      "county": "San Benito",
+      "state": "CA",
+      "url": "https://sanbenitoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanbenitoassessor.ca.gov"
+    },
+    {
+      "county": "San Bernardino",
+      "state": "CA",
+      "url": "https://sanbernardinoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanbernardinoassessor.ca.gov"
+    },
+    {
+      "county": "San Diego",
+      "state": "CA",
+      "url": "https://sandiegoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sandiegoassessor.ca.gov"
+    },
+    {
+      "county": "San Francisco",
+      "state": "CA",
+      "url": "https://sanfranciscoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanfranciscoassessor.ca.gov"
+    },
+    {
+      "county": "San Joaquin",
+      "state": "CA",
+      "url": "https://sanjoaquinassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanjoaquinassessor.ca.gov"
+    },
+    {
+      "county": "San Luis Obispo",
+      "state": "CA",
+      "url": "https://sanluisobispoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanluisobispoassessor.ca.gov"
+    },
+    {
+      "county": "San Mateo",
+      "state": "CA",
+      "url": "https://sanmateoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanmateoassessor.ca.gov"
+    },
+    {
+      "county": "Santa Barbara",
+      "state": "CA",
+      "url": "https://santabarbaraassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND santabarbaraassessor.ca.gov"
+    },
+    {
+      "county": "Santa Clara",
+      "state": "CA",
+      "url": "https://santaclaraassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND santaclaraassessor.ca.gov"
+    },
+    {
+      "county": "Santa Cruz",
+      "state": "CA",
+      "url": "https://santacruzassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND santacruzassessor.ca.gov"
+    },
+    {
+      "county": "Shasta",
+      "state": "CA",
+      "url": "https://shastaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND shastaassessor.ca.gov"
+    },
+    {
+      "county": "Sierra",
+      "state": "CA",
+      "url": "https://sierraassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sierraassessor.ca.gov"
+    },
+    {
+      "county": "Siskiyou",
+      "state": "CA",
+      "url": "https://siskiyouassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND siskiyouassessor.ca.gov"
+    },
+    {
+      "county": "Solano",
+      "state": "CA",
+      "url": "https://solanoassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND solanoassessor.ca.gov"
+    },
+    {
+      "county": "Sonoma",
+      "state": "CA",
+      "url": "https://sonomaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sonomaassessor.ca.gov"
+    },
+    {
+      "county": "Stanislaus",
+      "state": "CA",
+      "url": "https://stanislausassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND stanislausassessor.ca.gov"
+    },
+    {
+      "county": "Sutter",
+      "state": "CA",
+      "url": "https://sutterassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sutterassessor.ca.gov"
+    },
+    {
+      "county": "Tehama",
+      "state": "CA",
+      "url": "https://tehamaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tehamaassessor.ca.gov"
+    },
+    {
+      "county": "Trinity",
+      "state": "CA",
+      "url": "https://trinityassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND trinityassessor.ca.gov"
+    },
+    {
+      "county": "Tulare",
+      "state": "CA",
+      "url": "https://tulareassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tulareassessor.ca.gov"
+    },
+    {
+      "county": "Tuolumne",
+      "state": "CA",
+      "url": "https://tuolumneassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tuolumneassessor.ca.gov"
+    },
+    {
+      "county": "Ventura",
+      "state": "CA",
+      "url": "https://venturaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND venturaassessor.ca.gov"
+    },
+    {
+      "county": "Yolo",
+      "state": "CA",
+      "url": "https://yoloassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yoloassessor.ca.gov"
+    },
+    {
+      "county": "Yuba",
+      "state": "CA",
+      "url": "https://yubaassessor.ca.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yubaassessor.ca.gov"
+    },
+    {
+      "county": "Adams",
+      "state": "CO",
+      "url": "https://adamsassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND adamsassessor.co.gov"
+    },
+    {
+      "county": "Alamosa",
+      "state": "CO",
+      "url": "https://alamosaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND alamosaassessor.co.gov"
+    },
+    {
+      "county": "Arapahoe",
+      "state": "CO",
+      "url": "https://arapahoeassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND arapahoeassessor.co.gov"
+    },
+    {
+      "county": "Archuleta",
+      "state": "CO",
+      "url": "https://archuletaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND archuletaassessor.co.gov"
+    },
+    {
+      "county": "Baca",
+      "state": "CO",
+      "url": "https://bacaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bacaassessor.co.gov"
+    },
+    {
+      "county": "Bent",
+      "state": "CO",
+      "url": "https://bentassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bentassessor.co.gov"
+    },
+    {
+      "county": "Boulder",
+      "state": "CO",
+      "url": "https://boulderassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND boulderassessor.co.gov"
+    },
+    {
+      "county": "Broomfield",
+      "state": "CO",
+      "url": "https://broomfieldassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND broomfieldassessor.co.gov"
+    },
+    {
+      "county": "Chaffee",
+      "state": "CO",
+      "url": "https://chaffeeassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chaffeeassessor.co.gov"
+    },
+    {
+      "county": "Cheyenne",
+      "state": "CO",
+      "url": "https://cheyenneassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cheyenneassessor.co.gov"
+    },
+    {
+      "county": "Clear Creek",
+      "state": "CO",
+      "url": "https://clearcreekassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clearcreekassessor.co.gov"
+    },
+    {
+      "county": "Conejos",
+      "state": "CO",
+      "url": "https://conejosassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND conejosassessor.co.gov"
+    },
+    {
+      "county": "Costilla",
+      "state": "CO",
+      "url": "https://costillaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND costillaassessor.co.gov"
+    },
+    {
+      "county": "Crowley",
+      "state": "CO",
+      "url": "https://crowleyassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crowleyassessor.co.gov"
+    },
+    {
+      "county": "Custer",
+      "state": "CO",
+      "url": "https://custerassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND custerassessor.co.gov"
+    },
+    {
+      "county": "Delta",
+      "state": "CO",
+      "url": "https://deltaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND deltaassessor.co.gov"
+    },
+    {
+      "county": "Denver",
+      "state": "CO",
+      "url": "https://denverassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND denverassessor.co.gov"
+    },
+    {
+      "county": "Dolores",
+      "state": "CO",
+      "url": "https://doloresassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND doloresassessor.co.gov"
+    },
+    {
+      "county": "Douglas",
+      "state": "CO",
+      "url": "https://douglasassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND douglasassessor.co.gov"
+    },
+    {
+      "county": "Eagle",
+      "state": "CO",
+      "url": "https://eagleassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND eagleassessor.co.gov"
+    },
+    {
+      "county": "El Paso",
+      "state": "CO",
+      "url": "https://elpasoassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND elpasoassessor.co.gov"
+    },
+    {
+      "county": "Elbert",
+      "state": "CO",
+      "url": "https://elbertassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND elbertassessor.co.gov"
+    },
+    {
+      "county": "Fremont",
+      "state": "CO",
+      "url": "https://fremontassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fremontassessor.co.gov"
+    },
+    {
+      "county": "Garfield",
+      "state": "CO",
+      "url": "https://garfieldassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND garfieldassessor.co.gov"
+    },
+    {
+      "county": "Gilpin",
+      "state": "CO",
+      "url": "https://gilpinassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gilpinassessor.co.gov"
+    },
+    {
+      "county": "Grand",
+      "state": "CO",
+      "url": "https://grandassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND grandassessor.co.gov"
+    },
+    {
+      "county": "Gunnison",
+      "state": "CO",
+      "url": "https://gunnisonassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gunnisonassessor.co.gov"
+    },
+    {
+      "county": "Hinsdale",
+      "state": "CO",
+      "url": "https://hinsdaleassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hinsdaleassessor.co.gov"
+    },
+    {
+      "county": "Huerfano",
+      "state": "CO",
+      "url": "https://huerfanoassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND huerfanoassessor.co.gov"
+    },
+    {
+      "county": "Jackson",
+      "state": "CO",
+      "url": "https://jacksonassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jacksonassessor.co.gov"
+    },
+    {
+      "county": "Jefferson",
+      "state": "CO",
+      "url": "https://jeffersonassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jeffersonassessor.co.gov"
+    },
+    {
+      "county": "Kiowa",
+      "state": "CO",
+      "url": "https://kiowaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kiowaassessor.co.gov"
+    },
+    {
+      "county": "Kit Carson",
+      "state": "CO",
+      "url": "https://kitcarsonassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kitcarsonassessor.co.gov"
+    },
+    {
+      "county": "La Plata",
+      "state": "CO",
+      "url": "https://laplataassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND laplataassessor.co.gov"
+    },
+    {
+      "county": "Lake",
+      "state": "CO",
+      "url": "https://lakeassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lakeassessor.co.gov"
+    },
+    {
+      "county": "Larimer",
+      "state": "CO",
+      "url": "https://larimerassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND larimerassessor.co.gov"
+    },
+    {
+      "county": "Las Animas",
+      "state": "CO",
+      "url": "https://lasanimasassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lasanimasassessor.co.gov"
+    },
+    {
+      "county": "Lincoln",
+      "state": "CO",
+      "url": "https://lincolnassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lincolnassessor.co.gov"
+    },
+    {
+      "county": "Logan",
+      "state": "CO",
+      "url": "https://loganassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND loganassessor.co.gov"
+    },
+    {
+      "county": "Mesa",
+      "state": "CO",
+      "url": "https://mesaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mesaassessor.co.gov"
+    },
+    {
+      "county": "Mineral",
+      "state": "CO",
+      "url": "https://mineralassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mineralassessor.co.gov"
+    },
+    {
+      "county": "Moffat",
+      "state": "CO",
+      "url": "https://moffatassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND moffatassessor.co.gov"
+    },
+    {
+      "county": "Montezuma",
+      "state": "CO",
+      "url": "https://montezumaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND montezumaassessor.co.gov"
+    },
+    {
+      "county": "Montrose",
+      "state": "CO",
+      "url": "https://montroseassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND montroseassessor.co.gov"
+    },
+    {
+      "county": "Morgan",
+      "state": "CO",
+      "url": "https://morganassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND morganassessor.co.gov"
+    },
+    {
+      "county": "Otero",
+      "state": "CO",
+      "url": "https://oteroassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND oteroassessor.co.gov"
+    },
+    {
+      "county": "Ouray",
+      "state": "CO",
+      "url": "https://ourayassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND ourayassessor.co.gov"
+    },
+    {
+      "county": "Park",
+      "state": "CO",
+      "url": "https://parkassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND parkassessor.co.gov"
+    },
+    {
+      "county": "Phillips",
+      "state": "CO",
+      "url": "https://phillipsassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND phillipsassessor.co.gov"
+    },
+    {
+      "county": "Pitkin",
+      "state": "CO",
+      "url": "https://pitkinassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pitkinassessor.co.gov"
+    },
+    {
+      "county": "Prowers",
+      "state": "CO",
+      "url": "https://prowersassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND prowersassessor.co.gov"
+    },
+    {
+      "county": "Pueblo",
+      "state": "CO",
+      "url": "https://puebloassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND puebloassessor.co.gov"
+    },
+    {
+      "county": "Rio Blanco",
+      "state": "CO",
+      "url": "https://rioblancoassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND rioblancoassessor.co.gov"
+    },
+    {
+      "county": "Rio Grande",
+      "state": "CO",
+      "url": "https://riograndeassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND riograndeassessor.co.gov"
+    },
+    {
+      "county": "Routt",
+      "state": "CO",
+      "url": "https://routtassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND routtassessor.co.gov"
+    },
+    {
+      "county": "Saguache",
+      "state": "CO",
+      "url": "https://saguacheassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND saguacheassessor.co.gov"
+    },
+    {
+      "county": "San Juan",
+      "state": "CO",
+      "url": "https://sanjuanassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanjuanassessor.co.gov"
+    },
+    {
+      "county": "San Miguel",
+      "state": "CO",
+      "url": "https://sanmiguelassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sanmiguelassessor.co.gov"
+    },
+    {
+      "county": "Sedgwick",
+      "state": "CO",
+      "url": "https://sedgwickassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sedgwickassessor.co.gov"
+    },
+    {
+      "county": "Summit",
+      "state": "CO",
+      "url": "https://summitassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND summitassessor.co.gov"
+    },
+    {
+      "county": "Teller",
+      "state": "CO",
+      "url": "https://tellerassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tellerassessor.co.gov"
+    },
+    {
+      "county": "Washington",
+      "state": "CO",
+      "url": "https://washingtonassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND washingtonassessor.co.gov"
+    },
+    {
+      "county": "Weld",
+      "state": "CO",
+      "url": "https://weldassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND weldassessor.co.gov"
+    },
+    {
+      "county": "Yuma",
+      "state": "CO",
+      "url": "https://yumaassessor.co.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND yumaassessor.co.gov"
+    },
+    {
+      "county": "Fairfield",
+      "state": "CT",
+      "url": "https://fairfieldassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fairfieldassessor.ct.gov"
+    },
+    {
+      "county": "Hartford",
+      "state": "CT",
+      "url": "https://hartfordassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hartfordassessor.ct.gov"
+    },
+    {
+      "county": "Litchfield",
+      "state": "CT",
+      "url": "https://litchfieldassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND litchfieldassessor.ct.gov"
+    },
+    {
+      "county": "Middlesex",
+      "state": "CT",
+      "url": "https://middlesexassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND middlesexassessor.ct.gov"
+    },
+    {
+      "county": "New Haven",
+      "state": "CT",
+      "url": "https://newhavenassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND newhavenassessor.ct.gov"
+    },
+    {
+      "county": "New London",
+      "state": "CT",
+      "url": "https://newlondonassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND newlondonassessor.ct.gov"
+    },
+    {
+      "county": "Tolland",
+      "state": "CT",
+      "url": "https://tollandassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND tollandassessor.ct.gov"
+    },
+    {
+      "county": "Windham",
+      "state": "CT",
+      "url": "https://windhamassessor.ct.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND windhamassessor.ct.gov"
+    },
+    {
+      "county": "District of Columbia",
+      "state": "DC",
+      "url": "https://districtofcolumbiaassessor.dc.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND districtofcolumbiaassessor.dc.gov"
+    },
+    {
+      "county": "Kent",
+      "state": "DE",
+      "url": "https://kentassessor.de.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND kentassessor.de.gov"
+    },
+    {
+      "county": "New Castle",
+      "state": "DE",
+      "url": "https://newcastleassessor.de.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND newcastleassessor.de.gov"
+    },
+    {
+      "county": "Sussex",
+      "state": "DE",
+      "url": "https://sussexassessor.de.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sussexassessor.de.gov"
+    },
+    {
+      "county": "Alachua",
+      "state": "FL",
+      "url": "https://alachuaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND alachuaassessor.fl.gov"
+    },
+    {
+      "county": "Baker",
+      "state": "FL",
+      "url": "https://bakerassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bakerassessor.fl.gov"
+    },
+    {
+      "county": "Bay",
+      "state": "FL",
+      "url": "https://bayassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bayassessor.fl.gov"
+    },
+    {
+      "county": "Bradford",
+      "state": "FL",
+      "url": "https://bradfordassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bradfordassessor.fl.gov"
+    },
+    {
+      "county": "Brevard",
+      "state": "FL",
+      "url": "https://brevardassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND brevardassessor.fl.gov"
+    },
+    {
+      "county": "Broward",
+      "state": "FL",
+      "url": "https://browardassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND browardassessor.fl.gov"
+    },
+    {
+      "county": "Calhoun",
+      "state": "FL",
+      "url": "https://calhounassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND calhounassessor.fl.gov"
+    },
+    {
+      "county": "Charlotte",
+      "state": "FL",
+      "url": "https://charlotteassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND charlotteassessor.fl.gov"
+    },
+    {
+      "county": "Citrus",
+      "state": "FL",
+      "url": "https://citrusassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND citrusassessor.fl.gov"
+    },
+    {
+      "county": "Clay",
+      "state": "FL",
+      "url": "https://clayassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clayassessor.fl.gov"
+    },
+    {
+      "county": "Collier",
+      "state": "FL",
+      "url": "https://collierassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND collierassessor.fl.gov"
+    },
+    {
+      "county": "Columbia",
+      "state": "FL",
+      "url": "https://columbiaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND columbiaassessor.fl.gov"
+    },
+    {
+      "county": "DeSoto",
+      "state": "FL",
+      "url": "https://desotoassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND desotoassessor.fl.gov"
+    },
+    {
+      "county": "Dixie",
+      "state": "FL",
+      "url": "https://dixieassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dixieassessor.fl.gov"
+    },
+    {
+      "county": "Duval",
+      "state": "FL",
+      "url": "https://duvalassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND duvalassessor.fl.gov"
+    },
+    {
+      "county": "Escambia",
+      "state": "FL",
+      "url": "https://escambiaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND escambiaassessor.fl.gov"
+    },
+    {
+      "county": "Flagler",
+      "state": "FL",
+      "url": "https://flaglerassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND flaglerassessor.fl.gov"
+    },
+    {
+      "county": "Franklin",
+      "state": "FL",
+      "url": "https://franklinassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND franklinassessor.fl.gov"
+    },
+    {
+      "county": "Gadsden",
+      "state": "FL",
+      "url": "https://gadsdenassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gadsdenassessor.fl.gov"
+    },
+    {
+      "county": "Gilchrist",
+      "state": "FL",
+      "url": "https://gilchristassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gilchristassessor.fl.gov"
+    },
+    {
+      "county": "Glades",
+      "state": "FL",
+      "url": "https://gladesassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gladesassessor.fl.gov"
+    },
+    {
+      "county": "Gulf",
+      "state": "FL",
+      "url": "https://gulfassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gulfassessor.fl.gov"
+    },
+    {
+      "county": "Hamilton",
+      "state": "FL",
+      "url": "https://hamiltonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hamiltonassessor.fl.gov"
+    },
+    {
+      "county": "Hardee",
+      "state": "FL",
+      "url": "https://hardeeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hardeeassessor.fl.gov"
+    },
+    {
+      "county": "Hendry",
+      "state": "FL",
+      "url": "https://hendryassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hendryassessor.fl.gov"
+    },
+    {
+      "county": "Hernando",
+      "state": "FL",
+      "url": "https://hernandoassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hernandoassessor.fl.gov"
+    },
+    {
+      "county": "Highlands",
+      "state": "FL",
+      "url": "https://highlandsassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND highlandsassessor.fl.gov"
+    },
+    {
+      "county": "Hillsborough",
+      "state": "FL",
+      "url": "https://hillsassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hillsassessor.fl.gov"
+    },
+    {
+      "county": "Holmes",
+      "state": "FL",
+      "url": "https://holmesassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND holmesassessor.fl.gov"
+    },
+    {
+      "county": "Indian River",
+      "state": "FL",
+      "url": "https://indianriverassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND indianriverassessor.fl.gov"
+    },
+    {
+      "county": "Jackson",
+      "state": "FL",
+      "url": "https://jacksonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jacksonassessor.fl.gov"
+    },
+    {
+      "county": "Jefferson",
+      "state": "FL",
+      "url": "https://jeffersonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jeffersonassessor.fl.gov"
+    },
+    {
+      "county": "Lafayette",
+      "state": "FL",
+      "url": "https://lafayetteassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lafayetteassessor.fl.gov"
+    },
+    {
+      "county": "Lake",
+      "state": "FL",
+      "url": "https://lakeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lakeassessor.fl.gov"
+    },
+    {
+      "county": "Lee",
+      "state": "FL",
+      "url": "https://leeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND leeassessor.fl.gov"
+    },
+    {
+      "county": "Leon",
+      "state": "FL",
+      "url": "https://leonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND leonassessor.fl.gov"
+    },
+    {
+      "county": "Levy",
+      "state": "FL",
+      "url": "https://levyassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND levyassessor.fl.gov"
+    },
+    {
+      "county": "Liberty",
+      "state": "FL",
+      "url": "https://libertyassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND libertyassessor.fl.gov"
+    },
+    {
+      "county": "Madison",
+      "state": "FL",
+      "url": "https://madisonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND madisonassessor.fl.gov"
+    },
+    {
+      "county": "Manatee",
+      "state": "FL",
+      "url": "https://manateeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND manateeassessor.fl.gov"
+    },
+    {
+      "county": "Marion",
+      "state": "FL",
+      "url": "https://marionassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marionassessor.fl.gov"
+    },
+    {
+      "county": "Martin",
+      "state": "FL",
+      "url": "https://martinassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND martinassessor.fl.gov"
+    },
+    {
+      "county": "Miami-Dade",
+      "state": "FL",
+      "url": "https://miamidadeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND miamidadeassessor.fl.gov"
+    },
+    {
+      "county": "Monroe",
+      "state": "FL",
+      "url": "https://monroeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND monroeassessor.fl.gov"
+    },
+    {
+      "county": "Nassau",
+      "state": "FL",
+      "url": "https://nassauassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND nassauassessor.fl.gov"
+    },
+    {
+      "county": "Okaloosa",
+      "state": "FL",
+      "url": "https://okaloosaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND okaloosaassessor.fl.gov"
+    },
+    {
+      "county": "Okeechobee",
+      "state": "FL",
+      "url": "https://okeechobeeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND okeechobeeassessor.fl.gov"
+    },
+    {
+      "county": "Orange",
+      "state": "FL",
+      "url": "https://orangeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND orangeassessor.fl.gov"
+    },
+    {
+      "county": "Osceola",
+      "state": "FL",
+      "url": "https://osceolaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND osceolaassessor.fl.gov"
+    },
+    {
+      "county": "Palm Beach",
+      "state": "FL",
+      "url": "https://palmbeachassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND palmbeachassessor.fl.gov"
+    },
+    {
+      "county": "Pasco",
+      "state": "FL",
+      "url": "https://pascoassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pascoassessor.fl.gov"
+    },
+    {
+      "county": "Pinellas",
+      "state": "FL",
+      "url": "https://pinellasassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pinellasassessor.fl.gov"
+    },
+    {
+      "county": "Polk",
+      "state": "FL",
+      "url": "https://polkassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND polkassessor.fl.gov"
+    },
+    {
+      "county": "Putnam",
+      "state": "FL",
+      "url": "https://putnamassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND putnamassessor.fl.gov"
+    },
+    {
+      "county": "Santa Rosa",
+      "state": "FL",
+      "url": "https://santarosaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND santarosaassessor.fl.gov"
+    },
+    {
+      "county": "Sarasota",
+      "state": "FL",
+      "url": "https://sarasotaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sarasotaassessor.fl.gov"
+    },
+    {
+      "county": "Seminole",
+      "state": "FL",
+      "url": "https://seminoleassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND seminoleassessor.fl.gov"
+    },
+    {
+      "county": "St. Johns",
+      "state": "FL",
+      "url": "https://stjohnsassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND stjohnsassessor.fl.gov"
+    },
+    {
+      "county": "St. Lucie",
+      "state": "FL",
+      "url": "https://stlucieassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND stlucieassessor.fl.gov"
+    },
+    {
+      "county": "Sumter",
+      "state": "FL",
+      "url": "https://sumterassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND sumterassessor.fl.gov"
+    },
+    {
+      "county": "Suwannee",
+      "state": "FL",
+      "url": "https://suwanneeassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND suwanneeassessor.fl.gov"
+    },
+    {
+      "county": "Taylor",
+      "state": "FL",
+      "url": "https://taylorassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND taylorassessor.fl.gov"
+    },
+    {
+      "county": "Union",
+      "state": "FL",
+      "url": "https://unionassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND unionassessor.fl.gov"
+    },
+    {
+      "county": "Volusia",
+      "state": "FL",
+      "url": "https://volusiaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND volusiaassessor.fl.gov"
+    },
+    {
+      "county": "Wakulla",
+      "state": "FL",
+      "url": "https://wakullaassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND wakullaassessor.fl.gov"
+    },
+    {
+      "county": "Walton",
+      "state": "FL",
+      "url": "https://waltonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND waltonassessor.fl.gov"
+    },
+    {
+      "county": "Washington",
+      "state": "FL",
+      "url": "https://washingtonassessor.fl.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND washingtonassessor.fl.gov"
+    },
+    {
+      "county": "Appling",
+      "state": "GA",
+      "url": "https://applingassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND applingassessor.ga.gov"
+    },
+    {
+      "county": "Atkinson",
+      "state": "GA",
+      "url": "https://atkinsonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND atkinsonassessor.ga.gov"
+    },
+    {
+      "county": "Bacon",
+      "state": "GA",
+      "url": "https://baconassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND baconassessor.ga.gov"
+    },
+    {
+      "county": "Baker",
+      "state": "GA",
+      "url": "https://bakerassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bakerassessor.ga.gov"
+    },
+    {
+      "county": "Baldwin",
+      "state": "GA",
+      "url": "https://baldwinassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND baldwinassessor.ga.gov"
+    },
+    {
+      "county": "Banks",
+      "state": "GA",
+      "url": "https://banksassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND banksassessor.ga.gov"
+    },
+    {
+      "county": "Barrow",
+      "state": "GA",
+      "url": "https://barrowassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND barrowassessor.ga.gov"
+    },
+    {
+      "county": "Bartow",
+      "state": "GA",
+      "url": "https://bartowassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bartowassessor.ga.gov"
+    },
+    {
+      "county": "Ben Hill",
+      "state": "GA",
+      "url": "https://benhillassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND benhillassessor.ga.gov"
+    },
+    {
+      "county": "Berrien",
+      "state": "GA",
+      "url": "https://berrienassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND berrienassessor.ga.gov"
+    },
+    {
+      "county": "Bibb",
+      "state": "GA",
+      "url": "https://bibbassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bibbassessor.ga.gov"
+    },
+    {
+      "county": "Bleckley",
+      "state": "GA",
+      "url": "https://bleckleyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bleckleyassessor.ga.gov"
+    },
+    {
+      "county": "Brantley",
+      "state": "GA",
+      "url": "https://brantleyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND brantleyassessor.ga.gov"
+    },
+    {
+      "county": "Brooks",
+      "state": "GA",
+      "url": "https://brooksassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND brooksassessor.ga.gov"
+    },
+    {
+      "county": "Bryan",
+      "state": "GA",
+      "url": "https://bryanassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bryanassessor.ga.gov"
+    },
+    {
+      "county": "Bulloch",
+      "state": "GA",
+      "url": "https://bullochassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND bullochassessor.ga.gov"
+    },
+    {
+      "county": "Burke",
+      "state": "GA",
+      "url": "https://burkeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND burkeassessor.ga.gov"
+    },
+    {
+      "county": "Butts",
+      "state": "GA",
+      "url": "https://buttsassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND buttsassessor.ga.gov"
+    },
+    {
+      "county": "Calhoun",
+      "state": "GA",
+      "url": "https://calhounassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND calhounassessor.ga.gov"
+    },
+    {
+      "county": "Camden",
+      "state": "GA",
+      "url": "https://camdenassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND camdenassessor.ga.gov"
+    },
+    {
+      "county": "Candler",
+      "state": "GA",
+      "url": "https://candlerassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND candlerassessor.ga.gov"
+    },
+    {
+      "county": "Carroll",
+      "state": "GA",
+      "url": "https://carrollassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND carrollassessor.ga.gov"
+    },
+    {
+      "county": "Catoosa",
+      "state": "GA",
+      "url": "https://catoosaassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND catoosaassessor.ga.gov"
+    },
+    {
+      "county": "Charlton",
+      "state": "GA",
+      "url": "https://charltonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND charltonassessor.ga.gov"
+    },
+    {
+      "county": "Chatham",
+      "state": "GA",
+      "url": "https://chathamassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chathamassessor.ga.gov"
+    },
+    {
+      "county": "Chattahoochee",
+      "state": "GA",
+      "url": "https://chattahoocheeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chattahoocheeassessor.ga.gov"
+    },
+    {
+      "county": "Chattooga",
+      "state": "GA",
+      "url": "https://chattoogaassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND chattoogaassessor.ga.gov"
+    },
+    {
+      "county": "Cherokee",
+      "state": "GA",
+      "url": "https://cherokeeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cherokeeassessor.ga.gov"
+    },
+    {
+      "county": "Clarke",
+      "state": "GA",
+      "url": "https://clarkeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clarkeassessor.ga.gov"
+    },
+    {
+      "county": "Clay",
+      "state": "GA",
+      "url": "https://clayassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clayassessor.ga.gov"
+    },
+    {
+      "county": "Clayton",
+      "state": "GA",
+      "url": "https://claytonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND claytonassessor.ga.gov"
+    },
+    {
+      "county": "Clinch",
+      "state": "GA",
+      "url": "https://clinchassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND clinchassessor.ga.gov"
+    },
+    {
+      "county": "Cobb",
+      "state": "GA",
+      "url": "https://cobbassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cobbassessor.ga.gov"
+    },
+    {
+      "county": "Coffee",
+      "state": "GA",
+      "url": "https://coffeeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND coffeeassessor.ga.gov"
+    },
+    {
+      "county": "Colquitt",
+      "state": "GA",
+      "url": "https://colquittassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND colquittassessor.ga.gov"
+    },
+    {
+      "county": "Columbia",
+      "state": "GA",
+      "url": "https://columbiaassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND columbiaassessor.ga.gov"
+    },
+    {
+      "county": "Cook",
+      "state": "GA",
+      "url": "https://cookassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cookassessor.ga.gov"
+    },
+    {
+      "county": "Coweta",
+      "state": "GA",
+      "url": "https://cowetaassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND cowetaassessor.ga.gov"
+    },
+    {
+      "county": "Crawford",
+      "state": "GA",
+      "url": "https://crawfordassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crawfordassessor.ga.gov"
+    },
+    {
+      "county": "Crisp",
+      "state": "GA",
+      "url": "https://crispassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND crispassessor.ga.gov"
+    },
+    {
+      "county": "Dade",
+      "state": "GA",
+      "url": "https://dadeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dadeassessor.ga.gov"
+    },
+    {
+      "county": "Dawson",
+      "state": "GA",
+      "url": "https://dawsonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dawsonassessor.ga.gov"
+    },
+    {
+      "county": "Decatur",
+      "state": "GA",
+      "url": "https://decaturassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND decaturassessor.ga.gov"
+    },
+    {
+      "county": "DeKalb",
+      "state": "GA",
+      "url": "https://dekalbassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dekalbassessor.ga.gov"
+    },
+    {
+      "county": "Dodge",
+      "state": "GA",
+      "url": "https://dodgeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND dodgeassessor.ga.gov"
+    },
+    {
+      "county": "Dooly",
+      "state": "GA",
+      "url": "https://doolyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND doolyassessor.ga.gov"
+    },
+    {
+      "county": "Dougherty",
+      "state": "GA",
+      "url": "https://doughertyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND doughertyassessor.ga.gov"
+    },
+    {
+      "county": "Douglas",
+      "state": "GA",
+      "url": "https://douglasassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND douglasassessor.ga.gov"
+    },
+    {
+      "county": "Early",
+      "state": "GA",
+      "url": "https://earlyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND earlyassessor.ga.gov"
+    },
+    {
+      "county": "Echols",
+      "state": "GA",
+      "url": "https://echolsassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND echolsassessor.ga.gov"
+    },
+    {
+      "county": "Effingham",
+      "state": "GA",
+      "url": "https://effinghamassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND effinghamassessor.ga.gov"
+    },
+    {
+      "county": "Elbert",
+      "state": "GA",
+      "url": "https://elbertassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND elbertassessor.ga.gov"
+    },
+    {
+      "county": "Emanuel",
+      "state": "GA",
+      "url": "https://emanuelassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND emanuelassessor.ga.gov"
+    },
+    {
+      "county": "Evans",
+      "state": "GA",
+      "url": "https://evansassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND evansassessor.ga.gov"
+    },
+    {
+      "county": "Fannin",
+      "state": "GA",
+      "url": "https://fanninassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fanninassessor.ga.gov"
+    },
+    {
+      "county": "Fayette",
+      "state": "GA",
+      "url": "https://fayetteassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fayetteassessor.ga.gov"
+    },
+    {
+      "county": "Floyd",
+      "state": "GA",
+      "url": "https://floydassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND floydassessor.ga.gov"
+    },
+    {
+      "county": "Forsyth",
+      "state": "GA",
+      "url": "https://forsythassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND forsythassessor.ga.gov"
+    },
+    {
+      "county": "Franklin",
+      "state": "GA",
+      "url": "https://franklinassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND franklinassessor.ga.gov"
+    },
+    {
+      "county": "Fulton",
+      "state": "GA",
+      "url": "https://fultonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND fultonassessor.ga.gov"
+    },
+    {
+      "county": "Gilmer",
+      "state": "GA",
+      "url": "https://gilmerassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gilmerassessor.ga.gov"
+    },
+    {
+      "county": "Glascock",
+      "state": "GA",
+      "url": "https://glascockassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND glascockassessor.ga.gov"
+    },
+    {
+      "county": "Glynn",
+      "state": "GA",
+      "url": "https://glynnassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND glynnassessor.ga.gov"
+    },
+    {
+      "county": "Gordon",
+      "state": "GA",
+      "url": "https://gordonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gordonassessor.ga.gov"
+    },
+    {
+      "county": "Grady",
+      "state": "GA",
+      "url": "https://gradyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gradyassessor.ga.gov"
+    },
+    {
+      "county": "Greene",
+      "state": "GA",
+      "url": "https://greeneassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND greeneassessor.ga.gov"
+    },
+    {
+      "county": "Gwinnett",
+      "state": "GA",
+      "url": "https://gwinnettassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND gwinnettassessor.ga.gov"
+    },
+    {
+      "county": "Habersham",
+      "state": "GA",
+      "url": "https://habershamassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND habershamassessor.ga.gov"
+    },
+    {
+      "county": "Hall",
+      "state": "GA",
+      "url": "https://hallassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hallassessor.ga.gov"
+    },
+    {
+      "county": "Hancock",
+      "state": "GA",
+      "url": "https://hancockassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hancockassessor.ga.gov"
+    },
+    {
+      "county": "Haralson",
+      "state": "GA",
+      "url": "https://haralsonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND haralsonassessor.ga.gov"
+    },
+    {
+      "county": "Harris",
+      "state": "GA",
+      "url": "https://harrisassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND harrisassessor.ga.gov"
+    },
+    {
+      "county": "Hart",
+      "state": "GA",
+      "url": "https://hartassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND hartassessor.ga.gov"
+    },
+    {
+      "county": "Heard",
+      "state": "GA",
+      "url": "https://heardassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND heardassessor.ga.gov"
+    },
+    {
+      "county": "Henry",
+      "state": "GA",
+      "url": "https://henryassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND henryassessor.ga.gov"
+    },
+    {
+      "county": "Houston",
+      "state": "GA",
+      "url": "https://houstonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND houstonassessor.ga.gov"
+    },
+    {
+      "county": "Irwin",
+      "state": "GA",
+      "url": "https://irwinassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND irwinassessor.ga.gov"
+    },
+    {
+      "county": "Jackson",
+      "state": "GA",
+      "url": "https://jacksonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jacksonassessor.ga.gov"
+    },
+    {
+      "county": "Jasper",
+      "state": "GA",
+      "url": "https://jasperassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jasperassessor.ga.gov"
+    },
+    {
+      "county": "Jeff Davis",
+      "state": "GA",
+      "url": "https://jeffdavisassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jeffdavisassessor.ga.gov"
+    },
+    {
+      "county": "Jefferson",
+      "state": "GA",
+      "url": "https://jeffersonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jeffersonassessor.ga.gov"
+    },
+    {
+      "county": "Jenkins",
+      "state": "GA",
+      "url": "https://jenkinsassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jenkinsassessor.ga.gov"
+    },
+    {
+      "county": "Johnson",
+      "state": "GA",
+      "url": "https://johnsonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND johnsonassessor.ga.gov"
+    },
+    {
+      "county": "Jones",
+      "state": "GA",
+      "url": "https://jonesassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND jonesassessor.ga.gov"
+    },
+    {
+      "county": "Lamar",
+      "state": "GA",
+      "url": "https://lamarassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lamarassessor.ga.gov"
+    },
+    {
+      "county": "Lanier",
+      "state": "GA",
+      "url": "https://lanierassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lanierassessor.ga.gov"
+    },
+    {
+      "county": "Laurens",
+      "state": "GA",
+      "url": "https://laurensassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND laurensassessor.ga.gov"
+    },
+    {
+      "county": "Lee",
+      "state": "GA",
+      "url": "https://leeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND leeassessor.ga.gov"
+    },
+    {
+      "county": "Liberty",
+      "state": "GA",
+      "url": "https://libertyassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND libertyassessor.ga.gov"
+    },
+    {
+      "county": "Lincoln",
+      "state": "GA",
+      "url": "https://lincolnassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lincolnassessor.ga.gov"
+    },
+    {
+      "county": "Long",
+      "state": "GA",
+      "url": "https://longassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND longassessor.ga.gov"
+    },
+    {
+      "county": "Lowndes",
+      "state": "GA",
+      "url": "https://lowndesassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lowndesassessor.ga.gov"
+    },
+    {
+      "county": "Lumpkin",
+      "state": "GA",
+      "url": "https://lumpkinassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND lumpkinassessor.ga.gov"
+    },
+    {
+      "county": "Macon",
+      "state": "GA",
+      "url": "https://maconassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND maconassessor.ga.gov"
+    },
+    {
+      "county": "Madison",
+      "state": "GA",
+      "url": "https://madisonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND madisonassessor.ga.gov"
+    },
+    {
+      "county": "Marion",
+      "state": "GA",
+      "url": "https://marionassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND marionassessor.ga.gov"
+    },
+    {
+      "county": "McDuffie",
+      "state": "GA",
+      "url": "https://mcduffieassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mcduffieassessor.ga.gov"
+    },
+    {
+      "county": "McIntosh",
+      "state": "GA",
+      "url": "https://mcintoshassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mcintoshassessor.ga.gov"
+    },
+    {
+      "county": "Meriwether",
+      "state": "GA",
+      "url": "https://meriwetherassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND meriwetherassessor.ga.gov"
+    },
+    {
+      "county": "Miller",
+      "state": "GA",
+      "url": "https://millerassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND millerassessor.ga.gov"
+    },
+    {
+      "county": "Mitchell",
+      "state": "GA",
+      "url": "https://mitchellassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND mitchellassessor.ga.gov"
+    },
+    {
+      "county": "Monroe",
+      "state": "GA",
+      "url": "https://monroeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND monroeassessor.ga.gov"
+    },
+    {
+      "county": "Montgomery",
+      "state": "GA",
+      "url": "https://montgomeryassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND montgomeryassessor.ga.gov"
+    },
+    {
+      "county": "Morgan",
+      "state": "GA",
+      "url": "https://morganassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND morganassessor.ga.gov"
+    },
+    {
+      "county": "Murray",
+      "state": "GA",
+      "url": "https://murrayassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND murrayassessor.ga.gov"
+    },
+    {
+      "county": "Muscogee",
+      "state": "GA",
+      "url": "https://muscogeeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND muscogeeassessor.ga.gov"
+    },
+    {
+      "county": "Newton",
+      "state": "GA",
+      "url": "https://newtonassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND newtonassessor.ga.gov"
+    },
+    {
+      "county": "Oconee",
+      "state": "GA",
+      "url": "https://oconeeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND oconeeassessor.ga.gov"
+    },
+    {
+      "county": "Oglethorpe",
+      "state": "GA",
+      "url": "https://oglethorpeassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND oglethorpeassessor.ga.gov"
+    },
+    {
+      "county": "Paulding",
+      "state": "GA",
+      "url": "https://pauldingassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pauldingassessor.ga.gov"
+    },
+    {
+      "county": "Peach",
+      "state": "GA",
+      "url": "https://peachassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND peachassessor.ga.gov"
+    },
+    {
+      "county": "Pickens",
+      "state": "GA",
+      "url": "https://pickensassessor.ga.gov",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND pickensassessor.ga.gov"
+    }
+  ]
+}

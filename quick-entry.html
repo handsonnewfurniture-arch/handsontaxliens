@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Tax Lien Data Entry</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #2E5090;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 1em;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .panel {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .panel h2 {
+      color: #2E5090;
+      margin-bottom: 20px;
+      font-size: 1.5em;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #333;
+      font-weight: 500;
+      font-size: 0.9em;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      font-size: 0.95em;
+      transition: border-color 0.3s;
+      font-family: inherit;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn-secondary {
+      background: #6c757d;
+      color: white;
+    }
+
+    .btn-export {
+      background: #28A745;
+      color: white;
+      margin-top: 0;
+    }
+
+    .entry-list {
+      max-height: 600px;
+      overflow-y: auto;
+    }
+
+    .entry-card {
+      background: #f8f9fa;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border-left: 4px solid #667eea;
+    }
+
+    .entry-card.high {
+      border-left-color: #28A745;
+    }
+
+    .entry-card.medium {
+      border-left-color: #FFC107;
+    }
+
+    .entry-card.low {
+      border-left-color: #DC3545;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .entry-title {
+      font-weight: 600;
+      font-size: 1.1em;
+      color: #2E5090;
+    }
+
+    .confidence-badge {
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.8em;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .confidence-badge.high {
+      background: #D4EDDA;
+      color: #155724;
+    }
+
+    .confidence-badge.medium {
+      background: #FFF3CD;
+      color: #856404;
+    }
+
+    .confidence-badge.low {
+      background: #F8D7DA;
+      color: #721C24;
+    }
+
+    .entry-detail {
+      color: #666;
+      font-size: 0.9em;
+      margin-bottom: 4px;
+    }
+
+    .entry-actions {
+      margin-top: 10px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-small {
+      padding: 6px 12px;
+      font-size: 0.85em;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 2em;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .stat-label {
+      font-size: 0.85em;
+      opacity: 0.9;
+    }
+
+    .alert {
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    .alert.success {
+      background: #D4EDDA;
+      color: #155724;
+      border: 1px solid #C3E6CB;
+    }
+
+    .alert.show {
+      display: block;
+    }
+
+    .quick-fill {
+      background: #E7F3FF;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 0.9em;
+    }
+
+    .quick-fill-btn {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.85em;
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>⚡ Quick Tax Lien Data Entry</h1>
+      <p class="subtitle">Fast keyboard-friendly entry for verified county data</p>
+    </div>
+
+    <!-- Success Alert -->
+    <div id="alert" class="alert success">
+      <strong>✅ Saved!</strong> County added to verified list.
+    </div>
+
+    <!-- Main Grid -->
+    <div class="main-grid">
+      <!-- Left Panel: Entry Form -->
+      <div class="panel">
+        <h2>➕ Add Verified County</h2>
+
+        <!-- Quick Fill for Colorado -->
+        <div class="quick-fill">
+          <strong>🚀 Quick Fill Colorado:</strong>
+          <button class="quick-fill-btn" onclick="quickFillColorado()">Fill CO Defaults</button>
+        </div>
+
+        <form id="entry-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>County Name *</label>
+              <input type="text" id="county" required autofocus placeholder="e.g., Weld">
+            </div>
+            <div class="form-group">
+              <label>State *</label>
+              <select id="state" required>
+                <option value="">Select...</option>
+                <option value="CO">Colorado</option>
+                <option value="FL">Florida</option>
+                <option value="TX">Texas</option>
+                <option value="AZ">Arizona</option>
+                <option value="CA">California</option>
+                <option value="NY">New York</option>
+                <!-- Add more as needed -->
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Lien or Deed? *</label>
+              <select id="regime" required>
+                <option value="">Select...</option>
+                <option value="lien">Tax Lien</option>
+                <option value="deed">Tax Deed</option>
+                <option value="hybrid">Hybrid</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Next Auction Date</label>
+              <input type="date" id="auctionDate">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Interest Rate</label>
+              <input type="text" id="interestRate" placeholder="e.g., 9% annual">
+            </div>
+            <div class="form-group">
+              <label>Redemption Period</label>
+              <input type="text" id="redemption" placeholder="e.g., 3 years">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Auction Type</label>
+              <select id="auctionType">
+                <option value="">Select...</option>
+                <option value="online">Online</option>
+                <option value="in-person">In-Person</option>
+                <option value="hybrid">Hybrid</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Deposit Required</label>
+              <input type="text" id="deposit" placeholder="e.g., $1,000">
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label>County Website / Auction URL *</label>
+            <input type="url" id="website" required placeholder="https://...">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" id="phone" placeholder="(555) 123-4567">
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="email" placeholder="treasurer@county.gov">
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label>Confidence Level *</label>
+            <select id="confidence" required>
+              <option value="">Select...</option>
+              <option value="HIGH">🟢 HIGH - Official county website</option>
+              <option value="MEDIUM">🟡 MEDIUM - Phone call or third-party</option>
+              <option value="LOW">🔴 LOW - Needs verification</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label>Data Source *</label>
+            <textarea id="dataSource" required placeholder="e.g., County treasurer website - https://... - verified 8/18/26"></textarea>
+          </div>
+
+          <div class="form-group full">
+            <label>Notes (Optional)</label>
+            <textarea id="notes" placeholder="Special rules, important details, etc."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">💾 Save Entry (Ctrl+S)</button>
+          <button type="button" class="btn btn-secondary" onclick="clearForm()">🗑️ Clear Form</button>
+        </form>
+      </div>
+
+      <!-- Right Panel: Verified Entries -->
+      <div class="panel">
+        <h2>📋 Verified Counties (<span id="count">0</span>)</h2>
+
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-value" id="stat-high">0</div>
+            <div class="stat-label">HIGH</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-medium">0</div>
+            <div class="stat-label">MEDIUM</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-low">0</div>
+            <div class="stat-label">LOW</div>
+          </div>
+        </div>
+
+        <button class="btn btn-export" onclick="exportToJSON()">📥 Export JSON</button>
+        <button class="btn btn-export" onclick="exportToCSV()">📥 Export CSV</button>
+
+        <div class="entry-list" id="entry-list">
+          <!-- Entries will be added here dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Load saved entries
+    let entries = JSON.parse(localStorage.getItem('taxLienEntries') || '[]');
+
+    // Render entries on load
+    renderEntries();
+
+    // Form submission
+    document.getElementById('entry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      saveEntry();
+    });
+
+    // Keyboard shortcut: Ctrl+S to save
+    document.addEventListener('keydown', function(e) {
+      if ((e.ctrlKey || e.metaKey) && e.key === 's') {
+        e.preventDefault();
+        saveEntry();
+      }
+    });
+
+    function quickFillColorado() {
+      document.getElementById('state').value = 'CO';
+      document.getElementById('regime').value = 'lien';
+      document.getElementById('redemption').value = '3 years';
+      document.getElementById('county').focus();
+    }
+
+    function saveEntry() {
+      const entry = {
+        id: Date.now(),
+        county: document.getElementById('county').value,
+        state: document.getElementById('state').value,
+        regime: document.getElementById('regime').value,
+        auctionDate: document.getElementById('auctionDate').value,
+        interestRate: document.getElementById('interestRate').value,
+        redemption: document.getElementById('redemption').value,
+        auctionType: document.getElementById('auctionType').value,
+        deposit: document.getElementById('deposit').value,
+        website: document.getElementById('website').value,
+        phone: document.getElementById('phone').value,
+        email: document.getElementById('email').value,
+        confidence: document.getElementById('confidence').value,
+        dataSource: document.getElementById('dataSource').value,
+        notes: document.getElementById('notes').value,
+        verifiedDate: new Date().toISOString().split('T')[0],
+        timestamp: new Date().toISOString()
+      };
+
+      entries.unshift(entry); // Add to beginning
+      localStorage.setItem('taxLienEntries', JSON.stringify(entries));
+
+      // Show success alert
+      const alert = document.getElementById('alert');
+      alert.classList.add('show');
+      setTimeout(() => alert.classList.remove('show'), 3000);
+
+      // Clear form and refocus
+      clearForm();
+      document.getElementById('county').focus();
+
+      renderEntries();
+    }
+
+    function clearForm() {
+      document.getElementById('entry-form').reset();
+    }
+
+    function renderEntries() {
+      const list = document.getElementById('entry-list');
+      list.innerHTML = '';
+
+      if (entries.length === 0) {
+        list.innerHTML = '<p style="text-align: center; color: #999; padding: 40px;">No entries yet. Add your first verified county!</p>';
+        return;
+      }
+
+      entries.forEach(entry => {
+        const card = document.createElement('div');
+        card.className = `entry-card ${entry.confidence.toLowerCase()}`;
+        card.innerHTML = `
+          <div class="entry-header">
+            <div class="entry-title">${entry.county}, ${entry.state}</div>
+            <span class="confidence-badge ${entry.confidence.toLowerCase()}">${entry.confidence}</span>
+          </div>
+          ${entry.auctionDate ? `<div class="entry-detail">📅 Auction: ${new Date(entry.auctionDate).toLocaleDateString()}</div>` : ''}
+          ${entry.interestRate ? `<div class="entry-detail">💰 Interest: ${entry.interestRate}</div>` : ''}
+          ${entry.redemption ? `<div class="entry-detail">⏱️ Redemption: ${entry.redemption}</div>` : ''}
+          ${entry.auctionType ? `<div class="entry-detail">🏛️ Type: ${entry.auctionType}</div>` : ''}
+          <div class="entry-detail">🔗 <a href="${entry.website}" target="_blank" style="color: #667eea;">${entry.website.substring(0, 50)}...</a></div>
+          <div class="entry-detail">📅 Verified: ${entry.verifiedDate}</div>
+          <div class="entry-actions">
+            <button class="btn btn-secondary btn-small" onclick="editEntry(${entry.id})">✏️ Edit</button>
+            <button class="btn btn-secondary btn-small" onclick="deleteEntry(${entry.id})">🗑️ Delete</button>
+          </div>
+        `;
+        list.appendChild(card);
+      });
+
+      // Update stats
+      document.getElementById('count').textContent = entries.length;
+      document.getElementById('stat-high').textContent = entries.filter(e => e.confidence === 'HIGH').length;
+      document.getElementById('stat-medium').textContent = entries.filter(e => e.confidence === 'MEDIUM').length;
+      document.getElementById('stat-low').textContent = entries.filter(e => e.confidence === 'LOW').length;
+    }
+
+    function deleteEntry(id) {
+      if (!confirm('Delete this entry?')) return;
+      entries = entries.filter(e => e.id !== id);
+      localStorage.setItem('taxLienEntries', JSON.stringify(entries));
+      renderEntries();
+    }
+
+    function editEntry(id) {
+      const entry = entries.find(e => e.id === id);
+      if (!entry) return;
+
+      // Fill form with entry data
+      document.getElementById('county').value = entry.county;
+      document.getElementById('state').value = entry.state;
+      document.getElementById('regime').value = entry.regime;
+      document.getElementById('auctionDate').value = entry.auctionDate;
+      document.getElementById('interestRate').value = entry.interestRate;
+      document.getElementById('redemption').value = entry.redemption;
+      document.getElementById('auctionType').value = entry.auctionType;
+      document.getElementById('deposit').value = entry.deposit;
+      document.getElementById('website').value = entry.website;
+      document.getElementById('phone').value = entry.phone;
+      document.getElementById('email').value = entry.email;
+      document.getElementById('confidence').value = entry.confidence;
+      document.getElementById('dataSource').value = entry.dataSource;
+      document.getElementById('notes').value = entry.notes;
+
+      // Delete old entry
+      deleteEntry(id);
+
+      // Scroll to form
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function exportToJSON() {
+      const dataStr = JSON.stringify(entries, null, 2);
+      const dataBlob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(dataBlob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `tax-lien-data-${new Date().toISOString().split('T')[0]}.json`;
+      link.click();
+    }
+
+    function exportToCSV() {
+      const headers = ['County', 'State', 'Regime', 'Auction Date', 'Interest Rate', 'Redemption', 'Auction Type', 'Deposit', 'Website', 'Phone', 'Email', 'Confidence', 'Data Source', 'Notes', 'Verified Date'];
+
+      const rows = entries.map(e => [
+        e.county,
+        e.state,
+        e.regime,
+        e.auctionDate,
+        e.interestRate,
+        e.redemption,
+        e.auctionType,
+        e.deposit,
+        e.website,
+        e.phone,
+        e.email,
+        e.confidence,
+        e.dataSource,
+        e.notes,
+        e.verifiedDate
+      ]);
+
+      const csvContent = [
+        headers.join(','),
+        ...rows.map(row => row.map(cell => `"${cell || ''}"`).join(','))
+      ].join('\n');
+
+      const blob = new Blob([csvContent], { type: 'text/csv' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `tax-lien-data-${new Date().toISOString().split('T')[0]}.csv`;
+      link.click();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "name": "1031-research-system",
+  "version": "1.0.0",
+  "description": "1031 Exchange Seller/Buyer Research & Intelligence Platform",
+  "main": "src/cli/index.js",
+  "type": "module",
+  "bin": {
+    "1031-research": "./src/cli/index.js"
+  },
+  "scripts": {
+    "start": "node src/cli/index.js",
+    "research": "node src/cli/index.js research",
+    "find-sellers": "node src/cli/index.js find-sellers",
+    "find-buyers": "node src/cli/index.js find-buyers",
+    "match": "node src/cli/index.js match",
+    "export": "node src/cli/index.js export",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "keywords": [
+    "1031-exchange",
+    "real-estate",
+    "investment",
+    "lead-generation",
+    "property-research"
+  ],
+  "author": "Tiger McBride <handsonnewfurniture@gmail.com>",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^9.2.0",
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.4.0",
+    "papaparse": "^5.4.1",
+    "pino": "^8.17.0",
+    "pino-pretty": "^10.3.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.0",
+    "table": "^6.8.1",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "eslint": "^8.55.0"
+  }
+}

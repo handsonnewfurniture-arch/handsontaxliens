@@ -1,0 +1,202 @@
+{
+  "scrapedAt": "2026-08-18T17:30:10.230Z",
+  "state": "Colorado",
+  "totalCounties": 11,
+  "successful": 5,
+  "failed": 6,
+  "highConfidence": 1,
+  "mediumConfidence": 2,
+  "lowConfidence": 2,
+  "counties": [
+    {
+      "county": "Adams",
+      "state": "CO",
+      "url": "https://www.adamscounty.gov/government/administration-offices/treasurer",
+      "success": false,
+      "error": "getaddrinfo ENOTFOUND www.adamscounty.gov"
+    },
+    {
+      "county": "Arapahoe",
+      "state": "CO",
+      "url": "https://www.arapahoegov.com/158/Treasurer",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Boulder",
+      "state": "CO",
+      "url": "https://www.bouldercounty.gov/government/departments/treasurer/",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Denver",
+      "state": "CO",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury-Division",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Douglas",
+      "state": "CO",
+      "population": 357978,
+      "url": "https://www.douglas.co.us/treasurer/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "1784804367",
+          "720-709-1618"
+        ],
+        "emails": [],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale Information",
+            "href": "https://www.douglasco.gov/treasurer/tax-lien-sale-information/"
+          },
+          {
+            "text": "Tax Lien Sale Information",
+            "href": "https://www.douglasco.gov/treasurer/tax-lien-sale-information/"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-18T17:29:43.142Z"
+    },
+    {
+      "county": "El Paso",
+      "state": "CO",
+      "population": 730395,
+      "url": "https://treasurer.elpasoco.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "1783375642",
+          "1768507302"
+        ],
+        "emails": [
+          "trsweb@elpasoco.com"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale",
+            "href": "https://treasurer.elpasoco.com/tax-lien-sale/"
+          },
+          {
+            "text": "Tax Lien Sale",
+            "href": "https://treasurer.elpasoco.com/tax-lien-sale/"
+          },
+          {
+            "text": "Tax Certificates",
+            "href": "https://treasurer.elpasoco.com/treasurer-elpasoco-com/tax-certificates/"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-18T17:29:46.476Z"
+    },
+    {
+      "county": "Jefferson",
+      "state": "CO",
+      "population": 582910,
+      "url": "https://www.jeffco.us/1087/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "189772-0276",
+          "000000-0000"
+        ],
+        "emails": [
+          "PlanningandZoning1@jeffcogov.onmicrosoft.com"
+        ],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-18T17:29:50.718Z"
+    },
+    {
+      "county": "Larimer",
+      "state": "CO",
+      "url": "https://www.larimer.gov/treasurer",
+      "success": false,
+      "error": "Request failed with status code 403"
+    },
+    {
+      "county": "Mesa",
+      "state": "CO",
+      "url": "https://www.mesacounty.us/treasurer/",
+      "success": false,
+      "error": "Request failed with status code 404"
+    },
+    {
+      "county": "Pueblo",
+      "state": "CO",
+      "population": 168162,
+      "url": "https://www.pueblo.us/155/Treasurer",
+      "success": true,
+      "confidence": "LOW",
+      "score": 0,
+      "findings": {
+        "hasTaxSaleInfo": false,
+        "auctionDates": [],
+        "interestRates": [],
+        "phones": [
+          "2545352419",
+          "2147483647"
+        ],
+        "emails": [
+          "howardca@pueblocounty.us",
+          "pettitw@pueblocounty.us"
+        ],
+        "taxSaleLinks": []
+      },
+      "scrapedAt": "2026-08-18T17:30:02.580Z"
+    },
+    {
+      "county": "Weld",
+      "state": "CO",
+      "population": 328981,
+      "url": "https://www.weldgov.com/Government/Departments/Treasurer",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 75,
+      "findings": {
+        "hasTaxSaleInfo": true,
+        "auctionDates": [
+          {
+            "raw": "November 5, 2026",
+            "parsed": "2026-11-05",
+            "date": "2026-11-05T07:00:00.000Z"
+          }
+        ],
+        "interestRates": [],
+        "phones": [
+          "6375279513",
+          "000000-0000"
+        ],
+        "emails": [
+          "treasurer@weldgov.com",
+          "TR-CashMgr@weld.gov"
+        ],
+        "taxSaleLinks": [
+          {
+            "text": "Tax Lien Sale Information\n\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\tInformation about the annual tax lien sale which is held on-line to collect unpaid property taxes. Next sale date is November 5, 2026.",
+            "href": "https://www.weld.gov/Government/Departments/Treasurer-Public-Trustee/Treasurer/Tax-Lien-Sale-Information"
+          }
+        ]
+      },
+      "scrapedAt": "2026-08-18T17:30:07.229Z"
+    }
+  ]
+}

@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ParcelIQ — County-by-County Tax Lien Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#13203A;
+    --navy-2:#1E3158;
+    --paper:#F7F4ED;
+    --paper-2:#EFEADD;
+    --gold:#C99A4D;
+    --gold-soft:#E9D2A6;
+    --teal:#3F8E7C;
+    --coral:#D8694C;
+    --ink:#1B1B1B;
+    --ink-soft:#5B5F6B;
+    --line:#DDD6C7;
+    --radius:14px;
+    --shadow: 0 12px 30px -16px rgba(19,32,58,.35);
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    font-family:'Inter', sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.55;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .mono{ font-family:'IBM Plex Mono', monospace; }
+  a{ color:inherit; }
+  img,svg{ display:block; }
+
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 28px; }
+  @media (max-width:640px){ .wrap{ padding:0 18px; } }
+
+  /* ---------- Nav ---------- */
+  .nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(247,244,237,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav__inner{
+    max-width:1180px; margin:0 auto; padding:18px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+    gap:24px;
+  }
+  .nav__logo{
+    font-family:'Fraunces', serif;
+    font-weight:700;
+    font-size:1.35rem;
+    letter-spacing:-0.02em;
+    display:flex; align-items:baseline; gap:6px;
+  }
+  .nav__logo span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:.6rem;
+    font-weight:600;
+    color:var(--gold);
+    border:1px solid var(--gold);
+    border-radius:4px;
+    padding:2px 5px;
+    letter-spacing:.06em;
+  }
+  .nav__links{
+    display:flex; gap:28px; font-size:.92rem; font-weight:500;
+    color:var(--ink-soft);
+  }
+  .nav__links a{ text-decoration:none; transition:color .15s; }
+  .nav__links a:hover{ color:var(--navy); }
+  .nav__actions{ display:flex; align-items:center; gap:14px; font-size:.92rem; }
+  .nav__actions a.login{ font-weight:600; text-decoration:none; }
+  @media (max-width: 860px){
+    .nav__links{ display:none; }
+  }
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center;
+    border-radius:999px; font-weight:600; font-size:.92rem;
+    padding:11px 22px; border:1px solid transparent;
+    cursor:pointer; text-decoration:none; transition: transform .12s ease, background .15s, color .15s, border-color .15s;
+  }
+  .btn:active{ transform: translateY(1px); }
+  .btn--gold{ background:var(--gold); color:var(--navy); }
+  .btn--gold:hover{ background:#dcae6a; }
+  .btn--ghost{ background:transparent; border-color:var(--navy); color:var(--navy); }
+  .btn--ghost:hover{ background:var(--navy); color:#fff; }
+  .btn--light{ background:#fff; color:var(--navy); border-color:var(--line); }
+  .btn--light:hover{ border-color:var(--navy); }
+  .btn--block{ width:100%; }
+  .btn--sm{ padding:8px 16px; font-size:.82rem; }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background: linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%);
+    color:#F4F1E9;
+    padding:74px 0 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 84px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 84px);
+    pointer-events:none;
+  }
+  .hero__inner{
+    position:relative; z-index:1;
+    display:grid; grid-template-columns: 1.05fr 1fr; gap:56px; align-items:center;
+  }
+  @media (max-width:940px){
+    .hero__inner{ grid-template-columns:1fr; gap:44px; }
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:.74rem; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold-soft); margin:0 0 18px;
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 5vw, 3.6rem);
+    font-weight:600;
+    line-height:1.06;
+    color:#fff;
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--gold-soft); font-weight:500;
+  }
+  .hero__sub{
+    margin:22px 0 30px;
+    max-width:480px;
+    color:#C9CEDB;
+    font-size:1.04rem;
+  }
+  .hero__ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:38px; }
+
+  .hero__stats{
+    display:flex; gap:34px; flex-wrap:wrap;
+    border-top:1px solid rgba(255,255,255,.14);
+    padding-top:26px;
+  }
+  .hero__stat .num{
+    font-family:'Fraunces', serif; font-size:1.9rem; font-weight:600; color:#fff;
+  }
+  .hero__stat .label{
+    font-size:.78rem; color:#9FA6BD; margin-top:2px;
+    text-transform:uppercase; letter-spacing:.08em;
+  }
+
+  /* ---------- Search panel ---------- */
+  .panel{
+    background:#fff; color:var(--ink);
+    border-radius:18px;
+    padding:26px;
+    box-shadow:0 30px 60px -25px rgba(0,0,0,.45);
+  }
+  .panel__title{ font-size:1.05rem; font-weight:600; margin-bottom:4px; }
+  .panel__sub{ font-size:.85rem; color:var(--ink-soft); margin-bottom:18px; }
+  .field{ margin-bottom:14px; }
+  .field label{
+    display:block; font-size:.74rem; font-weight:600; text-transform:uppercase;
+    letter-spacing:.07em; color:var(--ink-soft); margin-bottom:6px;
+  }
+  .field input, .field select{
+    width:100%; padding:11px 13px; border:1px solid var(--line);
+    border-radius:9px; font-size:.95rem; font-family:inherit; background:var(--paper);
+    color:var(--ink);
+  }
+  .field input:focus, .field select:focus{
+    outline:2px solid var(--navy); outline-offset:1px; border-color:var(--navy);
+  }
+  .panel__row{ display:flex; gap:12px; }
+  .panel__row .field{ flex:1; }
+  .panel__footnote{
+    font-size:.76rem; color:var(--ink-soft); margin-top:14px; line-height:1.5;
+  }
+
+  /* ---------- Section shells ---------- */
+  section{ padding:74px 0; }
+  .section__head{
+    display:flex; justify-content:space-between; align-items:flex-end; gap:24px;
+    margin-bottom:38px; flex-wrap:wrap;
+  }
+  .section__head h2{ font-size:clamp(1.7rem,3.4vw,2.4rem); font-weight:600; }
+  .section__head p{ color:var(--ink-soft); max-width:480px; margin:10px 0 0; }
+  .section__tag{
+    font-family:'IBM Plex Mono', monospace; font-size:.72rem; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--gold); margin:0 0 10px; font-weight:600;
+  }
+
+  /* ---------- Results ---------- */
+  .results{ background:var(--paper); }
+  .controls{
+    display:flex; gap:12px; align-items:center; flex-wrap:wrap;
+  }
+  .controls select{
+    padding:9px 12px; border:1px solid var(--line); border-radius:9px;
+    background:#fff; font-family:inherit; font-size:.86rem; color:var(--ink);
+  }
+  .grid{
+    display:grid; grid-template-columns:repeat(auto-fill, minmax(280px,1fr));
+    gap:20px;
+  }
+  .card{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px; display:flex; flex-direction:column; gap:14px;
+    cursor:pointer; transition:transform .15s ease, box-shadow .15s ease, border-color .15s;
+  }
+  .card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); border-color:transparent; }
+  .card__top{ display:flex; justify-content:space-between; gap:12px; }
+  .card__name{ font-family:'Fraunces', serif; font-size:1.18rem; font-weight:600; line-height:1.2; }
+  .card__state{
+    font-family:'IBM Plex Mono', monospace; font-size:.7rem; letter-spacing:.1em;
+    color:var(--ink-soft); text-transform:uppercase; margin-top:4px;
+  }
+  .gauge{ flex-shrink:0; width:74px; }
+  .gauge .score-num{ font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:1rem; fill:var(--navy); }
+  .gauge .score-label{ font-family:'IBM Plex Mono',monospace; font-size:.45rem; fill:var(--ink-soft); letter-spacing:.1em; }
+
+  .card__meta{
+    display:grid; grid-template-columns:1fr 1fr; gap:10px;
+    border-top:1px solid var(--paper-2); padding-top:14px;
+  }
+  .meta__item .meta__label{
+    font-size:.68rem; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-soft);
+    margin-bottom:3px;
+  }
+  .meta__item .meta__value{ font-family:'IBM Plex Mono',monospace; font-size:.92rem; font-weight:600; }
+  .pill{
+    display:inline-flex; align-items:center; gap:5px;
+    font-family:'IBM Plex Mono',monospace; font-size:.7rem; font-weight:600;
+    padding:4px 9px; border-radius:999px;
+  }
+  .pill--teal{ background:rgba(63,142,124,.13); color:var(--teal); }
+  .pill--gold{ background:rgba(201,154,77,.16); color:#9c7430; }
+  .pill--coral{ background:rgba(216,105,76,.13); color:var(--coral); }
+  .card__cta{
+    display:flex; justify-content:space-between; align-items:center;
+    border-top:1px solid var(--paper-2); padding-top:12px;
+    font-size:.82rem; font-weight:600; color:var(--navy);
+  }
+  .card__cta .arrow{ transition:transform .15s; }
+  .card:hover .card__cta .arrow{ transform:translateX(3px); }
+
+  .no-results{
+    text-align:center; padding:50px 20px; color:var(--ink-soft);
+    border:1px dashed var(--line); border-radius:var(--radius); display:none;
+  }
+  .no-results.show{ display:block; }
+
+  /* ---------- Features ---------- */
+  .features{ background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .feat-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:28px;
+  }
+  .feat{ display:flex; flex-direction:column; gap:14px; }
+  .feat__icon{
+    width:46px; height:46px; border-radius:11px; background:var(--navy);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .feat__icon svg{ width:22px; height:22px; }
+  .feat h3{ font-size:1.08rem; font-weight:600; }
+  .feat p{ color:var(--ink-soft); font-size:.92rem; margin:0; }
+
+  /* ---------- Pricing ---------- */
+  .pricing{ background:var(--paper); }
+  .toggle{
+    display:inline-flex; align-items:center; background:#fff; border:1px solid var(--line);
+    border-radius:999px; padding:4px; gap:4px; font-size:.84rem; font-weight:600;
+  }
+  .toggle button{
+    border:none; background:transparent; padding:8px 18px; border-radius:999px;
+    cursor:pointer; color:var(--ink-soft); font-family:inherit; font-weight:600; font-size:.84rem;
+    transition:background .15s, color .15s;
+  }
+  .toggle button.active{ background:var(--navy); color:#fff; }
+  .save-tag{
+    font-family:'IBM Plex Mono',monospace; font-size:.7rem; color:var(--teal); margin-left:10px;
+  }
+
+  .price-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:22px; margin-top:36px;
+  }
+  .price-card{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px 26px; display:flex; flex-direction:column; gap:18px;
+  }
+  .price-card--feat{
+    background:var(--navy); color:#F4F1E9; border-color:var(--navy);
+    position:relative;
+  }
+  .price-card--feat .price-card__badge{
+    position:absolute; top:-12px; right:24px;
+    background:var(--gold); color:var(--navy); font-family:'IBM Plex Mono',monospace;
+    font-size:.68rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+    padding:5px 12px; border-radius:999px;
+  }
+  .price-card h3{ font-size:1.15rem; font-weight:600; }
+  .price-card .tagline{ font-size:.85rem; color:var(--ink-soft); margin-top:-10px; }
+  .price-card--feat .tagline{ color:#B9C0D4; }
+  .price-amount{ display:flex; align-items:baseline; gap:6px; }
+  .price-amount .num{ font-family:'Fraunces',serif; font-size:2.4rem; font-weight:600; }
+  .price-amount .per{ font-size:.85rem; color:var(--ink-soft); }
+  .price-card--feat .price-amount .per{ color:#B9C0D4; }
+  .price-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; font-size:.9rem; }
+  .price-list li{ display:flex; gap:10px; align-items:flex-start; }
+  .price-list svg{ flex-shrink:0; margin-top:3px; width:15px; height:15px; }
+
+  /* ---------- Trust / disclaimer ---------- */
+  .disclaimer{
+    background:var(--paper-2); border-top:1px solid var(--line);
+  }
+  .disclaimer .wrap{
+    display:flex; gap:18px; align-items:flex-start; font-size:.85rem; color:var(--ink-soft);
+  }
+  .disclaimer svg{ flex-shrink:0; margin-top:2px; width:20px; height:20px; color:var(--gold); }
+
+  /* ---------- Footer ---------- */
+  footer{ background:var(--navy); color:#A9B0C6; padding:50px 0 28px; font-size:.86rem; }
+  .footer-grid{
+    display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:32px; margin-bottom:36px;
+  }
+  @media (max-width:760px){ .footer-grid{ grid-template-columns:1fr 1fr; } }
+  .footer-grid h4{
+    font-family:'IBM Plex Mono',monospace; font-size:.7rem; letter-spacing:.12em;
+    text-transform:uppercase; color:#fff; margin-bottom:14px; font-weight:600;
+  }
+  .footer-grid ul{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:9px; }
+  .footer-grid a{ text-decoration:none; color:#A9B0C6; transition:color .15s; }
+  .footer-grid a:hover{ color:#fff; }
+  .footer-logo{ font-family:'Fraunces',serif; font-weight:700; font-size:1.3rem; color:#fff; margin-bottom:10px; }
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12); padding-top:22px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:.78rem;
+  }
+
+  /* ---------- Modal ---------- */
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(19,32,58,.55);
+    display:none; align-items:center; justify-content:center; z-index:100; padding:20px;
+  }
+  .modal-overlay.show{ display:flex; }
+  .modal{
+    background:#fff; border-radius:18px; max-width:520px; width:100%;
+    padding:32px; position:relative; max-height:88vh; overflow-y:auto;
+  }
+  .modal__close{
+    position:absolute; top:18px; right:18px; border:none; background:var(--paper);
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:1rem;
+    display:flex; align-items:center; justify-content:center; color:var(--ink-soft);
+  }
+  .modal h3{ font-size:1.4rem; font-weight:600; margin-bottom:4px; }
+  .modal .modal__state{
+    font-family:'IBM Plex Mono',monospace; font-size:.74rem; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--ink-soft); margin-bottom:18px;
+  }
+  .modal__grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:20px;
+  }
+  .modal__grid .meta__label{ font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-soft); margin-bottom:4px; }
+  .modal__grid .meta__value{ font-family:'IBM Plex Mono',monospace; font-weight:600; font-size:1.02rem; }
+  .modal__note{
+    background:var(--paper); border-radius:10px; padding:14px 16px; font-size:.86rem;
+    color:var(--ink-soft); margin-bottom:20px; line-height:1.5;
+  }
+  .modal__lock{
+    border:1px dashed var(--line); border-radius:10px; padding:16px;
+    text-align:center; font-size:.88rem; color:var(--ink-soft); margin-bottom:18px;
+  }
+
+  /* ---------- Toast ---------- */
+  .toast{
+    position:fixed; bottom:26px; left:50%; transform:translateX(-50%) translateY(20px);
+    background:var(--navy); color:#fff; padding:13px 22px; border-radius:999px;
+    font-size:.88rem; font-weight:500; opacity:0; transition:opacity .25s, transform .25s;
+    pointer-events:none; z-index:200; box-shadow:var(--shadow);
+  }
+  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  .reveal{ opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav__inner">
+    <div class="nav__logo">ParcelIQ <span>BETA</span></div>
+    <nav class="nav__links">
+      <a href="#results">County data</a>
+      <a href="#features">What's inside</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="#" class="login" id="loginLink">Log in</a>
+      <a href="#pricing" class="btn btn--gold btn--sm">Start free trial</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero__inner">
+    <div>
+      <p class="eyebrow">County-by-county tax lien intelligence</p>
+      <h1>Know the county<br>before <em>you bid.</em></h1>
+      <p class="hero__sub">
+        ParcelIQ pairs upcoming auction calendars with crime, redemption, and yield
+        data for every county that sells tax lien certificates — so your due diligence
+        starts before you ever open a bid sheet.
+      </p>
+      <div class="hero__ctas">
+        <a href="#pricing" class="btn btn--gold">Start 7-day free trial</a>
+        <a href="#results" class="btn btn--ghost" style="border-color:#fff;color:#fff;">Browse county data</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="num">600+</div>
+          <div class="label">Counties tracked</div>
+        </div>
+        <div class="hero__stat">
+          <div class="num">11</div>
+          <div class="label">Lien &amp; deed states</div>
+        </div>
+        <div class="hero__stat">
+          <div class="num">14</div>
+          <div class="label">Data points per county</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel__title">Search county data</div>
+      <div class="panel__sub">Auction dates, crime index, redemption rate, and yield — updated as counties publish new lists.</div>
+      <div class="panel__row">
+        <div class="field">
+          <label for="stateSelect">State</label>
+          <select id="stateSelect">
+            <option value="">All states</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="searchInput">County</label>
+          <input type="text" id="searchInput" placeholder="e.g. Sarasota">
+        </div>
+      </div>
+      <div class="field">
+        <label for="sortSelect">Sort by</label>
+        <select id="sortSelect">
+          <option value="score">Opportunity score (high to low)</option>
+          <option value="yield">Max yield (high to low)</option>
+          <option value="safety">Crime index (safest first)</option>
+          <option value="date">Next auction date</option>
+        </select>
+      </div>
+      <button class="btn btn--gold btn--block" id="searchBtn">Search counties</button>
+      <p class="panel__footnote">
+        Free accounts can view 3 counties. Subscribe to unlock the full list, auction
+        reminders, and watchlists.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results" id="results">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="section__tag">Live county directory</p>
+        <h2>Upcoming auctions, scored at a glance</h2>
+        <p>Every county card combines its statutory rate, redemption history, and local crime
+        index into a single Opportunity Score — a starting point, not a verdict.</p>
+      </div>
+      <div class="controls">
+        <span class="mono" style="font-size:.78rem;color:var(--ink-soft);" id="resultsCount"></span>
+      </div>
+    </div>
+
+    <div class="grid" id="cardGrid"></div>
+    <div class="no-results" id="noResults">No counties match that search yet. Try a different state or county name.</div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="section__tag">What's inside</p>
+        <h2>Four layers of data, one county view</h2>
+      </div>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="feat__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="8" cy="14" r="1" fill="#F4F1E9"/><circle cx="12" cy="14" r="1" fill="#F4F1E9"/><circle cx="16" cy="14" r="1" fill="#F4F1E9"/></svg>
+        </div>
+        <h3>Auction calendar</h3>
+        <p>Sale dates, formats (online vs. in-person), and registration deadlines for every
+        tracked county, pulled from official tax collector publications.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h3>Crime &amp; safety index</h3>
+        <p>A normalized 0–100 index built from public safety data, so you can flag
+        parcels in areas that warrant extra caution before you research the property itself.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 7-8"/><path d="M14 8h5v5"/></svg>
+        </div>
+        <h3>Yield &amp; redemption tracking</h3>
+        <p>Statutory maximum rates, typical winning bid ranges, and historical redemption
+        percentages by county — the numbers that actually drive return.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h3>Watchlists &amp; alerts</h3>
+        <p>Save counties to a personal watchlist and get notified before registration
+        windows close or new auction lists are published.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="section__tag">Pricing</p>
+        <h2>Pick a plan that matches how often you bid</h2>
+        <p>Every plan starts with a 7-day free trial. Cancel anytime — no auction-day surprises.</p>
+      </div>
+      <div>
+        <div class="toggle" id="billingToggle">
+          <button class="active" data-cycle="monthly">Monthly</button>
+          <button data-cycle="annual">Annual</button>
+        </div>
+        <span class="save-tag">Save ~20% with annual billing</span>
+      </div>
+    </div>
+
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Scout</h3>
+        <p class="tagline">For getting familiar with the data.</p>
+        <div class="price-amount"><span class="num">$0</span><span class="per">/forever</span></div>
+        <ul class="price-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> View 3 counties of your choice</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Opportunity Score on every visible county</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Read-only auction calendar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Email newsletter on rule changes</li>
+        </ul>
+        <a href="#" class="btn btn--light btn--block plan-btn" data-plan="Scout">Get started free</a>
+      </div>
+
+      <div class="price-card price-card--feat">
+        <div class="price-card__badge">Most popular</div>
+        <h3>Pro</h3>
+        <p class="tagline">For active bidders working multiple counties.</p>
+        <div class="price-amount"><span class="num mono" data-monthly="$39" data-annual="$31">$39</span><span class="per">/month, billed <span class="cycle-label">monthly</span></span></div>
+        <ul class="price-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Full directory — all 600+ counties</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Crime index &amp; redemption history detail</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Unlimited watchlists &amp; auction alerts</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Exportable auction calendar (CSV / ICS)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#F4F1E9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Weekly opportunity digest email</li>
+        </ul>
+        <a href="#" class="btn btn--gold btn--block plan-btn" data-plan="Pro">Start free trial</a>
+      </div>
+
+      <div class="price-card">
+        <h3>Team</h3>
+        <p class="tagline">For funds and small partnerships.</p>
+        <div class="price-amount"><span class="num mono" data-monthly="$149" data-annual="$119">$149</span><span class="per">/month, billed <span class="cycle-label">monthly</span></span></div>
+        <ul class="price-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Everything in Pro</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Up to 5 team seats</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Shared watchlists &amp; bid-tracking sheet</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Bulk CSV export of full directory</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#3F8E7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Priority data-correction requests</li>
+        </ul>
+        <a href="#" class="btn btn--light btn--block plan-btn" data-plan="Team">Start free trial</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="disclaimer">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+    <p>
+      ParcelIQ is an educational research tool. Opportunity Scores, auction dates, and
+      redemption figures are aggregated from public sources and may change without notice —
+      always confirm directly with the county tax collector before bidding. Nothing on this
+      site is financial, legal, or tax advice; tax lien investing carries real risk,
+      including the possibility of foreclosure on the underlying property, and you should
+      consult a qualified professional before committing capital.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">ParcelIQ</div>
+        <p style="max-width:280px;">County-by-county tax lien intelligence for independent
+        investors — auction calendars, crime data, and yield history in one view.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#results">County directory</a></li>
+          <li><a href="#features">Data sources</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Methodology</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Terms of service</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ParcelIQ. Educational research only — not financial, legal, or tax advice.</span>
+      <span>Made for independent tax lien researchers.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal__close" id="modalClose">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  // ---------------- Data ----------------
+  const COUNTIES = [
+    { name:"Sarasota", state:"FL", auctionDate:"2027-05-24", format:"Online (LienHub)", rateLabel:"Max 18%", rateValue:18, crime:28, redemption:96, homeValue:"$430k", note:"Florida certificates start at 18% and are bid down at auction; the statutory maximum applies to unsold certificates." },
+    { name:"Polk", state:"FL", auctionDate:"2027-06-01", format:"Online (RealAuction)", rateLabel:"Max 18%", rateValue:18, crime:35, redemption:94, homeValue:"$310k", note:"High certificate volume each cycle; competitive bidding often pushes effective yields below the statutory cap." },
+    { name:"Pinellas", state:"FL", auctionDate:"2027-05-26", format:"Online (LienHub)", rateLabel:"Max 18%", rateValue:18, crime:33, redemption:95, homeValue:"$365k", note:"Dense coastal county with a large annual certificate sale and strong historical redemption rates." },
+    { name:"Maricopa", state:"AZ", auctionDate:"2027-02-08", format:"Online", rateLabel:"Bids down from 16%", rateValue:16, crime:41, redemption:92, homeValue:"$455k", note:"Arizona certificates open at a 16% ceiling and are bid down; lower winning rates are common in high-demand parcels." },
+    { name:"Pima", state:"AZ", auctionDate:"2027-02-15", format:"Online", rateLabel:"Bids down from 16%", rateValue:16, crime:38, redemption:91, homeValue:"$305k", note:"Second-largest Arizona county sale; rural parcels see less competition than metro Tucson lots." },
+    { name:"Linn", state:"IA", auctionDate:"2027-06-15", format:"In-person", rateLabel:"2% / month", rateValue:24, crime:22, redemption:98, homeValue:"$190k", note:"Iowa applies a statutory 2% monthly accrual on unredeemed certificates — roughly 24% annualized if held a full year." },
+    { name:"Polk", state:"IA", auctionDate:"2027-06-17", format:"In-person", rateLabel:"2% / month", rateValue:24, crime:30, redemption:97, homeValue:"$225k", note:"Des Moines metro county; high redemption rate keeps most certificates as interest-bearing positions rather than deeds." },
+    { name:"Atlantic", state:"NJ", auctionDate:"2026-10-14", format:"Online", rateLabel:"Up to 18%", rateValue:18, crime:33, redemption:93, homeValue:"$280k", note:"New Jersey lien rates depend on competitive bidding and premium payments; effective yield varies widely by parcel." },
+    { name:"Essex", state:"NJ", auctionDate:"2026-11-04", format:"In-person", rateLabel:"Up to 18%", rateValue:18, crime:52, redemption:89, homeValue:"$340k", note:"Urban county with elevated crime index; vacant and tax-sale-listed parcels need closer title and occupancy review." },
+    { name:"Anne Arundel", state:"MD", auctionDate:"2027-06-08", format:"Online", rateLabel:"Up to 18%", rateValue:18, crime:27, redemption:95, homeValue:"$400k", note:"Maryland county with consistently strong redemption history near the DC/Baltimore corridor." },
+    { name:"Baltimore City", state:"MD", auctionDate:"2027-05-18", format:"Online", rateLabel:"Up to 18% + 6% legal surcharge", rateValue:18, crime:61, redemption:84, homeValue:"$165k", note:"Highest crime index in this directory; many lots require careful vacancy and demolition-order checks before bidding." },
+    { name:"Adams", state:"CO", auctionDate:"2026-11-10", format:"Online", rateLabel:"Statutory + 9%", rateValue:15, crime:39, redemption:93, homeValue:"$465k", note:"Front Range county with growth-driven demand; rates float with the federal discount rate plus a statutory premium." },
+  ];
+
+  // ---------------- Helpers ----------------
+  function checkSvg(color){
+    const c = color || "var(--teal)";
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`;
+  }
+
+  function opportunityScore(c){
+    const yieldScore = Math.min(c.rateValue, 24) / 24 * 100;     // 0-100
+    const safetyScore = (100 - c.crime);                          // 0-100
+    const redemptionScore = c.redemption;                         // 0-100
+    const raw = yieldScore*0.4 + safetyScore*0.3 + redemptionScore*0.3;
+    return Math.round(raw);
+  }
+
+  function scoreColor(score){
+    if (score >= 75) return "var(--teal)";
+    if (score >= 55) return "var(--gold)";
+    return "var(--coral)";
+  }
+
+  function gaugeSVG(score){
+    const r = 34, cx = 38, cy = 38;
+    const circumference = Math.PI * r; // semicircle length
+    const offset = circumference * (1 - score/100);
+    const color = scoreColor(score);
+    return `
+      <svg class="gauge" viewBox="0 0 76 50" width="74" height="50">
+        <path d="M4 38 A34 34 0 0 1 72 38" fill="none" stroke="#EFEADD" stroke-width="7" stroke-linecap="round"/>
+        <path d="M4 38 A34 34 0 0 1 72 38" fill="none" stroke="${color}" stroke-width="7" stroke-linecap="round"
+          stroke-dasharray="${circumference}" stroke-dashoffset="${offset}"/>
+        <text x="38" y="34" text-anchor="middle" class="score-num">${score}</text>
+        <text x="38" y="46" text-anchor="middle" class="score-label">SCORE</text>
+      </svg>`;
+  }
+
+  function pillForCrime(crime){
+    if (crime <= 30) return `<span class="pill pill--teal">Crime ${crime} · Low</span>`;
+    if (crime <= 45) return `<span class="pill pill--gold">Crime ${crime} · Moderate</span>`;
+    return `<span class="pill pill--coral">Crime ${crime} · Elevated</span>`;
+  }
+
+  function fmtDate(iso){
+    const d = new Date(iso + "T00:00:00");
+    return d.toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' });
+  }
+
+  // ---------------- State setup ----------------
+  const stateSelect = document.getElementById('stateSelect');
+  const states = [...new Set(COUNTIES.map(c => c.state))].sort();
+  states.forEach(s => {
+    const opt = document.createElement('option');
+    opt.value = s; opt.textContent = s;
+    stateSelect.appendChild(opt);
+  });
+
+  const grid = document.getElementById('cardGrid');
+  const noResults = document.getElementById('noResults');
+  const resultsCount = document.getElementById('resultsCount');
+
+  function render(){
+    const stateVal = stateSelect.value;
+    const query = document.getElementById('searchInput').value.trim().toLowerCase();
+    const sortVal = document.getElementById('sortSelect').value;
+
+    let list = COUNTIES.filter(c => {
+      const matchesState = !stateVal || c.state === stateVal;
+      const matchesQuery = !query || c.name.toLowerCase().includes(query) || c.state.toLowerCase().includes(query);
+      return matchesState && matchesQuery;
+    });
+
+    list = list.map(c => ({...c, score: opportunityScore(c)}));
+
+    switch(sortVal){
+      case 'yield': list.sort((a,b) => b.rateValue - a.rateValue); break;
+      case 'safety': list.sort((a,b) => a.crime - b.crime); break;
+      case 'date': list.sort((a,b) => new Date(a.auctionDate) - new Date(b.auctionDate)); break;
+      default: list.sort((a,b) => b.score - a.score);
+    }
+
+    resultsCount.textContent = `${list.length} of ${COUNTIES.length} counties`;
+    grid.innerHTML = '';
+    noResults.classList.toggle('show', list.length === 0);
+
+    list.forEach((c, i) => {
+      const card = document.createElement('div');
+      card.className = 'card reveal';
+      card.innerHTML = `
+        <div class="card__top">
+          <div>
+            <div class="card__name">${c.name} County</div>
+            <div class="card__state">${c.state} · Tax lien certificate</div>
+          </div>
+          ${gaugeSVG(c.score)}
+        </div>
+        <div class="card__meta">
+          <div class="meta__item">
+            <div class="meta__label">Next auction</div>
+            <div class="meta__value">${fmtDate(c.auctionDate)}</div>
+          </div>
+          <div class="meta__item">
+            <div class="meta__label">Format</div>
+            <div class="meta__value" style="font-size:.82rem;">${c.format}</div>
+          </div>
+          <div class="meta__item">
+            <div class="meta__label">Rate</div>
+            <div class="meta__value">${c.rateLabel}</div>
+          </div>
+          <div class="meta__item">
+            <div class="meta__label">Redemption rate</div>
+            <div class="meta__value">${c.redemption}%</div>
+          </div>
+        </div>
+        <div>${pillForCrime(c.crime)}</div>
+        <div class="card__cta">
+          <span>View county detail</span>
+          <span class="arrow">→</span>
+        </div>
+      `;
+      card.addEventListener('click', () => openModal(c));
+      grid.appendChild(card);
+      requestAnimationFrame(() => setTimeout(() => card.classList.add('in'), i * 35));
+    });
+  }
+
+  document.getElementById('searchBtn').addEventListener('click', render);
+  document.getElementById('searchInput').addEventListener('keyup', e => { if (e.key === 'Enter') render(); });
+  stateSelect.addEventListener('change', render);
+  document.getElementById('sortSelect').addEventListener('change', render);
+
+  // ---------------- Modal ----------------
+  const overlay = document.getElementById('modalOverlay');
+  const modalContent = document.getElementById('modalContent');
+
+  function openModal(c){
+    modalContent.innerHTML = `
+      <h3>${c.name} County, ${c.state}</h3>
+      <div class="modal__state">Tax lien certificate · Opportunity score ${c.score}</div>
+      <div class="modal__grid">
+        <div><div class="meta__label">Next auction</div><div class="meta__value">${fmtDate(c.auctionDate)}</div></div>
+        <div><div class="meta__label">Format</div><div class="meta__value" style="font-size:.95rem;">${c.format}</div></div>
+        <div><div class="meta__label">Statutory rate</div><div class="meta__value">${c.rateLabel}</div></div>
+        <div><div class="meta__label">Redemption rate</div><div class="meta__value">${c.redemption}%</div></div>
+        <div><div class="meta__label">Crime index</div><div class="meta__value">${c.crime} / 100</div></div>
+        <div><div class="meta__label">Median home value</div><div class="meta__value">${c.homeValue}</div></div>
+      </div>
+      <div class="modal__note">${c.note}</div>
+      <div class="modal__lock">
+        🔒 Parcel-level lists, prior-sale results, and the registration deadline for this
+        auction are available on the Pro plan.
+      </div>
+      <div style="display:flex; gap:10px;">
+        <button class="btn btn--gold btn--block" id="modalWatch">Add to watchlist</button>
+        <a href="#pricing" class="btn btn--ghost btn--block" id="modalUpgrade">Unlock full data</a>
+      </div>
+    `;
+    overlay.classList.add('show');
+    document.getElementById('modalWatch').addEventListener('click', () => {
+      showToast(`${c.name} County added to your watchlist`);
+      closeModal();
+    });
+    document.getElementById('modalUpgrade').addEventListener('click', closeModal);
+  }
+  function closeModal(){ overlay.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
+
+  // ---------------- Pricing toggle ----------------
+  const toggleBtns = document.querySelectorAll('#billingToggle button');
+  toggleBtns.forEach(btn => btn.addEventListener('click', () => {
+    toggleBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cycle = btn.dataset.cycle;
+    document.querySelectorAll('.price-amount .num[data-monthly]').forEach(el => {
+      el.textContent = cycle === 'annual' ? el.dataset.annual : el.dataset.monthly;
+    });
+    document.querySelectorAll('.cycle-label').forEach(el => {
+      el.textContent = cycle === 'annual' ? 'annually' : 'monthly';
+    });
+  }));
+
+  // ---------------- Plan buttons / login ----------------
+  document.querySelectorAll('.plan-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      showToast(`Starting your free trial of the ${btn.dataset.plan} plan…`);
+    });
+  });
+  document.getElementById('loginLink').addEventListener('click', e => {
+    e.preventDefault();
+    showToast('Login is not wired up in this preview yet.');
+  });
+
+  // ---------------- Toast ----------------
+  let toastTimer;
+  function showToast(msg){
+    const toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+  }
+
+  // ---------------- Scroll reveal for sections ----------------
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('in'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.feat, .price-card').forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+
+  render();
+</script>
+</body>
+</html>

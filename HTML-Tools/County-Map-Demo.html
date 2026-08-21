@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tax Liens - County Map</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f3f2f2;
+      color: #201e1d;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 320px;
+      background: #fff;
+      border-right: 1px solid #d7d3d3;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .sidebar-header {
+      padding: 20px;
+      border-bottom: 1px solid #eae7e7;
+    }
+
+    .sidebar-header h1 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .sidebar-header p {
+      font-size: 13px;
+      color: #7d7979;
+    }
+
+    .controls {
+      padding: 16px;
+      border-bottom: 1px solid #eae7e7;
+    }
+
+    .control-group {
+      margin-bottom: 12px;
+    }
+
+    .control-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: #605d5d;
+    }
+
+    .control-group select,
+    .control-group input {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid #d7d3d3;
+      border-radius: 6px;
+      font-size: 14px;
+      background: #fff;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 10px;
+      background: #ec3013;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #dd2b0f;
+    }
+
+    .btn:disabled {
+      background: #bab6b6;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background: #f8f4f4;
+      color: #201e1d;
+      border: 1px solid #d7d3d3;
+    }
+
+    .btn-secondary:hover {
+      background: #eae7e7;
+    }
+
+    .stats {
+      padding: 16px;
+      background: #f8f4f4;
+      border-bottom: 1px solid #eae7e7;
+    }
+
+    .stat {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+
+    .stat:last-child {
+      margin-bottom: 0;
+    }
+
+    .stat-label {
+      color: #7d7979;
+    }
+
+    .stat-value {
+      font-weight: 600;
+    }
+
+    .county-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px;
+    }
+
+    .county-item {
+      padding: 12px;
+      background: #fff;
+      border: 1px solid #eae7e7;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .county-item:hover {
+      border-color: #ec3013;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .county-item.geocoded {
+      border-left: 3px solid #10b981;
+    }
+
+    .county-name {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .county-meta {
+      font-size: 12px;
+      color: #7d7979;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 500;
+      margin-right: 6px;
+    }
+
+    .badge-lien {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .badge-deed {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .badge-hybrid {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    /* Map Container */
+    .map-container {
+      flex: 1;
+      position: relative;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+    }
+
+    .map-overlay {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: #fff;
+      padding: 12px 16px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      font-size: 13px;
+      z-index: 1000;
+    }
+
+    .map-overlay h3 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .legend-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .legend-color {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      margin-right: 8px;
+      border: 2px solid #fff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .progress {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #7d7979;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 4px;
+      background: #eae7e7;
+      border-radius: 2px;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: #ec3013;
+      transition: width 0.3s;
+    }
+
+    /* Loading state */
+    .loading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      color: #7d7979;
+      font-size: 14px;
+    }
+
+    .spinner {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 2px solid #eae7e7;
+      border-top-color: #ec3013;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin-right: 8px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="sidebar-header">
+        <h1>County Map</h1>
+        <p>Visualize 3,143 U.S. counties</p>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <div class="control-group">
+          <label>API Key Configuration</label>
+          <input type="text" id="apiKeyInput" placeholder="Enter your Google Maps API key">
+        </div>
+
+        <button class="btn" id="initMapsBtn">Initialize Maps</button>
+
+        <div style="margin: 12px 0; border-top: 1px solid #eae7e7;"></div>
+
+        <div class="control-group">
+          <label>Filter by Regime</label>
+          <select id="regimeFilter">
+            <option value="all">All Regimes</option>
+            <option value="lien">Tax Lien States</option>
+            <option value="deed">Tax Deed States</option>
+            <option value="hybrid">Hybrid States</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label>Filter by State</label>
+          <select id="stateFilter">
+            <option value="all">All States</option>
+          </select>
+        </div>
+
+        <button class="btn btn-secondary" id="geocodeBtn" disabled>Geocode Visible Counties</button>
+        <button class="btn btn-secondary" id="showMapBtn" style="margin-top: 8px;" disabled>Show on Map</button>
+
+        <div class="progress" id="progress" style="display: none;">
+          <div id="progressText">Geocoding...</div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Total Counties:</span>
+          <span class="stat-value" id="totalCounties">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Geocoded:</span>
+          <span class="stat-value" id="geocodedCount">0</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">On Map:</span>
+          <span class="stat-value" id="mapCount">0</span>
+        </div>
+      </div>
+
+      <!-- County List -->
+      <div class="county-list" id="countyList">
+        <div class="loading">
+          <div class="spinner"></div>
+          Loading counties...
+        </div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-container">
+      <div id="map"></div>
+      <div class="map-overlay">
+        <h3>Legend</h3>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #3b82f6;"></div>
+          <span>Tax Lien States</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #ef4444;"></div>
+          <span>Tax Deed States</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #f59e0b;"></div>
+          <span>Hybrid States</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background: #6b7280;"></div>
+          <span>Unknown</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Sample county data (replace with your actual data)
+    // This would normally be loaded from the COMPRESSED file's county data
+    const SAMPLE_COUNTIES = [
+      { r: 1, c: "Anchorage", s: "AK", rg: "deed", pop: 290674, p: "(907) 343-6770" },
+      { r: 2, c: "Fairbanks North Star", s: "AK", rg: "deed", pop: 95665 },
+      { r: 3, c: "Jefferson", s: "AL", rg: "deed", pop: 658573, p: "(205) 325-5300" },
+      // Add more counties here or load from external source
+    ];
+
+    let counties = [];
+    let filteredCounties = [];
+    let mapsService = null;
+    let mapsInitialized = false;
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', () => {
+      loadCounties();
+      setupEventListeners();
+      populateStateFilter();
+    });
+
+    function loadCounties() {
+      // In the actual app, this would load from the embedded county data
+      counties = SAMPLE_COUNTIES;
+      filteredCounties = counties;
+      renderCountyList();
+      updateStats();
+    }
+
+    function setupEventListeners() {
+      document.getElementById('initMapsBtn').addEventListener('click', initializeMaps);
+      document.getElementById('geocodeBtn').addEventListener('click', geocodeCounties);
+      document.getElementById('showMapBtn').addEventListener('click', showOnMap);
+      document.getElementById('regimeFilter').addEventListener('change', filterCounties);
+      document.getElementById('stateFilter').addEventListener('change', filterCounties);
+    }
+
+    function populateStateFilter() {
+      const states = [...new Set(counties.map(c => c.s))].sort();
+      const select = document.getElementById('stateFilter');
+      states.forEach(state => {
+        const option = document.createElement('option');
+        option.value = state;
+        option.textContent = state;
+        select.appendChild(option);
+      });
+    }
+
+    function filterCounties() {
+      const regime = document.getElementById('regimeFilter').value;
+      const state = document.getElementById('stateFilter').value;
+
+      filteredCounties = counties.filter(c => {
+        const matchesRegime = regime === 'all' || c.rg === regime;
+        const matchesState = state === 'all' || c.s === state;
+        return matchesRegime && matchesState;
+      });
+
+      renderCountyList();
+      updateStats();
+    }
+
+    function renderCountyList() {
+      const container = document.getElementById('countyList');
+      container.innerHTML = '';
+
+      if (filteredCounties.length === 0) {
+        container.innerHTML = '<div class="loading">No counties match filters</div>';
+        return;
+      }
+
+      filteredCounties.forEach(county => {
+        const item = document.createElement('div');
+        item.className = 'county-item' + (county.coords ? ' geocoded' : '');
+        item.innerHTML = `
+          <div class="county-name">${county.c}, ${county.s}</div>
+          <div class="county-meta">
+            <span class="badge badge-${county.rg || 'unknown'}">${county.rg || 'unknown'}</span>
+            ${county.pop ? `Pop: ${county.pop.toLocaleString()}` : ''}
+          </div>
+        `;
+        item.addEventListener('click', () => focusCounty(county));
+        container.appendChild(item);
+      });
+    }
+
+    function updateStats() {
+      document.getElementById('totalCounties').textContent = filteredCounties.length.toLocaleString();
+      const geocoded = filteredCounties.filter(c => c.coords).length;
+      document.getElementById('geocodedCount').textContent = geocoded.toLocaleString();
+      document.getElementById('mapCount').textContent = (mapsInitialized ? geocoded : 0).toLocaleString();
+    }
+
+    async function initializeMaps() {
+      const apiKey = document.getElementById('apiKeyInput').value.trim();
+      if (!apiKey) {
+        alert('Please enter your Google Maps API key');
+        return;
+      }
+
+      document.getElementById('initMapsBtn').disabled = true;
+      document.getElementById('initMapsBtn').textContent = 'Loading Maps...';
+
+      try {
+        // Load Google Maps
+        await loadGoogleMaps(apiKey);
+
+        // Create map
+        const mapContainer = document.getElementById('map');
+        const map = new google.maps.Map(mapContainer, {
+          center: { lat: 39.8283, lng: -98.5795 },
+          zoom: 4,
+          mapTypeId: 'roadmap'
+        });
+
+        // Create simple maps service
+        mapsService = {
+          map,
+          geocoder: new google.maps.Geocoder(),
+          markers: []
+        };
+
+        mapsInitialized = true;
+        document.getElementById('geocodeBtn').disabled = false;
+        document.getElementById('showMapBtn').disabled = false;
+        document.getElementById('initMapsBtn').textContent = '✓ Maps Loaded';
+
+        alert('✓ Google Maps initialized successfully!');
+      } catch (error) {
+        console.error('Failed to load Google Maps:', error);
+        alert('Failed to load Google Maps. Check your API key and try again.');
+        document.getElementById('initMapsBtn').disabled = false;
+        document.getElementById('initMapsBtn').textContent = 'Initialize Maps';
+      }
+    }
+
+    function loadGoogleMaps(apiKey) {
+      return new Promise((resolve, reject) => {
+        if (window.google && window.google.maps) {
+          resolve();
+          return;
+        }
+
+        const script = document.createElement('script');
+        script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&libraries=places,geometry,visualization`;
+        script.async = true;
+        script.defer = true;
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.appendChild(script);
+      });
+    }
+
+    async function geocodeCounties() {
+      if (!mapsService) return;
+
+      const progress = document.getElementById('progress');
+      const progressText = document.getElementById('progressText');
+      const progressFill = document.getElementById('progressFill');
+      progress.style.display = 'block';
+
+      const toGeocode = filteredCounties.filter(c => !c.coords);
+      if (toGeocode.length === 0) {
+        alert('All visible counties are already geocoded!');
+        progress.style.display = 'none';
+        return;
+      }
+
+      for (let i = 0; i < toGeocode.length; i++) {
+        const county = toGeocode[i];
+        const address = `${county.c} County, ${county.s}, USA`;
+
+        try {
+          const result = await new Promise((resolve, reject) => {
+            mapsService.geocoder.geocode({ address }, (results, status) => {
+              if (status === 'OK' && results[0]) {
+                resolve(results[0]);
+              } else {
+                reject(new Error(`Geocoding failed: ${status}`));
+              }
+            });
+          });
+
+          county.coords = {
+            lat: result.geometry.location.lat(),
+            lng: result.geometry.location.lng()
+          };
+
+          // Update progress
+          const percent = ((i + 1) / toGeocode.length) * 100;
+          progressText.textContent = `Geocoding ${i + 1} of ${toGeocode.length}...`;
+          progressFill.style.width = percent + '%';
+
+          // Rate limit
+          await new Promise(resolve => setTimeout(resolve, 100));
+        } catch (error) {
+          console.error(`Failed to geocode ${county.c}, ${county.s}:`, error);
+        }
+      }
+
+      progress.style.display = 'none';
+      renderCountyList();
+      updateStats();
+      alert(`✓ Geocoded ${toGeocode.length} counties!`);
+    }
+
+    function showOnMap() {
+      if (!mapsService) return;
+
+      // Clear existing markers
+      mapsService.markers.forEach(m => m.setMap(null));
+      mapsService.markers = [];
+
+      const geocoded = filteredCounties.filter(c => c.coords);
+      if (geocoded.length === 0) {
+        alert('No geocoded counties to show. Click "Geocode Visible Counties" first.');
+        return;
+      }
+
+      const bounds = new google.maps.LatLngBounds();
+
+      geocoded.forEach(county => {
+        const marker = new google.maps.Marker({
+          position: { lat: county.coords.lat, lng: county.coords.lng },
+          map: mapsService.map,
+          title: `${county.c}, ${county.s}`,
+          icon: {
+            path: google.maps.SymbolPath.CIRCLE,
+            scale: 6,
+            fillColor: getCountyColor(county.rg),
+            fillOpacity: 0.8,
+            strokeColor: '#fff',
+            strokeWeight: 2
+          }
+        });
+
+        const infoWindow = new google.maps.InfoWindow({
+          content: `
+            <div style="padding: 8px;">
+              <h3 style="margin: 0 0 8px 0; font-size: 16px;">${county.c}, ${county.s}</h3>
+              <div style="font-size: 13px;">
+                <div><strong>Regime:</strong> ${county.rg || 'Unknown'}</div>
+                ${county.pop ? `<div><strong>Population:</strong> ${county.pop.toLocaleString()}</div>` : ''}
+                ${county.p ? `<div><strong>Phone:</strong> ${county.p}</div>` : ''}
+              </div>
+            </div>
+          `
+        });
+
+        marker.addListener('click', () => {
+          infoWindow.open(mapsService.map, marker);
+        });
+
+        mapsService.markers.push(marker);
+        bounds.extend(marker.getPosition());
+      });
+
+      mapsService.map.fitBounds(bounds);
+      updateStats();
+    }
+
+    function getCountyColor(regime) {
+      switch (regime) {
+        case 'lien': return '#3b82f6';
+        case 'deed': return '#ef4444';
+        case 'hybrid': return '#f59e0b';
+        default: return '#6b7280';
+      }
+    }
+
+    function focusCounty(county) {
+      if (!mapsService || !county.coords) return;
+      mapsService.map.setCenter({ lat: county.coords.lat, lng: county.coords.lng });
+      mapsService.map.setZoom(10);
+    }
+  </script>
+</body>
+</html>
