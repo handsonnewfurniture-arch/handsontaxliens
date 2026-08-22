@@ -1,0 +1,166 @@
+{
+  "startedAt": "2026-08-22T05:25:04.921Z",
+  "lastUpdated": "2026-08-22T05:28:20.589Z",
+  "totalCounties": 3143,
+  "processed": 25,
+  "successful": 0,
+  "failed": 25,
+  "highConfidence": 0,
+  "mediumConfidence": 0,
+  "lowConfidence": 0,
+  "auctionDatesFound": 0,
+  "interestRatesFound": 0,
+  "patternStats": {},
+  "counties": [
+    {
+      "county": "Aleutians East",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Aleutians West",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Anchorage",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Bethel",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Bristol Bay",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Chugach",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Copper River",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Denali",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Dillingham",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Fairbanks North Star",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Haines",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Hoonah-Angoon",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Juneau City and",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Kenai Peninsula",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Ketchikan Gateway",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Kodiak Island",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Kusilvak",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Lake and Peninsula",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Matanuska-Susitna",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Nome",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "North Slope",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Northwest Arctic",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Petersburg",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Prince of Wales-Hyder",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Sitka City and",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    }
+  ]
+}

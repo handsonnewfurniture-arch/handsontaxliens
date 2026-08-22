@@ -1,0 +1,137 @@
+🧪 Testing Enhanced Scraper on 10 Sample Counties
+
+Counties:
+  1. Denver, CO
+  2. Los Angeles, CA
+  3. Cook, IL
+  4. Harris, TX
+  5. Maricopa, AZ
+  6. Orange, FL
+  7. Fulton, GA
+  8. King, WA
+  9. Hennepin, MN
+  10. Franklin, OH
+
+Starting test...
+
+
+═══════════════════════════════════════════════════════════
+   🚀 ENHANCED NATIONWIDE TAX LIEN SCRAPER
+═══════════════════════════════════════════════════════════
+
+📊 Target: 10 counties
+🔍 Testing 15 URL patterns per county
+💾 Saving progress every 25 counties
+
+[1/10] Denver, CO
+   Trying 15 URL patterns...
+   ✅ SUCCESS - LOW confidence (20/100)
+   📅 Dates: 0
+   💰 Rates: 0
+[2/10] Los Angeles, CA
+   Trying 15 URL patterns...
+   ✅ SUCCESS - LOW confidence (20/100)
+   📅 Dates: 0
+   💰 Rates: 0
+[3/10] Cook, IL
+   Trying 15 URL patterns...
+   ✅ SUCCESS - MEDIUM confidence (65/100)
+   📅 Dates: 3
+   💰 Rates: 0
+[4/10] Harris, TX
+   Trying 15 URL patterns...
+   ✅ SUCCESS - LOW confidence (20/100)
+   📅 Dates: 0
+   💰 Rates: 0
+[5/10] Maricopa, AZ
+   Trying 15 URL patterns...
+   ✅ SUCCESS - MEDIUM confidence (65/100)
+   📅 Dates: 3
+   💰 Rates: 0
+[6/10] Orange, FL
+   Trying 15 URL patterns...
+   ❌ No valid URLs found (tried 15 patterns)
+[7/10] Fulton, GA
+   Trying 15 URL patterns...
+   ✅ SUCCESS - LOW confidence (20/100)
+   📅 Dates: 0
+   💰 Rates: 0
+[8/10] King, WA
+   Trying 15 URL patterns...
+   ✅ SUCCESS - MEDIUM confidence (60/100)
+   📅 Dates: 6
+   💰 Rates: 0
+[9/10] Hennepin, MN
+   Trying 15 URL patterns...
+   ❌ No valid URLs found (tried 15 patterns)
+[10/10] Franklin, OH
+   Trying 15 URL patterns...
+   ✅ SUCCESS - MEDIUM confidence (65/100)
+   📅 Dates: 3
+   💰 Rates: 0
+
+
+🎉 ═══════════════════════════════════════════════════════════
+   NATIONWIDE SCRAPING COMPLETE!
+═══════════════════════════════════════════════════════════
+
+📊 FINAL STATISTICS:
+   • Total Counties: 10
+   • Successful: 8 (80.0%)
+   • HIGH Confidence: 0
+   • MEDIUM Confidence: 4
+   • LOW Confidence: 4
+   • Auction Dates: 4 counties
+   • Interest Rates: 0 counties
+   • Total Time: 1.9 minutes
+
+📁 FILES SAVED:
+   • scraping-results-usa-enhanced.json
+   • scraping-progress-enhanced.json
+
+🏆 TOP URL PATTERNS:
+   • 7 counties: https://www.{county}county.com
+   • 1 counties: https://{county}.gov/assessor
+
+═══════════════════════════════════════════════════════════
+
+
+
+
+✅ TEST COMPLETE - RESULTS SUMMARY:
+
+Total Tested: 10
+Successful: 8 (80.0%)
+HIGH Confidence: 0
+MEDIUM Confidence: 4
+LOW Confidence: 4
+Auction Dates Found: 4
+Interest Rates Found: 0
+
+Sample Results:
+
+  Denver, CO:
+    Success: ✅
+    Confidence: LOW
+    URL: https://www.denvercounty.com/
+    Dates: 0
+    Rates: 0
+
+  Los Angeles, CA:
+    Success: ✅
+    Confidence: LOW
+    URL: https://losangelescounty.com/
+    Dates: 0
+    Rates: 0
+
+  Cook, IL:
+    Success: ✅
+    Confidence: MEDIUM
+    URL: https://forsale.godaddy.com/forsale/cookcounty.com?utm_source=TDFS&utm_medium=sn_affiliate_click&utm_campaign=TDFS_Affiliate_namefind_direct8&traffic_type=CL3&traffic_id=Namefind
+    Dates: 3
+    Rates: 0
+
+
+If results look good, run full scraper with:
+  node scrape-all-usa-enhanced.js
+

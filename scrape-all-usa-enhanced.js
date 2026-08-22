@@ -288,10 +288,11 @@ function calculateConfidence(data, url, isGovSite) {
 
 // Scrape a single county with enhanced URL discovery
 async function scrapeCountyEnhanced(county) {
-  const state = county.state;
-  const urls = generateURLs(county, state);
+  const state = county.State;
+  const countyName = county.County;
+  const urls = generateURLs({ name: countyName }, state);
 
-  console.log(`[${results.processed + 1}/${ALL_COUNTIES.length}] ${county.name}, ${state}`);
+  console.log(`[${results.processed + 1}/${ALL_COUNTIES.length}] ${countyName}, ${state}`);
   console.log(`   Trying ${urls.length} URL patterns...`);
 
   let bestResult = null;
@@ -360,7 +361,7 @@ async function scrapeCountyEnhanced(county) {
     if (bestResult.data.interestRates.length > 0) results.interestRatesFound++;
 
     return {
-      county: county.name,
+      county: countyName,
       state: state,
       url: bestResult.url,
       success: true,
@@ -375,7 +376,7 @@ async function scrapeCountyEnhanced(county) {
     console.log(`   ❌ No valid URLs found (tried ${urls.length} patterns)`);
     results.failed++;
     return {
-      county: county.name,
+      county: countyName,
       state: state,
       success: false,
       error: `Tried ${urls.length} URL patterns - none worked`
