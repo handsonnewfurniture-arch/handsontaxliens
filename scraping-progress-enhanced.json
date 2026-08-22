@@ -1,16 +1,30 @@
 {
   "startedAt": "2026-08-22T05:25:04.921Z",
-  "lastUpdated": "2026-08-22T05:28:20.589Z",
+  "lastUpdated": "2026-08-22T06:48:25.004Z",
   "totalCounties": 3143,
-  "processed": 25,
-  "successful": 0,
-  "failed": 25,
-  "highConfidence": 0,
-  "mediumConfidence": 0,
-  "lowConfidence": 0,
-  "auctionDatesFound": 0,
-  "interestRatesFound": 0,
-  "patternStats": {},
+  "processed": 500,
+  "successful": 365,
+  "failed": 135,
+  "highConfidence": 31,
+  "mediumConfidence": 39,
+  "lowConfidence": 295,
+  "auctionDatesFound": 62,
+  "interestRatesFound": 5,
+  "patternStats": {
+    "https://www.{county}county.com": 141,
+    "https://{county}assessor.{state}.gov": 186,
+    "https://{county}.{state}.gov": 5,
+    "https://{county}treasurer.{state}.gov": 2,
+    "https://{county}tax.{state}.gov": 2,
+    "https://co.{county}.{state}.us/assessor": 2,
+    "https://{county}county.{state}.gov": 2,
+    "https://assessor.co.{county}.{state}.us": 14,
+    "https://treasurer.{county}.{state}.us": 1,
+    "https://tax.{county}.gov": 3,
+    "https://{county}.gov/tax-collector": 2,
+    "https://assessor.{county}.{state}.us": 4,
+    "https://{county}.gov/assessor": 1
+  },
   "counties": [
     {
       "county": "Aleutians East",
@@ -161,6 +175,5301 @@
       "state": "AK",
       "success": false,
       "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Skagway",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Southeast Fairbanks",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Wrangell City and",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Yakutat City and",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Yukon-Koyukuk",
+      "state": "AK",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Autauga",
+      "state": "AL",
+      "url": "https://www.autaugacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Baldwin",
+      "state": "AL",
+      "url": "https://www.baldwincounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 21, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Barbour",
+      "state": "AL",
+      "url": "https://www.barbourcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bibb",
+      "state": "AL",
+      "url": "https://forsale.dynadot.com/bibbcounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Blount",
+      "state": "AL",
+      "url": "https://forsale.dynadot.com/blountcounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bullock",
+      "state": "AL",
+      "url": "https://www.bullockcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Butler",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Calhoun",
+      "state": "AL",
+      "url": "http://ww547.calhouncounty.com/?tkn=19vnMT3S",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Chambers",
+      "state": "AL",
+      "url": "https://www.chamberscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cherokee",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Chilton",
+      "state": "AL",
+      "url": "https://www.chiltoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Choctaw",
+      "state": "AL",
+      "url": "https://www.choctawcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clarke",
+      "state": "AL",
+      "url": "https://route11dj.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 17, 2026",
+        "August 24, 2026",
+        "August 26, 2026",
+        "Aug 21, 2026",
+        "Aug 28, 2026",
+        "8/19/2025",
+        "8-21-26",
+        "8/21/26",
+        "2024/09/12",
+        "2026/08/21"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clay",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Cleburne",
+      "state": "AL",
+      "url": "https://www.cleburnecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Coffee",
+      "state": "AL",
+      "url": "https://www.coffeecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Colbert",
+      "state": "AL",
+      "url": "https://colbertcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Conecuh",
+      "state": "AL",
+      "url": "https://www.conecuhcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Coosa",
+      "state": "AL",
+      "url": "https://www.coosacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Covington",
+      "state": "AL",
+      "url": "https://www.covingtoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Crenshaw",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Cullman",
+      "state": "AL",
+      "url": "https://www.cullmancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dale",
+      "state": "AL",
+      "url": "https://www.dalecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dallas",
+      "state": "AL",
+      "url": "https://www.dallascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "DeKalb",
+      "state": "AL",
+      "url": "https://www.dekalbcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Elmore",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Escambia",
+      "state": "AL",
+      "url": "https://escambiacounty.com/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 70,
+      "isGovSite": false,
+      "auctionDates": [
+        "2027-12-31"
+      ],
+      "interestRates": [
+        "0%"
+      ],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Etowah",
+      "state": "AL",
+      "url": "https://forsale.dynadot.com/etowahcounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Fayette",
+      "state": "AL",
+      "url": "https://fayettecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Franklin",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Geneva",
+      "state": "AL",
+      "url": "https://www.genevacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Greene",
+      "state": "AL",
+      "url": "https://www.greenecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hale",
+      "state": "AL",
+      "url": "https://www.halecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Henry",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Houston",
+      "state": "AL",
+      "url": "https://www.houstoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jackson",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Jefferson",
+      "state": "AL",
+      "url": "https://www.jeffersoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lamar",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Lauderdale",
+      "state": "AL",
+      "url": "https://forsale.dynadot.com/lauderdalecounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lawrence",
+      "state": "AL",
+      "url": "https://www.lawrencecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lee",
+      "state": "AL",
+      "url": "https://leecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Limestone",
+      "state": "AL",
+      "url": "https://www.limestonecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lowndes",
+      "state": "AL",
+      "url": "https://www.lowndescounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 21, 2026",
+        "August 19, 2026",
+        "May 28, 2026",
+        "May 20, 2026",
+        "2026-08-01",
+        "2026-08-02",
+        "2026-08-03"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Macon",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Madison",
+      "state": "AL",
+      "url": "https://www.madisoncounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "January 22, 2026",
+        "8-12-26",
+        "2026-08-22"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Marengo",
+      "state": "AL",
+      "url": "https://www.marengocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Marion",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Marshall",
+      "state": "AL",
+      "url": "https://www.marshallcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mobile",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Monroe",
+      "state": "AL",
+      "url": "https://www.monroecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Montgomery",
+      "state": "AL",
+      "url": "https://www.montgomerycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Morgan",
+      "state": "AL",
+      "url": "https://morgancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Perry",
+      "state": "AL",
+      "url": "https://www.perrycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pickens",
+      "state": "AL",
+      "url": "https://forsale.dynadot.com/pickenscounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pike",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Randolph",
+      "state": "AL",
+      "url": "https://www.randolphcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Russell",
+      "state": "AL",
+      "url": "https://www.russellcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Shelby",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "St. Clair",
+      "state": "AL",
+      "url": "https://www.stclaircounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sumter",
+      "state": "AL",
+      "url": "https://www.sumtercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Talladega",
+      "state": "AL",
+      "url": "https://www.talladegacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Tallapoosa",
+      "state": "AL",
+      "url": "https://www.tallapoosacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Tuscaloosa",
+      "state": "AL",
+      "url": "https://www.tuscaloosacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Walker",
+      "state": "AL",
+      "url": "https://www.walkercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Washington",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Wilcox",
+      "state": "AL",
+      "url": "https://www.wilcoxcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Winston",
+      "state": "AL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Arkansas",
+      "state": "AR",
+      "url": "https://www.arkansascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Ashley",
+      "state": "AR",
+      "url": "https://www.ashleycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Baxter",
+      "state": "AR",
+      "url": "https://www.baxtercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Benton",
+      "state": "AR",
+      "url": "https://bentoncounty.com/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 70,
+      "isGovSite": false,
+      "auctionDates": [
+        "2027-12-31"
+      ],
+      "interestRates": [
+        "0%"
+      ],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Boone",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Bradley",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Calhoun",
+      "state": "AR",
+      "url": "http://ww547.calhouncounty.com/?tkn=19vnMT3S",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Carroll",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Chicot",
+      "state": "AR",
+      "url": "https://www.chicotcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clark",
+      "state": "AR",
+      "url": "https://www.clarkcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clay",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Cleburne",
+      "state": "AR",
+      "url": "https://www.cleburnecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cleveland",
+      "state": "AR",
+      "url": "https://www.clevelandcounty.com/main/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 17, 2026",
+        "July 24, 2026",
+        "July 13, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Columbia",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Conway",
+      "state": "AR",
+      "url": "https://www.conwaycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Craighead",
+      "state": "AR",
+      "url": "https://www.craigheadcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Crawford",
+      "state": "AR",
+      "url": "https://www.crawfordcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Crittenden",
+      "state": "AR",
+      "url": "https://www.crittendencounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cross",
+      "state": "AR",
+      "url": "https://www.crosscounty.com/home/home",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dallas",
+      "state": "AR",
+      "url": "https://www.dallascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Desha",
+      "state": "AR",
+      "url": "https://www.deshacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Drew",
+      "state": "AR",
+      "url": "https://www.drewcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Faulkner",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Franklin",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Fulton",
+      "state": "AR",
+      "url": "https://www.fultoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Garland",
+      "state": "AR",
+      "url": "https://www.garlandcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Grant",
+      "state": "AR",
+      "url": "https://www.grantcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Greene",
+      "state": "AR",
+      "url": "https://www.greenecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hempstead",
+      "state": "AR",
+      "url": "https://www.hempsteadcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hot Spring",
+      "state": "AR",
+      "url": "https://www.hotspringcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Howard",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Independence",
+      "state": "AR",
+      "url": "https://www.independencecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Izard",
+      "state": "AR",
+      "url": "https://www.izardcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jackson",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Jefferson",
+      "state": "AR",
+      "url": "https://www.jeffersoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Johnson",
+      "state": "AR",
+      "url": "https://www.kchomes.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026-08-22"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lafayette",
+      "state": "AR",
+      "url": "https://portal.arkansas.gov/counties/lafayette/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "May 7, 2025",
+        "2024-07-26"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lawrence",
+      "state": "AR",
+      "url": "https://www.lawrencecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lee",
+      "state": "AR",
+      "url": "https://leecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lincoln",
+      "state": "AR",
+      "url": "https://lincolncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Little River",
+      "state": "AR",
+      "url": "https://www.littlerivercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Logan",
+      "state": "AR",
+      "url": "https://www.logancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lonoke",
+      "state": "AR",
+      "url": "https://www.lonokecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Madison",
+      "state": "AR",
+      "url": "https://www.madisoncounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "January 22, 2026",
+        "8-12-26",
+        "2026-08-22"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Marion",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Miller",
+      "state": "AR",
+      "url": "https://portal.arkansas.gov/counties/miller/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "May 7, 2025",
+        "2024-07-26"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mississippi",
+      "state": "AR",
+      "url": "https://www.mississippicounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Monroe",
+      "state": "AR",
+      "url": "https://www.monroecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Montgomery",
+      "state": "AR",
+      "url": "https://www.montgomerycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Nevada",
+      "state": "AR",
+      "url": "https://www.nevadacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 25,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Newton",
+      "state": "AR",
+      "url": "https://forsale.dynadot.com/newtoncounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Ouachita",
+      "state": "AR",
+      "url": "https://www.ouachitacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Perry",
+      "state": "AR",
+      "url": "https://www.perrycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Phillips",
+      "state": "AR",
+      "url": "https://www.phillipscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pike",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Poinsett",
+      "state": "AR",
+      "url": "https://www.poinsettcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Polk",
+      "state": "AR",
+      "url": "https://www.polkcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pope",
+      "state": "AR",
+      "url": "https://www.popecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Prairie",
+      "state": "AR",
+      "url": "https://www.prairiecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pulaski",
+      "state": "AR",
+      "url": "https://www.pulaskicounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Randolph",
+      "state": "AR",
+      "url": "https://www.randolphcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Saline",
+      "state": "AR",
+      "url": "https://www.chriscraincars.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Scott",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Searcy",
+      "state": "AR",
+      "url": "https://www.searcycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sebastian",
+      "state": "AR",
+      "url": "https://forsale.dynadot.com/sebastiancounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sevier",
+      "state": "AR",
+      "url": "https://www.seviercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sharp",
+      "state": "AR",
+      "url": "https://www.sharpcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "St. Francis",
+      "state": "AR",
+      "url": "https://www.stfranciscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Stone",
+      "state": "AR",
+      "url": "https://stonecounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "3-10-24"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Union",
+      "state": "AR",
+      "url": "https://www.unioncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Van Buren",
+      "state": "AR",
+      "url": "https://www.vanburencounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Washington",
+      "state": "AR",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "White",
+      "state": "AR",
+      "url": "https://whitecounty.ar.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 75,
+      "isGovSite": true,
+      "auctionDates": [
+        "2026-08-14"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Woodruff",
+      "state": "AR",
+      "url": "https://www.woodruffcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Yell",
+      "state": "AR",
+      "url": "https://www.yellcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Apache",
+      "state": "AZ",
+      "url": "https://www.apachecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cochise",
+      "state": "AZ",
+      "url": "https://cochise.az.gov/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Coconino",
+      "state": "AZ",
+      "url": "https://www.coconinocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Gila",
+      "state": "AZ",
+      "url": "https://www.gilacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Graham",
+      "state": "AZ",
+      "url": "https://www.grahamcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Greenlee",
+      "state": "AZ",
+      "url": "https://greenlee.az.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 20, 2026",
+        "August 5, 2026",
+        "2026-08-25",
+        "2026-08-06"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "La Paz",
+      "state": "AZ",
+      "url": "https://www.lapazcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Maricopa",
+      "state": "AZ",
+      "url": "https://mcassessor.maricopa.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "June 24, 2026",
+        "April 29, 2026",
+        "April 28, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mohave",
+      "state": "AZ",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Navajo",
+      "state": "AZ",
+      "url": "https://navajocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pima",
+      "state": "AZ",
+      "url": "https://www.pima.gov/treasurer",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pinal",
+      "state": "AZ",
+      "url": "https://www.pinalcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Santa Cruz",
+      "state": "AZ",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Yavapai",
+      "state": "AZ",
+      "url": "https://www.yavapaicounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Yuma",
+      "state": "AZ",
+      "url": "https://www.yumacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Alameda",
+      "state": "CA",
+      "url": "https://www.alamedacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Alpine",
+      "state": "CA",
+      "url": "https://www.alpinecounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2/6/26"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Amador",
+      "state": "CA",
+      "url": "https://www.amadorcounty.gov/government/assessor",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": true
+    },
+    {
+      "county": "Butte",
+      "state": "CA",
+      "url": "https://www.buttecounty.ca.gov/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Calaveras",
+      "state": "CA",
+      "url": "https://www.calaverascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Colusa",
+      "state": "CA",
+      "url": "https://www.colusacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Contra Costa",
+      "state": "CA",
+      "url": "https://www.contracosta.ca.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 20, 2026",
+        "August 18, 2026",
+        "May 22, 2026",
+        "May 27, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Del Norte",
+      "state": "CA",
+      "url": "https://www.delnortecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "El Dorado",
+      "state": "CA",
+      "url": "https://www.eldoradocounty.ca.gov/Home",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 90,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 20, 2026",
+        "July 22, 2026",
+        "July 10, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Fresno",
+      "state": "CA",
+      "url": "https://www.fresnocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Glenn",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Humboldt",
+      "state": "CA",
+      "url": "https://www.humboldtcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Imperial",
+      "state": "CA",
+      "url": "https://www.imperial.ca.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "2026-07-26",
+        "2026-07-27",
+        "2026-07-28"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Inyo",
+      "state": "CA",
+      "url": "https://www.inyocounty.us/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 65,
+      "isGovSite": false,
+      "auctionDates": [
+        "April 10, 2026",
+        "08/11/2026",
+        "06/16/2026",
+        "04/10/2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Kern",
+      "state": "CA",
+      "url": "https://www.kerncounty.com/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 70,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 11, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": true
+    },
+    {
+      "county": "Kings",
+      "state": "CA",
+      "url": "https://www.countyofkingsca.gov/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lake",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Lassen",
+      "state": "CA",
+      "url": "https://www.lassencounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Los Angeles",
+      "state": "CA",
+      "url": "https://losangelescounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Madera",
+      "state": "CA",
+      "url": "https://www.maderacounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 4, 2026",
+        "August 5, 2026",
+        "August 6, 2026",
+        "8-4-2026",
+        "8-5-2026",
+        "8-6-2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Marin",
+      "state": "CA",
+      "url": "https://www.marincounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026-04-15"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mariposa",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Mendocino",
+      "state": "CA",
+      "url": "https://www.mendocinocounty.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 90,
+      "isGovSite": true,
+      "auctionDates": [
+        "June 24, 2026",
+        "August 10, 2026",
+        "6/23/2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Merced",
+      "state": "CA",
+      "url": "https://mercedcounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 4, 2026",
+        "August  11, 2026",
+        "August 18, 2026",
+        "2025-06-27"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Modoc",
+      "state": "CA",
+      "url": "https://www.modoccounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mono",
+      "state": "CA",
+      "url": "https://monocounty.ca.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "2026-07-26",
+        "2026-07-27",
+        "2026-07-28"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Monterey",
+      "state": "CA",
+      "url": "https://www.countyofmonterey.gov/government/departments-a-h/assessor/assessor-county-clerk-recorder",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 125,
+      "isGovSite": true,
+      "auctionDates": [
+        "May 7, 2026",
+        "December 1, 2025"
+      ],
+      "interestRates": [
+        "10%"
+      ],
+      "hasTaxLienInfo": true
+    },
+    {
+      "county": "Napa",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Nevada",
+      "state": "CA",
+      "url": "https://www.nevadacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 25,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Orange",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Placer",
+      "state": "CA",
+      "url": "https://www.placer.ca.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "2026-07-26",
+        "2026-07-27",
+        "2026-07-28"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Plumas",
+      "state": "CA",
+      "url": "https://www.plumascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Riverside",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Sacramento",
+      "state": "CA",
+      "url": "https://www.cityofsacramento.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 14, 2026",
+        "August 12, 2026",
+        "August 11, 2026",
+        "8-3-26",
+        "2026/08/14",
+        "2026/08/12",
+        "2026/08/11"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Benito",
+      "state": "CA",
+      "url": "https://www.sanbenitocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Bernardino",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "San Diego",
+      "state": "CA",
+      "url": "https://www.sandiego.gov/treasurer",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 90,
+      "isGovSite": true,
+      "auctionDates": [
+        "July 1, 2025",
+        "May 1, 2025"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Francisco",
+      "state": "CA",
+      "url": "https://www.sf.gov/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Joaquin",
+      "state": "CA",
+      "url": "https://www.sjgov.org/department/assessor/home",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "November 14, 2025",
+        "August 31, 2026",
+        "September 15, 2026",
+        "2025/11/14"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Luis Obispo",
+      "state": "CA",
+      "url": "https://www.slocal.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Mateo",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Santa Barbara",
+      "state": "CA",
+      "url": "https://www.countyofsb.org/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Santa Clara",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Santa Cruz",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Shasta",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Sierra",
+      "state": "CA",
+      "url": "https://sierracounty.ca.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "September 1, 2026",
+        "2026-07-26",
+        "2026-07-27",
+        "2026-07-28"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Siskiyou",
+      "state": "CA",
+      "url": "https://siskiyoucounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026/03/06"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Solano",
+      "state": "CA",
+      "url": "https://www.solanocounty.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 19, 2026",
+        "July 24, 2026",
+        "July 28, 2026",
+        "2026-08-22",
+        "2026-08-27"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sonoma",
+      "state": "CA",
+      "url": "https://sonomacounty.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "June 2, 2026",
+        "August 21, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Stanislaus",
+      "state": "CA",
+      "url": "https://www.stanislauscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sutter",
+      "state": "CA",
+      "url": "https://www.sutter.gov/government/county-departments/assessor",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Tehama",
+      "state": "CA",
+      "url": "https://www.tehama.gov/government/departments/assessor/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 90,
+      "isGovSite": true,
+      "auctionDates": [
+        "2-4-25"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": true
+    },
+    {
+      "county": "Trinity",
+      "state": "CA",
+      "url": "https://www.trinitycounty.org/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 12, 2026",
+        "2024-11-26",
+        "2026-07-26",
+        "2026-07-27"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Tulare",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Tuolumne",
+      "state": "CA",
+      "url": "https://www.tuolumnecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Ventura",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Yolo",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Yuba",
+      "state": "CA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Adams",
+      "state": "CO",
+      "url": "https://adamscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Alamosa",
+      "state": "CO",
+      "url": "https://www.alamosacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Arapahoe",
+      "state": "CO",
+      "url": "https://www.arapahoecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Archuleta",
+      "state": "CO",
+      "url": "https://www.archuletacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Baca",
+      "state": "CO",
+      "url": "https://www.bacacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bent",
+      "state": "CO",
+      "url": "https://www.bentcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Boulder",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Broomfield",
+      "state": "CO",
+      "url": "https://www.broomfieldcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Chaffee",
+      "state": "CO",
+      "url": "https://www.chaffeecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cheyenne",
+      "state": "CO",
+      "url": "https://www.cheyennecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clear Creek",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Conejos",
+      "state": "CO",
+      "url": "https://www.conejoscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Costilla",
+      "state": "CO",
+      "url": "https://www.costillacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Crowley",
+      "state": "CO",
+      "url": "https://www.crowleycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Custer",
+      "state": "CO",
+      "url": "https://www.custercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Delta",
+      "state": "CO",
+      "url": "https://www.deltacountyco.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "September 7, 2026",
+        "August 11, 2026",
+        "June 29, 2026",
+        "2026-08-22",
+        "2026-08-24",
+        "2026-08-25"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Denver",
+      "state": "CO",
+      "url": "https://www.denvercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dolores",
+      "state": "CO",
+      "url": "https://www.dolorescounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Douglas",
+      "state": "CO",
+      "url": "https://www.douglasco.gov/assessor/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 75,
+      "isGovSite": true,
+      "auctionDates": [
+        "Aug. 20, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Eagle",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "El Paso",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Elbert",
+      "state": "CO",
+      "url": "https://www.exactcitynames.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Fremont",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Garfield",
+      "state": "CO",
+      "url": "https://www.garfieldcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Gilpin",
+      "state": "CO",
+      "url": "https://www.gilpincounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Grand",
+      "state": "CO",
+      "url": "https://www.co.grand.co.us/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "June 26, 2026",
+        "2026-08-21",
+        "2026-08-25",
+        "2026-09-01"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Gunnison",
+      "state": "CO",
+      "url": "https://www.gunnisoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hinsdale",
+      "state": "CO",
+      "url": "https://www.hinsdalecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Huerfano",
+      "state": "CO",
+      "url": "https://www.huerfanocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jackson",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Jefferson",
+      "state": "CO",
+      "url": "https://www.jeffco.us/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026-08-24",
+        "2026-08-25",
+        "2026-08-26"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Kiowa",
+      "state": "CO",
+      "url": "https://www.kiowacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Kit Carson",
+      "state": "CO",
+      "url": "https://www.kitcarsoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "La Plata",
+      "state": "CO",
+      "url": "https://www.laplatacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lake",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Larimer",
+      "state": "CO",
+      "url": "https://www.larimercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Las Animas",
+      "state": "CO",
+      "url": "https://www.lasanimascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lincoln",
+      "state": "CO",
+      "url": "https://lincolncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Logan",
+      "state": "CO",
+      "url": "https://www.logancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mesa",
+      "state": "CO",
+      "url": "https://www.mesacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mineral",
+      "state": "CO",
+      "url": "https://www.mineralcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Moffat",
+      "state": "CO",
+      "url": "https://www.moffatcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Montezuma",
+      "state": "CO",
+      "url": "https://www.montezumacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Montrose",
+      "state": "CO",
+      "url": "https://www.montrosecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Morgan",
+      "state": "CO",
+      "url": "https://morgancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Otero",
+      "state": "CO",
+      "url": "https://www.oterocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Ouray",
+      "state": "CO",
+      "url": "https://www.ouraycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Park",
+      "state": "CO",
+      "url": "https://www.parkcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Phillips",
+      "state": "CO",
+      "url": "https://www.phillipscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pitkin",
+      "state": "CO",
+      "url": "https://www.pitkincounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026-08-18"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Prowers",
+      "state": "CO",
+      "url": "https://www.prowerscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pueblo",
+      "state": "CO",
+      "url": "https://forsale.dynadot.com/pueblocounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Rio Blanco",
+      "state": "CO",
+      "url": "https://www.rbc.us/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 25,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Rio Grande",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Routt",
+      "state": "CO",
+      "url": "https://www.routtcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Saguache",
+      "state": "CO",
+      "url": "https://www.saguachecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Juan",
+      "state": "CO",
+      "url": "https://www.sanjuancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "San Miguel",
+      "state": "CO",
+      "url": "https://www.sanmiguelcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sedgwick",
+      "state": "CO",
+      "url": "https://www.sedgwickcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Summit",
+      "state": "CO",
+      "url": "https://www.summitcountyco.gov/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 45,
+      "isGovSite": true,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Teller",
+      "state": "CO",
+      "url": "https://www.tellercounty.gov/Assessors-Office",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 75,
+      "isGovSite": true,
+      "auctionDates": [
+        "5/1/2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Washington",
+      "state": "CO",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Weld",
+      "state": "CO",
+      "url": "https://www.weldcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Yuma",
+      "state": "CO",
+      "url": "https://www.yumacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Fairfield",
+      "state": "CT",
+      "url": "https://www.fairfieldcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hartford",
+      "state": "CT",
+      "url": "https://hartfordcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Litchfield",
+      "state": "CT",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Middlesex",
+      "state": "CT",
+      "url": "https://www.middlesexcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "New Haven",
+      "state": "CT",
+      "url": "https://www.newhavencounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "New London",
+      "state": "CT",
+      "url": "https://www.newlondoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Tolland",
+      "state": "CT",
+      "url": "https://www.tollandcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Windham",
+      "state": "CT",
+      "url": "https://www.windhamcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "District of Columbia",
+      "state": "DC",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Kent",
+      "state": "DE",
+      "url": "https://www.kentcounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 20, 2026",
+        "August 10, 2026",
+        "July 19, 2026",
+        "May 27, 2026",
+        "May 20, 2026",
+        "May 12, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "New Castle",
+      "state": "DE",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Sussex",
+      "state": "DE",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Alachua",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Baker",
+      "state": "FL",
+      "url": "https://forsale.dynadot.com/bakercounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bay",
+      "state": "FL",
+      "url": "https://www.baycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bradford",
+      "state": "FL",
+      "url": "https://www.bradfordcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Brevard",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Broward",
+      "state": "FL",
+      "url": "https://www.browardcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Calhoun",
+      "state": "FL",
+      "url": "http://ww547.calhouncounty.com/?tkn=19vnMT3S",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Charlotte",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Citrus",
+      "state": "FL",
+      "url": "https://www.citruscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clay",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Collier",
+      "state": "FL",
+      "url": "https://tincity.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Columbia",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "DeSoto",
+      "state": "FL",
+      "url": "https://desotocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dixie",
+      "state": "FL",
+      "url": "https://www.dixiecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Duval",
+      "state": "FL",
+      "url": "https://www.duvalcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Escambia",
+      "state": "FL",
+      "url": "https://escambiacounty.com/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 70,
+      "isGovSite": false,
+      "auctionDates": [
+        "2027-12-31"
+      ],
+      "interestRates": [
+        "0%"
+      ],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Flagler",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Franklin",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Gadsden",
+      "state": "FL",
+      "url": "https://www.gadsdencounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Gilchrist",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Glades",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Gulf",
+      "state": "FL",
+      "url": "https://www.gulfcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hamilton",
+      "state": "FL",
+      "url": "https://www.hamiltoncountyny.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 75,
+      "isGovSite": true,
+      "auctionDates": [
+        "September 3, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hardee",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Hendry",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Hernando",
+      "state": "FL",
+      "url": "https://www.hernandocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Highlands",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Hillsborough",
+      "state": "FL",
+      "url": "https://www.hillsboroughcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Holmes",
+      "state": "FL",
+      "url": "https://www.holmescounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Indian River",
+      "state": "FL",
+      "url": "https://forsale.dynadot.com/indianrivercounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jackson",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Jefferson",
+      "state": "FL",
+      "url": "https://www.jeffersoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lafayette",
+      "state": "FL",
+      "url": "https://www.lafayettecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lake",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Lee",
+      "state": "FL",
+      "url": "https://leecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Leon",
+      "state": "FL",
+      "url": "https://forsale.dynadot.com/leoncounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Levy",
+      "state": "FL",
+      "url": "https://www.levycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Liberty",
+      "state": "FL",
+      "url": "https://www.libertycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Madison",
+      "state": "FL",
+      "url": "https://www.madisoncounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "January 22, 2026",
+        "8-12-26",
+        "2026-08-22"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Manatee",
+      "state": "FL",
+      "url": "http://scholfieldrealty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Marion",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Martin",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Miami-Dade",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Monroe",
+      "state": "FL",
+      "url": "https://www.monroecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Nassau",
+      "state": "FL",
+      "url": "https://www.nassaucounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Okaloosa",
+      "state": "FL",
+      "url": "https://forsale.dynadot.com/okaloosacounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Okeechobee",
+      "state": "FL",
+      "url": "https://www.okeechobeecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Orange",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Osceola",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Palm Beach",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Pasco",
+      "state": "FL",
+      "url": "https://www.pascocounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pinellas",
+      "state": "FL",
+      "url": "https://pinellas.gov/class-specification/tax-collector-administrative-assistant/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 90,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 25, 2026",
+        "September 3, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Polk",
+      "state": "FL",
+      "url": "https://www.polkcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Putnam",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Santa Rosa",
+      "state": "FL",
+      "url": "https://santarosa.fl.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "2026-07-26",
+        "2026-07-27",
+        "2026-07-28"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Sarasota",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Seminole",
+      "state": "FL",
+      "url": "https://www.seminolecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "St. Johns",
+      "state": "FL",
+      "url": "https://www.stjohnscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "St. Lucie",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Sumter",
+      "state": "FL",
+      "url": "https://www.sumtercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Suwannee",
+      "state": "FL",
+      "url": "https://www.suwanneecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Taylor",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Union",
+      "state": "FL",
+      "url": "https://www.unioncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Volusia",
+      "state": "FL",
+      "url": "https://www.volusiacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Wakulla",
+      "state": "FL",
+      "url": "https://www.wakullacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Walton",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Washington",
+      "state": "FL",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Appling",
+      "state": "GA",
+      "url": "https://www.applingcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Atkinson",
+      "state": "GA",
+      "url": "https://www.atkinsoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bacon",
+      "state": "GA",
+      "url": "https://www.baconcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Baker",
+      "state": "GA",
+      "url": "https://forsale.dynadot.com/bakercounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Baldwin",
+      "state": "GA",
+      "url": "https://www.baldwincounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 21, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Banks",
+      "state": "GA",
+      "url": "https://www.bankscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Barrow",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Bartow",
+      "state": "GA",
+      "url": "https://www.bartowcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Ben Hill",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Berrien",
+      "state": "GA",
+      "url": "https://www.berriencounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bibb",
+      "state": "GA",
+      "url": "https://forsale.dynadot.com/bibbcounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bleckley",
+      "state": "GA",
+      "url": "https://www.bleckleycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Brantley",
+      "state": "GA",
+      "url": "https://www.brantleycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Brooks",
+      "state": "GA",
+      "url": "https://www.brookscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bryan",
+      "state": "GA",
+      "url": "https://www.bryancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Bulloch",
+      "state": "GA",
+      "url": "https://www.bullochcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Burke",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Butts",
+      "state": "GA",
+      "url": "https://www.buttscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Calhoun",
+      "state": "GA",
+      "url": "http://ww547.calhouncounty.com/?tkn=19vnMT3S",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Camden",
+      "state": "GA",
+      "url": "https://www.camdencounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 21, 2026",
+        "August 19, 2026",
+        "2026-08-21",
+        "2026-08-19"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Candler",
+      "state": "GA",
+      "url": "https://www.candlercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Carroll",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Catoosa",
+      "state": "GA",
+      "url": "https://www.catoosacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Charlton",
+      "state": "GA",
+      "url": "https://www.charltoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Chatham",
+      "state": "GA",
+      "url": "https://www.chathamcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Chattahoochee",
+      "state": "GA",
+      "url": "https://www.chattahoocheecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Chattooga",
+      "state": "GA",
+      "url": "https://www.chattoogacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cherokee",
+      "state": "GA",
+      "url": "https://www.cherokeecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clarke",
+      "state": "GA",
+      "url": "https://route11dj.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 17, 2026",
+        "August 24, 2026",
+        "August 26, 2026",
+        "Aug 21, 2026",
+        "Aug 28, 2026",
+        "8/19/2025",
+        "8-21-26",
+        "8/21/26",
+        "2024/09/12",
+        "2026/08/21"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clay",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Clayton",
+      "state": "GA",
+      "url": "https://www.claytoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Clinch",
+      "state": "GA",
+      "url": "https://www.clinchcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Cobb",
+      "state": "GA",
+      "url": "https://www.cobbcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Coffee",
+      "state": "GA",
+      "url": "https://www.coffeecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Colquitt",
+      "state": "GA",
+      "url": "https://www.colquittcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Columbia",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Cook",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Coweta",
+      "state": "GA",
+      "url": "https://www.cowetacounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Crawford",
+      "state": "GA",
+      "url": "https://www.crawfordcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Crisp",
+      "state": "GA",
+      "url": "https://crispcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dade",
+      "state": "GA",
+      "url": "https://www.dadecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dawson",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Decatur",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "DeKalb",
+      "state": "GA",
+      "url": "https://www.dekalbcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dodge",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Dooly",
+      "state": "GA",
+      "url": "https://www.doolycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Dougherty",
+      "state": "GA",
+      "url": "https://www.doughertycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Douglas",
+      "state": "GA",
+      "url": "https://www.douglascounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Early",
+      "state": "GA",
+      "url": "https://www.earlycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Echols",
+      "state": "GA",
+      "url": "https://www.echolscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Effingham",
+      "state": "GA",
+      "url": "https://www.effinghamcounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2025-10-24"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Elbert",
+      "state": "GA",
+      "url": "https://www.exactcitynames.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Emanuel",
+      "state": "GA",
+      "url": "https://www.emanuelcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Evans",
+      "state": "GA",
+      "url": "https://www.evanscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Fannin",
+      "state": "GA",
+      "url": "https://www.fannincounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Fayette",
+      "state": "GA",
+      "url": "https://fayettecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Floyd",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Forsyth",
+      "state": "GA",
+      "url": "https://forsythcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Franklin",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Fulton",
+      "state": "GA",
+      "url": "https://www.fultoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Gilmer",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Glascock",
+      "state": "GA",
+      "url": "https://www.glascockcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Glynn",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Gordon",
+      "state": "GA",
+      "url": "https://www.gordoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Grady",
+      "state": "GA",
+      "url": "https://www.gradycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Greene",
+      "state": "GA",
+      "url": "https://www.greenecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Gwinnett",
+      "state": "GA",
+      "url": "https://www.gwinnettcounty.com/home",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "Aug 04, 2026",
+        "Aug 21, 2026",
+        "Aug 19, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Habersham",
+      "state": "GA",
+      "url": "https://www.habershamga.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "November 3, 2026",
+        "August 17, 2026",
+        "7-27-2026",
+        "7-28-2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hall",
+      "state": "GA",
+      "url": "https://www.hallcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hancock",
+      "state": "GA",
+      "url": "https://hancockcounty.com/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 70,
+      "isGovSite": false,
+      "auctionDates": [
+        "2027-12-31"
+      ],
+      "interestRates": [
+        "0%"
+      ],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Haralson",
+      "state": "GA",
+      "url": "https://www.exactcitynames.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Harris",
+      "state": "GA",
+      "url": "https://bestweb.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Hart",
+      "state": "GA",
+      "url": "https://www.hartcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Heard",
+      "state": "GA",
+      "url": "https://www.heardcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Henry",
+      "state": "GA",
+      "url": "https://www.henrycountyga.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 75,
+      "isGovSite": true,
+      "auctionDates": [
+        "July 28, 2026"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Houston",
+      "state": "GA",
+      "url": "https://www.houstoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Irwin",
+      "state": "GA",
+      "url": "https://www.irwincounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jackson",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Jasper",
+      "state": "GA",
+      "url": "https://forsale.dynadot.com/jaspercounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jeff Davis",
+      "state": "GA",
+      "url": "https://www.jeffdaviscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jefferson",
+      "state": "GA",
+      "url": "https://www.jeffersoncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jenkins",
+      "state": "GA",
+      "url": "https://www.jenkinscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Johnson",
+      "state": "GA",
+      "url": "https://www.kchomes.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 50,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026-08-22"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Jones",
+      "state": "GA",
+      "url": "https://jonescounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "2026-05-25",
+        "2026-05-26"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lamar",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Lanier",
+      "state": "GA",
+      "url": "https://www.laniercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Laurens",
+      "state": "GA",
+      "url": "https://www.laurenscounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lee",
+      "state": "GA",
+      "url": "https://leecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Liberty",
+      "state": "GA",
+      "url": "https://www.libertycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lincoln",
+      "state": "GA",
+      "url": "https://lincolncounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Long",
+      "state": "GA",
+      "url": "https://www.longcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lowndes",
+      "state": "GA",
+      "url": "https://www.lowndescounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "August 21, 2026",
+        "August 19, 2026",
+        "May 28, 2026",
+        "May 20, 2026",
+        "2026-08-01",
+        "2026-08-02",
+        "2026-08-03"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Lumpkin",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Macon",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Madison",
+      "state": "GA",
+      "url": "https://www.madisoncounty.com/",
+      "success": true,
+      "confidence": "MEDIUM",
+      "score": 60,
+      "isGovSite": false,
+      "auctionDates": [
+        "January 22, 2026",
+        "8-12-26",
+        "2026-08-22"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Marion",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "McDuffie",
+      "state": "GA",
+      "url": "https://www.mcduffiecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "McIntosh",
+      "state": "GA",
+      "url": "https://www.mcintoshcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Meriwether",
+      "state": "GA",
+      "url": "https://www.meriwethercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Miller",
+      "state": "GA",
+      "url": "https://www.millercounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Mitchell",
+      "state": "GA",
+      "success": false,
+      "error": "Tried 15 URL patterns - none worked"
+    },
+    {
+      "county": "Monroe",
+      "state": "GA",
+      "url": "https://www.monroecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Montgomery",
+      "state": "GA",
+      "url": "https://www.montgomerycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Morgan",
+      "state": "GA",
+      "url": "https://morgancounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Murray",
+      "state": "GA",
+      "url": "https://www.murraycounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Muscogee",
+      "state": "GA",
+      "url": "https://www.muscogeecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Newton",
+      "state": "GA",
+      "url": "https://forsale.dynadot.com/newtoncounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Oconee",
+      "state": "GA",
+      "url": "https://www.oconeecountyga.gov/",
+      "success": true,
+      "confidence": "HIGH",
+      "score": 85,
+      "isGovSite": true,
+      "auctionDates": [
+        "August 4, 2026",
+        "2026-04-29"
+      ],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Oglethorpe",
+      "state": "GA",
+      "url": "https://www.oglethorpecounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Paulding",
+      "state": "GA",
+      "url": "https://www.pauldingcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Peach",
+      "state": "GA",
+      "url": "https://www.peachcounty.com/",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
+    },
+    {
+      "county": "Pickens",
+      "state": "GA",
+      "url": "https://forsale.dynadot.com/pickenscounty.com?drefid=2071",
+      "success": true,
+      "confidence": "LOW",
+      "score": 20,
+      "isGovSite": false,
+      "auctionDates": [],
+      "interestRates": [],
+      "hasTaxLienInfo": false
     }
   ]
 }

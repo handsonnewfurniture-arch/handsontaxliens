@@ -1,0 +1,364 @@
+{
+  "urlPatternSuccess": {
+    "unknown": {
+      "success": 0,
+      "total": 131
+    },
+    "https://www.{county}county.com": {
+      "success": 291,
+      "total": 291
+    },
+    "route11dj.com": {
+      "success": 2,
+      "total": 2
+    },
+    "www.kchomes.com": {
+      "success": 2,
+      "total": 2
+    },
+    "portal.arkansas.gov": {
+      "success": 2,
+      "total": 2
+    },
+    "www.chriscraincars.com": {
+      "success": 1,
+      "total": 1
+    },
+    "whitecounty.ar.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "cochise.az.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "greenlee.az.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "https://assessor.{county}.{state}.us": {
+      "success": 1,
+      "total": 1
+    },
+    "www.pima.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.amadorcounty.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.buttecounty.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.contracosta.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.eldoradocounty.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.imperial.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.inyocounty.us": {
+      "success": 1,
+      "total": 1
+    },
+    "www.countyofkingsca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.mendocinocounty.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "monocounty.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.countyofmonterey.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.placer.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.cityofsacramento.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.sandiego.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.sf.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.sjgov.org": {
+      "success": 1,
+      "total": 1
+    },
+    "www.slocal.com": {
+      "success": 1,
+      "total": 1
+    },
+    "www.countyofsb.org": {
+      "success": 1,
+      "total": 1
+    },
+    "sierracounty.ca.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.solanocounty.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "sonomacounty.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.sutter.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.tehama.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.trinitycounty.org": {
+      "success": 1,
+      "total": 1
+    },
+    "www.deltacountyco.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.douglasco.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.exactcitynames.com": {
+      "success": 3,
+      "total": 3
+    },
+    "www.co.grand.co.us": {
+      "success": 1,
+      "total": 1
+    },
+    "www.jeffco.us": {
+      "success": 1,
+      "total": 1
+    },
+    "www.rbc.us": {
+      "success": 1,
+      "total": 1
+    },
+    "www.summitcountyco.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.tellercounty.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "tincity.com": {
+      "success": 1,
+      "total": 1
+    },
+    "www.hamiltoncountyny.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "scholfieldrealty.com": {
+      "success": 1,
+      "total": 1
+    },
+    "pinellas.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "santarosa.fl.gov": {
+      "success": 1,
+      "total": 1
+    },
+    "www.habershamga.com": {
+      "success": 1,
+      "total": 1
+    },
+    "bestweb.com": {
+      "success": 1,
+      "total": 1
+    },
+    "www.henrycountyga.gov": {
+      "success": 1,
+      "total": 1
+    }
+  },
+  "stateStrategies": {
+    "AK": {
+      "workingPatterns": [],
+      "avgScore": 0,
+      "totalScraped": 30,
+      "successCount": 0
+    },
+    "AL": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "route11dj.com"
+      ],
+      "avgScore": 0,
+      "totalScraped": 67,
+      "successCount": 51
+    },
+    "AR": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "www.kchomes.com",
+        "portal.arkansas.gov",
+        "www.chriscraincars.com",
+        "whitecounty.ar.gov"
+      ],
+      "avgScore": 0,
+      "totalScraped": 75,
+      "successCount": 62
+    },
+    "AZ": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "cochise.az.gov",
+        "greenlee.az.gov",
+        "https://assessor.{county}.{state}.us",
+        "www.pima.gov"
+      ],
+      "avgScore": 0,
+      "totalScraped": 15,
+      "successCount": 13
+    },
+    "CA": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "www.amadorcounty.gov",
+        "www.buttecounty.ca.gov",
+        "www.contracosta.ca.gov",
+        "www.eldoradocounty.ca.gov",
+        "www.imperial.ca.gov",
+        "www.inyocounty.us",
+        "www.countyofkingsca.gov",
+        "www.mendocinocounty.gov",
+        "monocounty.ca.gov",
+        "www.countyofmonterey.gov",
+        "www.placer.ca.gov",
+        "www.cityofsacramento.gov",
+        "www.sandiego.gov",
+        "www.sf.gov",
+        "www.sjgov.org",
+        "www.slocal.com",
+        "www.countyofsb.org",
+        "sierracounty.ca.gov",
+        "www.solanocounty.gov",
+        "sonomacounty.gov",
+        "www.sutter.gov",
+        "www.tehama.gov",
+        "www.trinitycounty.org"
+      ],
+      "avgScore": 0,
+      "totalScraped": 58,
+      "successCount": 43
+    },
+    "CO": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "www.deltacountyco.gov",
+        "www.douglasco.gov",
+        "www.exactcitynames.com",
+        "www.co.grand.co.us",
+        "www.jeffco.us",
+        "www.rbc.us",
+        "www.summitcountyco.gov",
+        "www.tellercounty.gov"
+      ],
+      "avgScore": 0,
+      "totalScraped": 64,
+      "successCount": 55
+    },
+    "CT": {
+      "workingPatterns": [
+        "https://www.{county}county.com"
+      ],
+      "avgScore": 0,
+      "totalScraped": 8,
+      "successCount": 7
+    },
+    "DC": {
+      "workingPatterns": [],
+      "avgScore": 0,
+      "totalScraped": 1,
+      "successCount": 0
+    },
+    "DE": {
+      "workingPatterns": [
+        "https://www.{county}county.com"
+      ],
+      "avgScore": 0,
+      "totalScraped": 3,
+      "successCount": 1
+    },
+    "FL": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "tincity.com",
+        "www.hamiltoncountyny.gov",
+        "scholfieldrealty.com",
+        "pinellas.gov",
+        "santarosa.fl.gov"
+      ],
+      "avgScore": 0,
+      "totalScraped": 67,
+      "successCount": 41
+    },
+    "GA": {
+      "workingPatterns": [
+        "https://www.{county}county.com",
+        "route11dj.com",
+        "www.exactcitynames.com",
+        "www.habershamga.com",
+        "bestweb.com",
+        "www.henrycountyga.gov",
+        "www.kchomes.com"
+      ],
+      "avgScore": 0,
+      "totalScraped": 87,
+      "successCount": 71
+    }
+  },
+  "contentSignals": {},
+  "failurePatterns": {
+    "unknown": {
+      "states": {
+        "AK": 30,
+        "AL": 16,
+        "AR": 13,
+        "AZ": 2,
+        "CA": 15,
+        "CO": 9,
+        "CT": 1,
+        "DC": 1,
+        "DE": 2,
+        "FL": 26,
+        "GA": 16
+      }
+    }
+  },
+  "stats": {
+    "decisions": 475,
+    "correctPredictions": 0,
+    "adaptations": 0
+  }
+}
